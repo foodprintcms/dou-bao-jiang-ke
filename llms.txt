@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- 由 micromanage 一個 agent 到瞓覺都 merge：Lauren Tan（poteto）嘅 trust ladder、verification skill 同 full autopilot 深入教學 (2026-12-16, 21:07)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.md
+  - https://aka.doubaocdn.com/s/GVKVFnRqUx
 - Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材 (2026-12-16, 28:52)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.md
@@ -14,6 +18,10 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.md
   - https://aka.doubaocdn.com/s/J9U4xVVCVY
+- 入場券不是領取權：oab-client 的兩段式秘密交付 (2026-12-15, 5:59)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/13.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/13.md
+  - https://aka.doubaocdn.com/s/7NZAV9ke5T
 - 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？ (2026-12-14, 12:15)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
@@ -22,6 +30,10 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.md
   - https://aka.doubaocdn.com/s/95HiW9PqKl
+- 如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新 (2026-12-11, 14:02)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.md
+  - https://aka.doubaocdn.com/s/mSNeRgPN0R
 - 用完即毀的隔離：Tart self-hosted CI 的安全模型 (2026-12-11, 13:36)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.md
@@ -30,3 +42,19 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.md
   - https://aka.doubaocdn.com/s/0GH5senMm5
+- 讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊 (2026-12-10, 10:31)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/11.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/11.md
+  - https://aka.doubaocdn.com/s/5UA2tpzoAn
+- PRism Review：把 PR 折射成維度再分給對的 Agent——稜鏡審查 (2026-12-10, 12:56)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.md
+  - https://aka.doubaocdn.com/s/sqslslkTt7
+- 當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制 (2026-12-08, 16:23)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md
+  - https://aka.doubaocdn.com/s/RI9e2UsKY0
+- Muse 如何在背景工作：排程、監看與事件鉤子 (2026-12-06, 13:16)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.md
+  - https://aka.doubaocdn.com/s/huKgUIdyHs

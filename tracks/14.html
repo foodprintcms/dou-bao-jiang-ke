@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Muse 如何在背景工作：排程、監看與事件鉤子 | 豆包講課</title><meta name="description" content="Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只有三種機制輪班：Cron 按時間叫醒完整 agent、Hook 用便宜腳本先睇有事才 wake">
+<style>body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang HK','Microsoft JhengHei',sans-serif;line-height:1.75;color:#3a2430;background:linear-gradient(180deg,#fff0f5 0,#fdf7fa 320px,#fdf7fa 100%);margin:0;padding:28px 16px 64px}main{max-width:760px;margin:0 auto}h1{font-size:1.8rem;color:#8a2a52;margin-bottom:.2em}h2{font-size:1.25rem;color:#8a2a52;margin:.2em 0}a{color:#c2437b}.meta{color:#96707f;font-size:.92rem}.labels span{display:inline-block;background:#ffe0ec;color:#8a2a52;border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:.85rem}.card{background:#fff;border:1px solid #ffd6e6;border-radius:16px;padding:20px 22px;margin:18px 0;box-shadow:0 2px 10px rgba(194,67,123,.08)}audio{width:100%;margin:10px 0}input[type=search]{width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid #f2b8d0;border-radius:999px;font-size:1rem;background:#fff}footer{margin-top:3em;color:#96707f;font-size:.9rem}</style></head><body><main>
+<p><a href="../index.html">← 豆包講課</a> · <a href="14.md">Markdown 版本</a></p>
+<h1>Muse 如何在背景工作：排程、監看與事件鉤子</h1>
+<p class="meta">2026-12-06 · 時長 13:16</p>
+<p class="labels"><span>AI Agent</span><span>Muse</span><span>排程</span><span>Hook</span><span>閱讀筆記</span></p>
+<audio controls preload="metadata" src="https://aka.doubaocdn.com/s/huKgUIdyHs?cb=1"></audio>
+<p>Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只有三種機制輪班：Cron 按時間叫醒完整 agent、Hook 用便宜腳本先睇有事才 wake、systemd 常駐服務給唔可以斷的程式。文章最值錢係一句選型標準——先問「邊個負責睇」：時間到就該做而且需要判斷就用 Cron，判斷條件便宜到腳本都決定得到就用 Hook，程式離開就漏接東西才養 systemd。第二個 takeaway 係組合技：hook 單輪上限 600 秒，正好可以把 30 秒 long-poll 藏進偵測腳本，事件一到數秒內 wake，即時性買在腳本層而唔係 agent 層。而文件老實承認三者本質都係 poll、會漏會遲、冇 push webhook 入口，所以驗證要分三層查：設定存在、真係跑過、結果真係回到對話。</p>
+<p><a href="https://aka.doubaocdn.com/s/huKgUIdyHs?cb=1" download>下載／分享 MP3</a></p>
+</main></body></html>

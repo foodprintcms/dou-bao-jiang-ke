@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新 | 豆包講課</title><meta name="description" content="把「聽到訊息」同「送進 main session」拆成兩段，中間隔一個落磁碟嘅 JSONL inbox：sbcli poll 用 long-poll 常駐守住 ">
+<style>body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang HK','Microsoft JhengHei',sans-serif;line-height:1.75;color:#3a2430;background:linear-gradient(180deg,#fff0f5 0,#fdf7fa 320px,#fdf7fa 100%);margin:0;padding:28px 16px 64px}main{max-width:760px;margin:0 auto}h1{font-size:1.8rem;color:#8a2a52;margin-bottom:.2em}h2{font-size:1.25rem;color:#8a2a52;margin:.2em 0}a{color:#c2437b}.meta{color:#96707f;font-size:.92rem}.labels span{display:inline-block;background:#ffe0ec;color:#8a2a52;border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:.85rem}.card{background:#fff;border:1px solid #ffd6e6;border-radius:16px;padding:20px 22px;margin:18px 0;box-shadow:0 2px 10px rgba(194,67,123,.08)}audio{width:100%;margin:10px 0}input[type=search]{width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid #f2b8d0;border-radius:999px;font-size:1rem;background:#fff}footer{margin-top:3em;color:#96707f;font-size:.9rem}</style></head><body><main>
+<p><a href="../index.html">← 豆包講課</a> · <a href="9.md">Markdown 版本</a></p>
+<h1>如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新</h1>
+<p class="meta">2026-12-11 · 時長 14:02</p>
+<p class="labels"><span>AI Agent</span><span>Muse</span><span>openab-sb</span><span>long polling</span></p>
+<audio controls preload="metadata" src="https://aka.doubaocdn.com/s/mSNeRgPN0R?cb=1"></audio>
+<p>把「聽到訊息」同「送進 main session」拆成兩段，中間隔一個落磁碟嘅 JSONL inbox：sbcli poll 用 long-poll 常駐守住 openab-sb 的 Room（store-and-forward，訊息不會掉），Muse 的 hook 每 60 秒用持久 cursor 切出新訊息，再叫 wake 把全文打包成 handoff 投進 main chat。最值錢係 2026-12-09 那場事故：症狀係「一切正常但每分鐘重送同一批舊訊息」，根因只是 cursor 寫回時寫了讀進來的舊值而不是 inbox 最新 id。Takeaway：延遲大宗不在收訊（long-poll 已秒級），在 60 秒週期；而監聽系統最怕不是斷掉，是靜默失真——水位線寫回必須跟投遞結果綁住驗證。訊息只當資料，不可逆動作永遠留給人。</p>
+<p><a href="https://aka.doubaocdn.com/s/mSNeRgPN0R?cb=1" download>下載／分享 MP3</a></p>
+</main></body></html>

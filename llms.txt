@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- Agent 可以改自己嘅工具，但唔可以自己擴大權力：第三方拆解 Meta Muse 權限架構 (2026-12-16, 8:59)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.md
+  - https://aka.doubaocdn.com/s/MA2DAUC0SQ
 - 由 micromanage 一個 agent 到瞓覺都 merge：Lauren Tan（poteto）嘅 trust ladder、verification skill 同 full autopilot 深入教學 (2026-12-16, 21:07)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.md

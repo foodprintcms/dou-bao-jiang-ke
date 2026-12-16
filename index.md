@@ -2,6 +2,7 @@
 
 mp3 講課收藏，公開鏡像。
 
+- [Agent 可以改自己嘅工具，但唔可以自己擴大權力：第三方拆解 Meta Muse 權限架構](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.html)（2026-12-16，8:59）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.md) · [MP3](https://aka.doubaocdn.com/s/MA2DAUC0SQ)
 - [由 micromanage 一個 agent 到瞓覺都 merge：Lauren Tan（poteto）嘅 trust ladder、verification skill 同 full autopilot 深入教學](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.html)（2026-12-16，21:07）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.md) · [MP3](https://aka.doubaocdn.com/s/GVKVFnRqUx)
 - [Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.html)（2026-12-16，28:52）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.md) · [MP3](https://aka.doubaocdn.com/s/7PoBAsUUbW)
 - [Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.html)（2026-12-16，9:28）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.md) · [MP3](https://aka.doubaocdn.com/s/UuhC2VUdNk)

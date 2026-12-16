@@ -2,6 +2,7 @@
 
 mp3 講課收藏，公開鏡像。
 
+- [先唔好起工廠：AI agent 時代，工程師嘅槓桿去咗邊？](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.html)（2026-12-16，10:36）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.md) · [MP3](https://aka.doubaocdn.com/s/J9U4xVVCVY)
 - [當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html)（2026-12-14，12:15）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md) · [MP3](https://aka.doubaocdn.com/s/zTVyYrE4Bb)
 - [終端歸人，資源歸 Agent：Rex 與 OAB Connect](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.html)（2026-12-13，9:09）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.md) · [MP3](https://aka.doubaocdn.com/s/95HiW9PqKl)
 - [用完即毀的隔離：Tart self-hosted CI 的安全模型](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.html)（2026-12-11，13:36）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.md) · [MP3](https://aka.doubaocdn.com/s/ASS9M52UvN)

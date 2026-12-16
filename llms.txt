@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材 (2026-12-16, 28:52)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.md
+  - https://aka.doubaocdn.com/s/7PoBAsUUbW
 - Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同 (2026-12-16, 9:28)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.md

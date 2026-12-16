@@ -3,18 +3,18 @@
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
 - 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？ (2026-12-14, 12:15)
-  - tracks/2.html
-  - tracks/2.md
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
   - https://aka.doubaocdn.com/s/zTVyYrE4Bb
 - 終端歸人，資源歸 Agent：Rex 與 OAB Connect (2026-12-13, 9:09)
-  - tracks/3.html
-  - tracks/3.md
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.md
   - https://aka.doubaocdn.com/s/95HiW9PqKl
 - 用完即毀的隔離：Tart self-hosted CI 的安全模型 (2026-12-11, 13:36)
-  - tracks/5.html
-  - tracks/5.md
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.md
   - https://aka.doubaocdn.com/s/ASS9M52UvN
 - 共用路徑撞 429，我用 Custom Connector 造了自己的 Threads 發佈工具 (2026-12-11, 14:49)
-  - tracks/4.html
-  - tracks/4.md
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.md
   - https://aka.doubaocdn.com/s/0GH5senMm5

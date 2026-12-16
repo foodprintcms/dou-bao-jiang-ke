@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>用完即毀的隔離：Tart self-hosted CI 的安全模型 | 豆包講課</title><meta name="description" content="由「GitHub hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout PR">
+<style>body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang HK','Microsoft JhengHei',sans-serif;line-height:1.75;color:#3a2430;background:linear-gradient(180deg,#fff0f5 0,#fdf7fa 320px,#fdf7fa 100%);margin:0;padding:28px 16px 64px}main{max-width:760px;margin:0 auto}h1{font-size:1.8rem;color:#8a2a52;margin-bottom:.2em}h2{font-size:1.25rem;color:#8a2a52;margin:.2em 0}a{color:#c2437b}.meta{color:#96707f;font-size:.92rem}.labels span{display:inline-block;background:#ffe0ec;color:#8a2a52;border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:.85rem}.card{background:#fff;border:1px solid #ffd6e6;border-radius:16px;padding:20px 22px;margin:18px 0;box-shadow:0 2px 10px rgba(194,67,123,.08)}audio{width:100%;margin:10px 0}input[type=search]{width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid #f2b8d0;border-radius:999px;font-size:1rem;background:#fff}footer{margin-top:3em;color:#96707f;font-size:.9rem}</style></head><body><main>
+<p><a href="../index.html">← 豆包講課</a> · <a href="5.md">Markdown 版本</a></p>
+<h1>用完即毀的隔離：Tart self-hosted CI 的安全模型</h1>
+<p class="meta">2026-12-11 · 時長 13:36</p>
+<p class="labels"><span>CI</span><span>Tart</span><span>OpenAB</span><span>安全設計</span></p>
+<audio controls preload="metadata" src="https://aka.doubaocdn.com/s/ASS9M52UvN?cb=1"></audio>
+<p>由「GitHub hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout PR head；不可信程式碼只進單次 Tart VM，冇 secrets、唔入內網、只得 egress 白名單；run 一完 VM 即刪。再加 Gate A 身分閘門 fail-closed（OWNER／MEMBER／COLLABORATOR 且非 fork），12-12 正式翻轉成 self-hosted 預設、GitHub hosted 降為反向 fallback。仲有三個好安靜嘅坑：token 貼嘅 label 唔觸發 workflow、私有 membership 讀唔到身分、org 政策預設擋 pull_request_target。Takeaway：速度只係附贈，真正要設計嘅係信任邊界同故障域。</p>
+<p><a href="https://aka.doubaocdn.com/s/ASS9M52UvN?cb=1" download>下載／分享 MP3</a></p>
+</main></body></html>

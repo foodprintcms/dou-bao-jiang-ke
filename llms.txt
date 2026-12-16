@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同 (2026-12-16, 9:28)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.md
+  - https://aka.doubaocdn.com/s/UuhC2VUdNk
 - 先唔好起工廠：AI agent 時代，工程師嘅槓桿去咗邊？ (2026-12-16, 10:36)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.md

@@ -86,3 +86,7 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.md
   - https://aka.doubaocdn.com/s/huKgUIdyHs
+- Muse FAQ：台灣用戶最常問的問題，一次講清楚 (2026-12-05, 27:15)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.md
+  - https://aka.doubaocdn.com/s/1KBU7AHH1M

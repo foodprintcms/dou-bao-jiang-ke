@@ -23,3 +23,4 @@ mp3 講課收藏，公開鏡像。
 - [PRism Review：把 PR 折射成維度再分給對的 Agent——稜鏡審查](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.html)（2026-12-10，12:56）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.md) · [MP3](https://aka.doubaocdn.com/s/sqslslkTt7)
 - [當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html)（2026-12-08，16:23）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md) · [MP3](https://aka.doubaocdn.com/s/RI9e2UsKY0)
 - [Muse 如何在背景工作：排程、監看與事件鉤子](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.html)（2026-12-06，13:16）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.md) · [MP3](https://aka.doubaocdn.com/s/huKgUIdyHs)
+- [Muse FAQ：台灣用戶最常問的問題，一次講清楚](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.html)（2026-12-05，27:15）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.md) · [MP3](https://aka.doubaocdn.com/s/1KBU7AHH1M)

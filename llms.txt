@@ -94,3 +94,7 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
   - https://aka.doubaocdn.com/s/h5Pqhhy20q
+- Hermes Desktop 全面改版，下一步面臨大廠夾殺：Hermes 將何去何從 (2026-12-03, 17:07)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
+  - https://aka.doubaocdn.com/s/qyb5XUCpfj

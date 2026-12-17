@@ -90,3 +90,7 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.md
   - https://aka.doubaocdn.com/s/1KBU7AHH1M
+- 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題 (2026-12-04, 10:18)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
+  - https://aka.doubaocdn.com/s/h5Pqhhy20q

@@ -98,3 +98,7 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
   - https://aka.doubaocdn.com/s/qyb5XUCpfj
+- 賣軟體的方式變了：Partner Keynote 的三個訊號 (2026-12-02, 25:50)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/26.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/26.md
+  - https://aka.doubaocdn.com/s/yR8oLhatJ0

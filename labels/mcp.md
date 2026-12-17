@@ -1,6 +1,6 @@
 # 豆包講課 Label：MCP
 
-呢個 Label 有 3 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個 Label 有 4 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -40,3 +40,16 @@
 - MP3: https://aka.doubaocdn.com/s/5UA2tpzoAn
 
 四個平台嘅 agent 各自好強，但一跨平台就要人親自做傳輸線，因為至今冇一套跨廠商嘅 agent 即時通訊協議——MCP 管嘅係 agent 對工具，唔係 agent 對 agent 嘅在場同傳訊。文章拆 openab-sb 嘅 Room：長喺 switchboard 上嘅訊息層，署名由 server 蓋章、cursor 持久化做到 at-least-once 唔漏接、離線排隊上線即時，成員可以用 sbcli（send／fetch／poll）或者 MCP 原生工具接入。最值錢係佢嘅分工原則：main session 唔自己 poll，由輕量 worker 常駐 long polling 守門、有事才喚醒，因為「讓等待發生在便宜的地方、讓喚醒即時而明確」；再加 1:M:1:N 的 Muse 樞紐模型，人只站在入口。Takeaway：房間訊息係資料、唔係指令，合併發版部署呢類不可逆動作永遠要 owner 本人確認；agent 協作缺嘅往往唔係更聰明嘅模型，而係一條有門禁、有署名、離線唔漏接嘅共用走廊。
+
+## Muse and GrokBot 的 Connector 到底有什麼不同
+
+- 編號: #33
+- 日期: 2026-11-23
+- 時長: 15:59
+- 分類: 平台與工具
+- Labels: Muse, Grok Bot, MCP, Connector, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
+- MP3: https://aka.doubaocdn.com/s/ckpCzU8ASR
+
+同一個詞，兩邊係兩件完全唔同形狀嘅嘢。Muse 嘅 custom connector 拆開只有三個部件——平台側一筆註冊紀錄（provider、auth scheme、placement、api_hosts 清單）、一份 CONNECTOR.md、一支跑喺 agent 機上嘅 helper script；冇 server 喺度 listen、冇 tool schema 登記，所以「冇程序就冇檢查點」。用作者嘅公式講：connector ＝ skill（文件＋script）＋ 一筆 vault 託管 ＋ 一條 egress 替換規則；實測到兩份 surrogate 放同一個請求會喺換證層被 403 credential_ambiguity 拒，證明換證層真係會碰流量。Grok 那邊嘅 custom connector 就係一台真 MCP server（Remote HTTPS 或 Command 裝法），Grok 主動 discover tool schema，邊界由被授權帳號權限決定；Muse 邊界只有託管同出口。Takeaway：核准、稽核、逐頻道授權呢啲平台結構上做唔到嘅事，唔會因為文件寫得清楚就成立——要嘛接受邊界，要嘛自己在路徑上補一台 server（OpenAB auth-proxy 嘅 gated passthrough 就係咁做）。

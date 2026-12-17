@@ -2,7 +2,7 @@
 
 點設計同管理 agent 嘅工作方式：派工、協作、review 同成果定義。
 
-呢個分類有 9 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個分類有 10 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 唔好再叫 Claude 摘要一封信：工程主管 Felix Rieseberg 講點樣交出真正目標
 
@@ -120,3 +120,16 @@ React Compiler 核心團隊 Lauren Tan 同 Matt Palmer 嘅直播濃縮成五點�
 - MP3: https://aka.doubaocdn.com/s/emwLLPSBia
 
 作者拆 Nader Dabit 嘅 2027 宣言同八條原則，先分清任務、產出、目標、成果四個詞——最常見嘅錯係把成果當成「大任務」，結果 agent 只優化量得到嘅嘢，越勤力越離成果遠。跟住三個訊號：工作單位由 task 變成會自我維持嘅 outcome（「Done」係狀態唔係時間點）、成果自帶驗收證明、人的注意力只給決策而系統權限必須有界。最實用嘅 takeaway：定義要倒住寫，先寫「件事已經成咗」嘅敘事，再倒推目標、產出、任務；而 2027 年嘅競爭唔在宣言寫得靚，而在邊個嘅基礎設施先把「成果」呢個單位承接得起。
+
+## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
+
+- 編號: #32
+- 日期: 2026-11-26
+- 時長: 19:07
+- 分類: 方法論與工作流、平台與工具
+- Labels: Kiro, Software Factory, Agent, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
+- MP3: https://aka.doubaocdn.com/s/V60nMcMAfK
+
+Kiro 團隊年半實戰後發現，agent 寫 code 變快的速度已經超過團隊 review 變快的速度，所以他們的定性係「可交俾 agent 嘅工作量，上限由 human attention 決定」，factory 要設計嘅唔係 agent 做更多，而係注意力花喺邊。做法係六步 lifecycle（Discover／Triage／Design／Implement／Release／Monitor）加一個外圈 Learn，把每個決策喺自己嗰步先定一部分，PR 唔再係第一個問「呢個值唔值得做」嘅地方；每一步內建 verification loop，永遠產出一頁帶 checks 證據嘅 reviewable artifact，人往往只讀嗰頁。最值得帶走嘅一條規則係升級規則：可逆嘅選擇 factory 自己決、喺 PR 頂部註明選咗咩同替代方案，只有不可逆（persisted data、public interface、security behavior）才 escalate。數字：約八成半 open items 已有 PR 自己推進、約一成四等 factory 標記嘅人決策；坦承兩個未解——決策總量變多（自嘲「人類作業產生器」）、context 同 memory 仲未解。

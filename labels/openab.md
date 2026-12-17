@@ -1,6 +1,6 @@
 # 豆包講課 Label：OpenAB
 
-呢個 Label 有 4 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個 Label 有 7 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 入場券不是領取權：oab-client 的兩段式秘密交付
 
@@ -53,3 +53,42 @@ oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨�
 - MP3: https://aka.doubaocdn.com/s/sqslslkTt7
 
 用 AI review PR 已經係日常，真正嘅問題係點組隊。文章攤開四種 pattern：單一最強模型（能力上限最高但每支 PR 都燒最貴 token、盲點等於全盲）、多 agent 全部 overall（發現高度重疊、每個都睇得淺、邊角一齊漏）、固定視角分工（解決重疊但唔睇 PR 特性，派錯視角就落空），到 PRism Review——orchestrator 先讀懂 PR、動態產生視角、按成員模型同實績派工、再彙整裁決。最值是第七節嘅真實對照：同一組四位 reviewer、同樣兩支 PR，導入前 B2 兩支都缺席、B4 把有 blocking 問題嘅 PR 判 LGTM、發現幾乎全集中在 B5 與 B11 身上；導入後 B2 一分鐘交卷逐項對照上一輪驗證，三人各自獨立抓到一個「測試仲在跑但 reject 斷言已被拔牙」嘅隱形 regression，仲有人第一次寫出連 mutation check 都定義好嘅 evidence request。Takeaway：成本失控通常因為冇分工，覆蓋不足通常因為視角唔對症——將「理解、派工、彙整、檢討」做成迴圈，兩邊可以同時成立。
+
+## 不用模型的牧羊人：openab-shepherd 的極簡，與它的三個功課
+
+- 編號: #30
+- 日期: 2026-12-01
+- 時長: 9:47
+- 分類: 平台與工具
+- Labels: OpenAB, openab-shepherd, Orchestrator, Floor Control
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.md
+- MP3: https://aka.doubaocdn.com/s/Cjb97y2Whh
+
+作者用 Erwin Wu 一篇 orchestrator 拆解文（四個問題：capability injection、agent 之間點溝通、狀態同容錯、context handoff）做鏡，照自己個 openab-shepherd——冇 model、共用單一 PTY、只信 OSC 7501 自報狀態、人類同 session 都 idle 才接手。最實用嘅 takeaway 係三個要補嘅功課：一、floor control 要 fencing 唔止優先序（遲到嘅 nudge 就係殭屍寫入，用 epoch 驗過期才放行）；二、狀態落盤要用 outbox 思維（計數器係結果，意圖同執行紀錄才係事實）；三、帳本要同 session 脫鉤（session 可以死，帳唔可以死）。作者亦老實講：極簡嘅代價係能力上限，報酬係整類故障模式根本不存在。
+
+## 去客廳打 GTA，Agent 叫你再回來：oab-nearpush 如何支援 Apple Watch 推送
+
+- 編號: #31
+- 日期: 2026-11-26
+- 時長: 6:35
+- 分類: 平台與工具
+- Labels: OpenAB, nearpush, Web Push, Apple Watch
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.md
+- MP3: https://aka.doubaocdn.com/s/YfCuVHuxn2
+
+nearpush 本來只係枱面狀態牌（display 唔係 notifier，手機鎖屏或喺背景就收唔到），所以作者用 24 小時 merge 六個 PR（PR #5–#10，PR #8 正式實作 +3,902 行），走 Web Push（VAPID）→ iPhone Web App 訂閱 → Apple Watch 鏡像通知，令你離開書房都收得到「your turn」。最實用嘅 takeaway 係三個設計：推播只掛單一出口 commit()（三條事件來源一個出口、try_send 非阻塞、ttl 過舊唔推）；隱私先設計（只有 state 過界，標題／內文／URL／sender／host 永不序列化，payload pad 到 1,024 bytes，點開只回根路徑）；不吵（dedupe 令重複 all_set 只震一次但照樣入 store、每訂閱獨立 lane、60 秒 20 次上限、失敗只重試一次）。作者亦老實標明：實作已 merge、215 個 test passed，但 Apple／實機驗收同部署未完成。
+
+## 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode
+
+- 編號: #34
+- 日期: 2026-11-22
+- 時長: 13:34
+- 分類: 平台與工具
+- Labels: OpenAB, auth-proxy, Muse, Gated Passthrough, 核准閘門
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
+- MP3: https://aka.doubaocdn.com/s/WM99hV9mvj
+
+Muse 平台自己嘅敏感動作有原生核准 gate，但 custom connector 嘅流量唔在呢道 gate 範圍之內——connector 一授權，佢發嘅 API call 就當正常流量直接執行，即係 agent 經 connector 寫嘢出去，路徑上冇任何系統層檢查點。呢篇就係補呢個洞：auth-proxy 加 gated passthrough，請求先過 gate，寫入類一律 hold，owner 喺 Telegram 㩒 Approve 才轉送，拒絕回 423、逾時回 410、兩者都啟動六十秒 cooldown。兩個實測 takeaway 好值得記：第一，Muse 一個 connector 只可以放一個 secret，同一個請求帶兩份 surrogate 會喺 egress 換證層被 credential_ambiguity 拒，所以要用 option B——用 token 嘅 SHA-256 雜湊認人，gate 由頭到尾唔保管任何憑證；第二，核准管道由網頁登入改為 Telegram 掣之後，轉送時間由經常爆九十秒窗口變成約十二秒，證明瓶頸在人唔在 gate。最值錢反而係佢把限制寫得同功能一樣清楚：gate 約束嘅係 agent 唔係平台、舊直連 connector 一日唔移除都仲有繞路、token identity 只係 pilot、唔宣稱 exactly-once。

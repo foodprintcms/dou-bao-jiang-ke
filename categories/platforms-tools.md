@@ -2,7 +2,7 @@
 
 Claude、Muse、Antigravity、GrokBot、OpenAB 等平台同工具嘅落地用法。
 
-呢個分類有 23 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個分類有 29 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -302,3 +302,81 @@ Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只�
 - MP3: https://aka.doubaocdn.com/s/OtfMrTP4qt
 
 Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作者唔當呢個係「又多一個 AI 寫程式」嘅整合，而係拆出三個訊號：分工（平台做機械轉換、agent 做需要判斷嘅落地工作，中間用「計畫先核准」做交接面）、證據（每個 PR 變 review task，附 diff、CI、測試同實際運行截圖或錄影，merge 同部署決定權留喺工程師手）、邊界（orchestrator 跑喺你帳號嘅 AgentCore Runtime，Devin 由頭到尾唔持有 AWS 憑證，走 OIDC）。最實用嘅 takeaway 係開場嗰三關：legacy 現代化唔止 migration，build 綠燈同 unit test 全過證明唔到你登入得到，好多專案係死在搬過去之後冇人敢上線、冇人治理得到——瓶頸由「轉換」移到「落地」，而落地正被重新定義。文內亦老實標明官方口徑、未實測，同 Devin 未驗到真 Cognito 登入時會標 unverified。
+
+## 不用模型的牧羊人：openab-shepherd 的極簡，與它的三個功課
+
+- 編號: #30
+- 日期: 2026-12-01
+- 時長: 9:47
+- 分類: 平台與工具
+- Labels: OpenAB, openab-shepherd, Orchestrator, Floor Control
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.md
+- MP3: https://aka.doubaocdn.com/s/Cjb97y2Whh
+
+作者用 Erwin Wu 一篇 orchestrator 拆解文（四個問題：capability injection、agent 之間點溝通、狀態同容錯、context handoff）做鏡，照自己個 openab-shepherd——冇 model、共用單一 PTY、只信 OSC 7501 自報狀態、人類同 session 都 idle 才接手。最實用嘅 takeaway 係三個要補嘅功課：一、floor control 要 fencing 唔止優先序（遲到嘅 nudge 就係殭屍寫入，用 epoch 驗過期才放行）；二、狀態落盤要用 outbox 思維（計數器係結果，意圖同執行紀錄才係事實）；三、帳本要同 session 脫鉤（session 可以死，帳唔可以死）。作者亦老實講：極簡嘅代價係能力上限，報酬係整類故障模式根本不存在。
+
+## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
+
+- 編號: #32
+- 日期: 2026-11-26
+- 時長: 19:07
+- 分類: 方法論與工作流、平台與工具
+- Labels: Kiro, Software Factory, Agent, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
+- MP3: https://aka.doubaocdn.com/s/V60nMcMAfK
+
+Kiro 團隊年半實戰後發現，agent 寫 code 變快的速度已經超過團隊 review 變快的速度，所以他們的定性係「可交俾 agent 嘅工作量，上限由 human attention 決定」，factory 要設計嘅唔係 agent 做更多，而係注意力花喺邊。做法係六步 lifecycle（Discover／Triage／Design／Implement／Release／Monitor）加一個外圈 Learn，把每個決策喺自己嗰步先定一部分，PR 唔再係第一個問「呢個值唔值得做」嘅地方；每一步內建 verification loop，永遠產出一頁帶 checks 證據嘅 reviewable artifact，人往往只讀嗰頁。最值得帶走嘅一條規則係升級規則：可逆嘅選擇 factory 自己決、喺 PR 頂部註明選咗咩同替代方案，只有不可逆（persisted data、public interface、security behavior）才 escalate。數字：約八成半 open items 已有 PR 自己推進、約一成四等 factory 標記嘅人決策；坦承兩個未解——決策總量變多（自嘲「人類作業產生器」）、context 同 memory 仲未解。
+
+## 去客廳打 GTA，Agent 叫你再回來：oab-nearpush 如何支援 Apple Watch 推送
+
+- 編號: #31
+- 日期: 2026-11-26
+- 時長: 6:35
+- 分類: 平台與工具
+- Labels: OpenAB, nearpush, Web Push, Apple Watch
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.md
+- MP3: https://aka.doubaocdn.com/s/YfCuVHuxn2
+
+nearpush 本來只係枱面狀態牌（display 唔係 notifier，手機鎖屏或喺背景就收唔到），所以作者用 24 小時 merge 六個 PR（PR #5–#10，PR #8 正式實作 +3,902 行），走 Web Push（VAPID）→ iPhone Web App 訂閱 → Apple Watch 鏡像通知，令你離開書房都收得到「your turn」。最實用嘅 takeaway 係三個設計：推播只掛單一出口 commit()（三條事件來源一個出口、try_send 非阻塞、ttl 過舊唔推）；隱私先設計（只有 state 過界，標題／內文／URL／sender／host 永不序列化，payload pad 到 1,024 bytes，點開只回根路徑）；不吵（dedupe 令重複 all_set 只震一次但照樣入 store、每訂閱獨立 lane、60 秒 20 次上限、失敗只重試一次）。作者亦老實標明：實作已 merge、215 個 test passed，但 Apple／實機驗收同部署未完成。
+
+## Muse and GrokBot 的 Connector 到底有什麼不同
+
+- 編號: #33
+- 日期: 2026-11-23
+- 時長: 15:59
+- 分類: 平台與工具
+- Labels: Muse, Grok Bot, MCP, Connector, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
+- MP3: https://aka.doubaocdn.com/s/ckpCzU8ASR
+
+同一個詞，兩邊係兩件完全唔同形狀嘅嘢。Muse 嘅 custom connector 拆開只有三個部件——平台側一筆註冊紀錄（provider、auth scheme、placement、api_hosts 清單）、一份 CONNECTOR.md、一支跑喺 agent 機上嘅 helper script；冇 server 喺度 listen、冇 tool schema 登記，所以「冇程序就冇檢查點」。用作者嘅公式講：connector ＝ skill（文件＋script）＋ 一筆 vault 託管 ＋ 一條 egress 替換規則；實測到兩份 surrogate 放同一個請求會喺換證層被 403 credential_ambiguity 拒，證明換證層真係會碰流量。Grok 那邊嘅 custom connector 就係一台真 MCP server（Remote HTTPS 或 Command 裝法），Grok 主動 discover tool schema，邊界由被授權帳號權限決定；Muse 邊界只有託管同出口。Takeaway：核准、稽核、逐頻道授權呢啲平台結構上做唔到嘅事，唔會因為文件寫得清楚就成立——要嘛接受邊界，要嘛自己在路徑上補一台 server（OpenAB auth-proxy 嘅 gated passthrough 就係咁做）。
+
+## 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode
+
+- 編號: #34
+- 日期: 2026-11-22
+- 時長: 13:34
+- 分類: 平台與工具
+- Labels: OpenAB, auth-proxy, Muse, Gated Passthrough, 核准閘門
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
+- MP3: https://aka.doubaocdn.com/s/WM99hV9mvj
+
+Muse 平台自己嘅敏感動作有原生核准 gate，但 custom connector 嘅流量唔在呢道 gate 範圍之內——connector 一授權，佢發嘅 API call 就當正常流量直接執行，即係 agent 經 connector 寫嘢出去，路徑上冇任何系統層檢查點。呢篇就係補呢個洞：auth-proxy 加 gated passthrough，請求先過 gate，寫入類一律 hold，owner 喺 Telegram 㩒 Approve 才轉送，拒絕回 423、逾時回 410、兩者都啟動六十秒 cooldown。兩個實測 takeaway 好值得記：第一，Muse 一個 connector 只可以放一個 secret，同一個請求帶兩份 surrogate 會喺 egress 換證層被 credential_ambiguity 拒，所以要用 option B——用 token 嘅 SHA-256 雜湊認人，gate 由頭到尾唔保管任何憑證；第二，核准管道由網頁登入改為 Telegram 掣之後，轉送時間由經常爆九十秒窗口變成約十二秒，證明瓶頸在人唔在 gate。最值錢反而係佢把限制寫得同功能一樣清楚：gate 約束嘅係 agent 唔係平台、舊直連 connector 一日唔移除都仲有繞路、token identity 只係 pilot、唔宣稱 exactly-once。
+
+## 只動口，不動手：Kiro Crew 的 conductor mode
+
+- 編號: #35
+- 日期: 2026-11-20
+- 時長: 12:12
+- 分類: 平台與工具
+- Labels: Kiro, Kiro Crew, Conductor Mode, Outer Layer
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.md
+- MP3: https://aka.doubaocdn.com/s/hhY6xuVUbV
+
+Kiro Crew 十一月五號以 Ultra Mode 預覽推出、十五日後改名 conductor mode 並預設開啟——佢補嘅係 chat（單一任務）同 Kiro bot（無期限責任）之間嗰格：有終點、但大到一個 session 做唔完、可以拆成平行工作嘅目標。做法可以壓成一句「一本帳、一隊 worker、一道驗收」：目標拆成 task 加完成條件寫入 work ledger，worker 各自喺自己 session 做工、用 work_report 報 progress／done／blocked／question，conductor 一次 work_ledger_read 讀完整塊 Board；worker 話 done 唔算數，要 accept_eval 拿證據逐項對完成條件，同一 task 驗收三次失敗直接 rejected，出錯只重規劃出錯嗰一項。最值錢係官方自曝嘅五個教訓：conductor 唔寫 code（落場踢球就冇人睇全場）、回報走結構化紀錄唔讀 transcript、計畫同狀態放 chat 之外、硬規則由系統強制唔靠 prompt、放寬安全邊界唔歸協調者簽。

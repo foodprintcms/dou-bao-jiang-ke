@@ -1,6 +1,6 @@
 # 豆包講課 Label：Muse
 
-呢個 Label 有 8 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個 Label 有 10 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -105,3 +105,29 @@ Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只�
 - MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
 
 作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。
+
+## Muse and GrokBot 的 Connector 到底有什麼不同
+
+- 編號: #33
+- 日期: 2026-11-23
+- 時長: 15:59
+- 分類: 平台與工具
+- Labels: Muse, Grok Bot, MCP, Connector, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
+- MP3: https://aka.doubaocdn.com/s/ckpCzU8ASR
+
+同一個詞，兩邊係兩件完全唔同形狀嘅嘢。Muse 嘅 custom connector 拆開只有三個部件——平台側一筆註冊紀錄（provider、auth scheme、placement、api_hosts 清單）、一份 CONNECTOR.md、一支跑喺 agent 機上嘅 helper script；冇 server 喺度 listen、冇 tool schema 登記，所以「冇程序就冇檢查點」。用作者嘅公式講：connector ＝ skill（文件＋script）＋ 一筆 vault 託管 ＋ 一條 egress 替換規則；實測到兩份 surrogate 放同一個請求會喺換證層被 403 credential_ambiguity 拒，證明換證層真係會碰流量。Grok 那邊嘅 custom connector 就係一台真 MCP server（Remote HTTPS 或 Command 裝法），Grok 主動 discover tool schema，邊界由被授權帳號權限決定；Muse 邊界只有託管同出口。Takeaway：核准、稽核、逐頻道授權呢啲平台結構上做唔到嘅事，唔會因為文件寫得清楚就成立——要嘛接受邊界，要嘛自己在路徑上補一台 server（OpenAB auth-proxy 嘅 gated passthrough 就係咁做）。
+
+## 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode
+
+- 編號: #34
+- 日期: 2026-11-22
+- 時長: 13:34
+- 分類: 平台與工具
+- Labels: OpenAB, auth-proxy, Muse, Gated Passthrough, 核准閘門
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
+- MP3: https://aka.doubaocdn.com/s/WM99hV9mvj
+
+Muse 平台自己嘅敏感動作有原生核准 gate，但 custom connector 嘅流量唔在呢道 gate 範圍之內——connector 一授權，佢發嘅 API call 就當正常流量直接執行，即係 agent 經 connector 寫嘢出去，路徑上冇任何系統層檢查點。呢篇就係補呢個洞：auth-proxy 加 gated passthrough，請求先過 gate，寫入類一律 hold，owner 喺 Telegram 㩒 Approve 才轉送，拒絕回 423、逾時回 410、兩者都啟動六十秒 cooldown。兩個實測 takeaway 好值得記：第一，Muse 一個 connector 只可以放一個 secret，同一個請求帶兩份 surrogate 會喺 egress 換證層被 credential_ambiguity 拒，所以要用 option B——用 token 嘅 SHA-256 雜湊認人，gate 由頭到尾唔保管任何憑證；第二，核准管道由網頁登入改為 Telegram 掣之後，轉送時間由經常爆九十秒窗口變成約十二秒，證明瓶頸在人唔在 gate。最值錢反而係佢把限制寫得同功能一樣清楚：gate 約束嘅係 agent 唔係平台、舊直連 connector 一日唔移除都仲有繞路、token identity 只係 pilot、唔宣稱 exactly-once。

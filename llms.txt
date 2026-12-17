@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- 唔好再叫 Claude 摘要一封信：工程主管 Felix Rieseberg 講點樣交出真正目標 (2026-12-16, 9:11)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/21.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/21.md
+  - https://aka.doubaocdn.com/s/8p3WxbHghI
 - Muse AI 熱潮同 GTA 家務 App：方便到令人驚，定係懶到冇晒自己？ (2026-12-16, 12:50)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/20.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/20.md

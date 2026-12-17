@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂 (2026-12-16, 9:15)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/22.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/22.md
+  - https://aka.doubaocdn.com/s/sqAmKTgYe8
 - 唔好再叫 Claude 摘要一封信：工程主管 Felix Rieseberg 講點樣交出真正目標 (2026-12-16, 9:11)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/21.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/21.md

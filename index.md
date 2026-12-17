@@ -2,6 +2,7 @@
 
 mp3 講課收藏，公開鏡像。
 
+- [我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/22.html)（2026-12-16，9:15）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/22.md) · [MP3](https://aka.doubaocdn.com/s/sqAmKTgYe8)
 - [唔好再叫 Claude 摘要一封信：工程主管 Felix Rieseberg 講點樣交出真正目標](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/21.html)（2026-12-16，9:11）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/21.md) · [MP3](https://aka.doubaocdn.com/s/8p3WxbHghI)
 - [Muse AI 熱潮同 GTA 家務 App：方便到令人驚，定係懶到冇晒自己？](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/20.html)（2026-12-16，12:50）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/20.md) · [MP3](https://aka.doubaocdn.com/s/dBku8rHsCV)
 - [Lauren Tan 點樣由唔信 agent，走到俾 agent 自動 merge PR：pstack、verification 同硬約束](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/19.html)（2026-12-16，12:53）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/19.md) · [MP3](https://aka.doubaocdn.com/s/Jen0GKmSYV)

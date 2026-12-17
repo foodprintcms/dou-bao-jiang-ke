@@ -98,6 +98,10 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
   - https://aka.doubaocdn.com/s/qyb5XUCpfj
+- 轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號 (2026-12-02, 6:51)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.md
+  - https://aka.doubaocdn.com/s/OtfMrTP4qt
 - 把工藝投注在定義成果上，而不是執行任務上：Outcome Engineering 的三個訊號 (2026-12-02, 10:04)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.md

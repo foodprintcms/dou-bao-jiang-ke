@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- Bot 有自己 login、入 Slack、慢慢賺權限：Grok Bot 團隊講 AI coworker 點入公司 (2026-12-16, 8:45)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/18.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/18.md
+  - https://aka.doubaocdn.com/s/fVRlJPh05P
 - 信任唔係靠感覺：Anthropic 點樣逐步放手俾 Claude 做團隊 agent (2026-12-16, 12:08)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.md

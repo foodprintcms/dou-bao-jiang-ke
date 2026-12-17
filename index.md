@@ -2,6 +2,7 @@
 
 mp3 講課收藏，公開鏡像。
 
+- [Bot 有自己 login、入 Slack、慢慢賺權限：Grok Bot 團隊講 AI coworker 點入公司](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/18.html)（2026-12-16，8:45）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/18.md) · [MP3](https://aka.doubaocdn.com/s/fVRlJPh05P)
 - [信任唔係靠感覺：Anthropic 點樣逐步放手俾 Claude 做團隊 agent](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.html)（2026-12-16，12:08）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.md) · [MP3](https://aka.doubaocdn.com/s/VHmjVPIHlC)
 - [Agent 可以改自己嘅工具，但唔可以自己擴大權力：第三方拆解 Meta Muse 權限架構](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.html)（2026-12-16，8:59）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.md) · [MP3](https://aka.doubaocdn.com/s/MA2DAUC0SQ)
 - [由 micromanage 一個 agent 到瞓覺都 merge：Lauren Tan（poteto）嘅 trust ladder、verification skill 同 full autopilot 深入教學](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.html)（2026-12-16，21:07）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.md) · [MP3](https://aka.doubaocdn.com/s/GVKVFnRqUx)

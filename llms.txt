@@ -1,6 +1,103 @@
 # 豆包講課
 
-Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
+Agent-readable public mirror of an mp3 lecture collection. Pick a category or label index first, then fetch lectures in HTML or Markdown with direct mp3 links. All URLs are absolute.
+
+- 主頁（搜尋／篩選／連播）: https://foodprintcms.github.io/dou-bao-jiang-ke/
+- Markdown 主索引: https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+
+## 分類索引
+
+- 信任、驗證與權限（10 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/trust-verification.md
+- 方法論與工作流（9 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/methodology-workflow.md
+- 平台與工具（23 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/platforms-tools.md
+- 深入教學與實作（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/deep-teaching.md
+- 人物與案例（10 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/people-cases.md
+- 產業生態與趨勢（8 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/industry-trends.md
+
+## Label 索引
+
+- AI Agent（13 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent.md
+- Muse（8 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/muse.md
+- 閱讀筆記（6 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/reading-notes.md
+- AWS（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/aws.md
+- Lauren Tan（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/lauren-tan.md
+- OpenAB（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/openab.md
+- 安全設計（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/security-design.md
+- AI agent（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-2.md
+- AI Agents（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agents.md
+- GrokBot（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/grokbot.md
+- MCP（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/mcp.md
+- 軟件工程（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/software-engineering.md
+- bot 身份（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/bot-identity.md
+- Cognition（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/cognition.md
+- Devin（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/devin.md
+- Grok Bot（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/grok-bot.md
+- openab-sb（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/openab-sb.md
+- pstack（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/pstack.md
+- re:Invent（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/re-invent.md
+- 深入教學（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/deep-teaching-label.md
+- agent workflow（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-workflow.md
+- Agent 協作（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-collaboration.md
+- agent 權限（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-permissions.md
+- AI agent workflow（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-workflow.md
+- AI agent 信任（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-trust.md
+- AI agent 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-security.md
+- AI agents（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agents-2.md
+- AI coworker（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-coworker.md
+- AI 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-security.md
+- AI 工作流程（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-workflow.md
+- AI 編程（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-coding.md
+- Anthropic（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/anthropic.md
+- Antigravity（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/antigravity.md
+- CI（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ci.md
+- Claude（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/claude.md
+- Claude Code（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/claude-code.md
+- Claude Tag（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/claude-tag.md
+- Custom Connector（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/custom-connector.md
+- evals（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/evals.md
+- FAQ（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/faq.md
+- Google Antigravity（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/google-antigravity.md
+- GTA（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/gta.md
+- Hermes（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hermes.md
+- Hook（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hook.md
+- least privilege（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/least-privilege.md
+- long polling（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/long-polling.md
+- Managed Agents（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/managed-agents.md
+- Marketplace（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/marketplace.md
+- Meta Muse（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/meta-muse.md
+- Muse AI（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/muse-ai.md
+- Muse Charm（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/muse-charm.md
+- OAB Connect（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/oab-connect.md
+- oab-client（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/oab-client.md
+- Outcome Engineering（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/outcome-engineering.md
+- PR Review（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/pr-review.md
+- PRism Review（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/prism-review.md
+- Prompt 技巧（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/prompt-tips.md
+- Rex（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/rex.md
+- Robinhood（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/robinhood.md
+- Software Factory（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/software-factory.md
+- Tart（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/tart.md
+- Threads API（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/threads-api.md
+- trust ladder（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/trust-ladder.md
+- verification（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/verification.md
+- 信任機制（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/trust-mechanism.md
+- 夥伴生態（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/partner-ecosystem.md
+- 安全架構（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/security-architecture.md
+- 排程（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/scheduling.md
+- 架構設計（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/architecture-design.md
+- 權限架構（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/permissions-architecture.md
+- 權限與信任（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/permissions-trust.md
+- 現代化（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/modernization.md
+- 產業觀察（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/industry-observation.md
+- 直播實作（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/live-build.md
+- 研發團隊（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/engineering-teams.md
+- 終端機（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/terminal.md
+- 資料（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/data.md
+- 趨勢（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/trends.md
+- 開源（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/open-source.md
+- 香港花生（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hong-kong-buzz.md
+
+## 全部講課（最新優先）
 
 - 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂 (2026-12-16, 9:15)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/22.html

@@ -1,149 +1,478 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>豆包講課</title><meta name="description" content="豆包講課公開鏡像：mp3 講課收藏，俾人同 agent 都可以直接聽同讀。">
-<style>body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang HK','Microsoft JhengHei',sans-serif;line-height:1.75;color:#3a2430;background:linear-gradient(180deg,#fff0f5 0,#fdf7fa 320px,#fdf7fa 100%);margin:0;padding:28px 16px 64px}main{max-width:760px;margin:0 auto}h1{font-size:1.8rem;color:#8a2a52;margin-bottom:.2em}h2{font-size:1.25rem;color:#8a2a52;margin:.2em 0}a{color:#c2437b}.meta{color:#96707f;font-size:.92rem}.labels span{display:inline-block;background:#ffe0ec;color:#8a2a52;border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:.85rem}.card{background:#fff;border:1px solid #ffd6e6;border-radius:16px;padding:20px 22px;margin:18px 0;box-shadow:0 2px 10px rgba(194,67,123,.08)}audio{width:100%;margin:10px 0}input[type=search]{width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid #f2b8d0;border-radius:999px;font-size:1rem;background:#fff}footer{margin-top:3em;color:#96707f;font-size:.9rem}</style></head><body><main>
-<h1>🌸 豆包講課</h1><p>mp3 講課收藏，撳播放即聽；每課有自己嘅網址同 Markdown 版。</p>
-<input type="search" id="q" placeholder="搜尋標題、簡介、Label…" aria-label="搜尋">
-<article class="card" data-search="我讓 muse 管理我的 robinhood 股票帳戶了：真下單，靠爆炸半徑封頂 作者唔係做模擬盤，而係真金白銀將 robinhood 嘅 agentic 戶口交俾 muse 落單，敢交出去嘅理由唔係信模型，而係先將最壞情況封頂：agent 只可以喺專用戶口交易（主戶口喺平台層就係不可交易）、工具白名單只放行股票買入同撤單兩個寫入、風險由金卡百分之三現金回贈（累計三百一十六蚊美金）封頂。最實用嘅一段係佢試完逐單核准一日就拆掉——因為 approval fatigue 令人唔睇內容就撳批，改成「邊界內自主、成交後回報」，把把關位置由每一筆單搬去戶口結構同策略邊界。仲有三層監控（每分鐘價格、每小時新聞、每日收市健檢）同第一日升百分之零點六二嘅成績單，以及三個實戰坑：investor profile 未填會被擋單、mcp 冇價格串流只可以 polling、rate limit 冇官方數字。 ai agent muse robinhood mcp 安全設計 閱讀筆記"><p class="meta">2026-12-16 · 9:15</p>
-<h2><a href="tracks/22.html">我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂</a></h2>
-<p>作者唔係做模擬盤，而係真金白銀將 Robinhood 嘅 Agentic 戶口交俾 Muse 落單，敢交出去嘅理由唔係信模型，而係先將最壞情況封頂：agent 只可以喺專用戶口交易（主戶口喺平台層就係不可交易）、工具白名單只放行股票買入同撤單兩個寫入、風險由金卡百分之三現金回贈（累計三百一十六蚊美金）封頂。最實用嘅一段係佢試完逐單核准一日就拆掉——因為 approval fatigue 令人唔睇內容就撳批，改成「邊界內自主、成交後回報」，把把關位置由每一筆單搬去戶口結構同策略邊界。仲有三層監控（每分鐘價格、每小時新聞、每日收市健檢）同第一日升百分之零點六二嘅成績單，以及三個實戰坑：investor profile 未填會被擋單、MCP 冇價格串流只可以 polling、rate limit 冇官方數字。</p><p class="labels"><span>AI Agent</span><span>Muse</span><span>Robinhood</span><span>MCP</span><span>安全設計</span><span>閱讀筆記</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/sqAmKTgYe8?cb=1"></audio>
-<p><a href="tracks/22.html">課程頁</a> · <a href="tracks/22.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/sqAmKTgYe8?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="唔好再叫 claude 摘要一封信：工程主管 felix rieseberg 講點樣交出真正目標 anthropic 負責 claude.ai、cowork 同 claude code desktop 工程嘅 felix rieseberg 喺訪談度診斷：好多人用緊最強嘅模型，做緊嘅卻係二零二四年嗰種細任務。佢提出三招——唔做 ai 嘅輸送帶（俾 ai 直接接觸成批原始資料）、用對抗式審查開幾條新線程去「證明份成品係錯」再加裁判篩選、同埋將角色扮演 prompt 換成真係用專家嘅工具。最實用嘅 takeaway 係佢嗰個自我檢查問題：你份工入面，邊度你只係一條輸送帶？仲有一句好中：將目標一直推到撞天花板為止，撞到唔算失敗，係證明你企喺最前線。 claude ai 工作流程 prompt 技巧 ai agent"><p class="meta">2026-12-16 · 9:11</p>
-<h2><a href="tracks/21.html">唔好再叫 Claude 摘要一封信：工程主管 Felix Rieseberg 講點樣交出真正目標</a></h2>
-<p>Anthropic 負責 Claude.ai、Cowork 同 Claude Code Desktop 工程嘅 Felix Rieseberg 喺訪談度診斷：好多人用緊最強嘅模型，做緊嘅卻係二零二四年嗰種細任務。佢提出三招——唔做 AI 嘅輸送帶（俾 AI 直接接觸成批原始資料）、用對抗式審查開幾條新線程去「證明份成品係錯」再加裁判篩選、同埋將角色扮演 prompt 換成真係用專家嘅工具。最實用嘅 takeaway 係佢嗰個自我檢查問題：你份工入面，邊度你只係一條輸送帶？仲有一句好中：將目標一直推到撞天花板為止，撞到唔算失敗，係證明你企喺最前線。</p><p class="labels"><span>Claude</span><span>AI 工作流程</span><span>Prompt 技巧</span><span>AI Agent</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/8p3WxbHghI?cb=1"></audio>
-<p><a href="tracks/21.html">課程頁</a> · <a href="tracks/21.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/8p3WxbHghI?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="muse ai 熱潮同 gta 家務 app：方便到令人驚，定係懶到冇晒自己？ 香港花生《大君伐》用大半節傾 meta 旗下 muse ai 點解突然洗版 threads、ig 同連登，再用一個將家務變成 gta 地圖任務嘅 app 收尾。主持唔係反科技，佢認同 muse 真係幫到手——訂枱、格價、規劃行程、二十四小時睇住優惠都做埋，但最擔心係權限同資料：俾咗 facebook、ig 權限之後，佢可以代你出 post，錯咗都係你自己授權。最實用嘅 takeaway 係「免費 token 係養習慣嘅餌」同「等吓先買第一批」，另外一段講 ai 剪片將新手由零拉到五十分、反而夾死苦練多年嘅中間層，好值得聽。 muse ai ai agent 香港花生 gta"><p class="meta">2026-12-16 · 12:50</p>
-<h2><a href="tracks/20.html">Muse AI 熱潮同 GTA 家務 App：方便到令人驚，定係懶到冇晒自己？</a></h2>
-<p>香港花生《大君伐》用大半節傾 Meta 旗下 Muse AI 點解突然洗版 Threads、IG 同連登，再用一個將家務變成 GTA 地圖任務嘅 App 收尾。主持唔係反科技，佢認同 Muse 真係幫到手——訂枱、格價、規劃行程、二十四小時睇住優惠都做埋，但最擔心係權限同資料：俾咗 Facebook、IG 權限之後，佢可以代你出 post，錯咗都係你自己授權。最實用嘅 takeaway 係「免費 token 係養習慣嘅餌」同「等吓先買第一批」，另外一段講 AI 剪片將新手由零拉到五十分、反而夾死苦練多年嘅中間層，好值得聽。</p><p class="labels"><span>Muse AI</span><span>AI agent</span><span>香港花生</span><span>GTA</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/dBku8rHsCV?cb=1"></audio>
-<p><a href="tracks/20.html">課程頁</a> · <a href="tracks/20.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/dBku8rHsCV?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="lauren tan 點樣由唔信 agent，走到俾 agent 自動 merge pr：pstack、verification 同硬約束 約五十六分鐘嘅 workshop，表面賣點係「瞓覺都 ship code」，正片真正講嘅係信任點樣建立：先寫 verification skill 教 agent 真係跑起個 app、攞 trace 驗證，再用 skills 加 evals 管住行為，最後將規矩寫入架構同 ci，先敢放大到 cloud agents 同 auto-merge。最實用嘅兩條次序：一係「本地睇住驗證 → 上 cloud 接 bug report → 自動 merge」，未信得過本地 agent 就唔好一嚟 spawn 幾百個，只會燒 token；二係每次想喺 pr 留言糾正同一類問題，就唔好留言，改成 lint rule、ci failure 或者架構上令佢根本唔可能發生。作者亦老實講自己喺 ai lab 有近乎無限 token、重構用咗六百幾個 pr，普通團隊要自己計 roi。 lauren tan pstack grokbot ai agents grok bot 軟件工程"><p class="meta">2026-12-16 · 12:53</p>
-<h2><a href="tracks/19.html">Lauren Tan 點樣由唔信 agent，走到俾 agent 自動 merge PR：pstack、verification 同硬約束</a></h2>
-<p>約五十六分鐘嘅 workshop，表面賣點係「瞓覺都 ship code」，正片真正講嘅係信任點樣建立：先寫 verification skill 教 agent 真係跑起個 app、攞 trace 驗證，再用 skills 加 evals 管住行為，最後將規矩寫入架構同 CI，先敢放大到 cloud agents 同 auto-merge。最實用嘅兩條次序：一係「本地睇住驗證 → 上 cloud 接 bug report → 自動 merge」，未信得過本地 agent 就唔好一嚟 spawn 幾百個，只會燒 token；二係每次想喺 PR 留言糾正同一類問題，就唔好留言，改成 lint rule、CI failure 或者架構上令佢根本唔可能發生。作者亦老實講自己喺 AI lab 有近乎無限 token、重構用咗六百幾個 PR，普通團隊要自己計 ROI。</p><p class="labels"><span>Lauren Tan</span><span>pstack</span><span>GrokBot</span><span>AI agents</span><span>Grok Bot</span><span>軟件工程</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/Jen0GKmSYV?cb=1"></audio>
-<p><a href="tracks/19.html">課程頁</a> · <a href="tracks/19.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/Jen0GKmSYV?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="bot 有自己 login、入 slack、慢慢賺權限：grok bot 團隊講 ai coworker 點入公司 y combinator lightcone 訪問 grok bot 核心團隊 lauren tan 同 roman ugarte，講嘅唔再係個人點用幾十個 agent ship code，而係公司點樣接納一班 bot 做同事：bot 要有自己嘅 slack identity、自己嘅 login 同預算，工作單位係 bot 唔係 chat。最實用嘅係「信任三步」框架——先 read-only 冇真 access、再可以 end-to-end 完成任務、最後才擁有成個 job responsibility，roman 自己都話第三步仲好遠；佢哋嘅捷徑係先問「如果係真人，你會點做？」，按角色同年資 scope credentials，唔好一開始俾晒。第二個 takeaway 係目標同權限要同步升級：task 升 objective 升 job 嗰條梯，另一面就係權力有幾大，兩邊唔同步就會出事。 lauren tan grokbot ai coworker bot 身份 grok bot 權限與信任"><p class="meta">2026-12-16 · 8:45</p>
-<h2><a href="tracks/18.html">Bot 有自己 login、入 Slack、慢慢賺權限：Grok Bot 團隊講 AI coworker 點入公司</a></h2>
-<p>Y Combinator Lightcone 訪問 Grok Bot 核心團隊 Lauren Tan 同 Roman Ugarte，講嘅唔再係個人點用幾十個 agent ship code，而係公司點樣接納一班 bot 做同事：bot 要有自己嘅 Slack identity、自己嘅 login 同預算，工作單位係 bot 唔係 chat。最實用嘅係「信任三步」框架——先 read-only 冇真 access、再可以 end-to-end 完成任務、最後才擁有成個 job responsibility，Roman 自己都話第三步仲好遠；佢哋嘅捷徑係先問「如果係真人，你會點做？」，按角色同年資 scope credentials，唔好一開始俾晒。第二個 takeaway 係目標同權限要同步升級：task 升 objective 升 job 嗰條梯，另一面就係權力有幾大，兩邊唔同步就會出事。</p><p class="labels"><span>Lauren Tan</span><span>GrokBot</span><span>AI coworker</span><span>bot 身份</span><span>Grok Bot</span><span>權限與信任</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/fVRlJPh05P?cb=1"></audio>
-<p><a href="tracks/18.html">課程頁</a> · <a href="tracks/18.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/fVRlJPh05P?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="信任唔係靠感覺：anthropic 點樣逐步放手俾 claude 做團隊 agent ai engineer 對談，anthropic 嘅 cat wu 同 thariq shihipar 講嘅唔係新模型幾勁，而係信任點樣一步步賺返嚟：先有 evals、red-teaming 同 sandbox 證據，逐個檔案範圍確認自動 review 捉得晒問題，先至喺嗰啲範圍收起人手 review，核心改動照樣要 code owner 批。最實用嘅一件事係「閉環」——出事唔係加人，而係改 reviewer、將肇事 pr 塞入 eval set，確保下次捉到、之後改 reviewer 亦唔會 regress。第二個 takeaway 係 auto mode 唔係 yolo：每個 tool call 都有 classifier 連對話上下文判斷，同一個 git push 喺「push 上去」同「唔好 push」兩種語境會得出相反結論；但 anthropic 自己都認唔係捉到百分百，而片入面所有數字（六成半 pr、八成 system prompt 縮減）都係自述、範圍好窄，唔好照抄。 anthropic claude code 信任機制 evals ai agent 信任 claude tag"><p class="meta">2026-12-16 · 12:08</p>
-<h2><a href="tracks/17.html">信任唔係靠感覺：Anthropic 點樣逐步放手俾 Claude 做團隊 agent</a></h2>
-<p>AI Engineer 對談，Anthropic 嘅 Cat Wu 同 Thariq Shihipar 講嘅唔係新模型幾勁，而係信任點樣一步步賺返嚟：先有 evals、red-teaming 同 sandbox 證據，逐個檔案範圍確認自動 review 捉得晒問題，先至喺嗰啲範圍收起人手 review，核心改動照樣要 code owner 批。最實用嘅一件事係「閉環」——出事唔係加人，而係改 reviewer、將肇事 PR 塞入 eval set，確保下次捉到、之後改 reviewer 亦唔會 regress。第二個 takeaway 係 Auto Mode 唔係 YOLO：每個 tool call 都有 classifier 連對話上下文判斷，同一個 git push 喺「push 上去」同「唔好 push」兩種語境會得出相反結論；但 Anthropic 自己都認唔係捉到百分百，而片入面所有數字（六成半 PR、八成 system prompt 縮減）都係自述、範圍好窄，唔好照抄。</p><p class="labels"><span>Anthropic</span><span>Claude Code</span><span>信任機制</span><span>evals</span><span>AI agent 信任</span><span>Claude Tag</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/VHmjVPIHlC?cb=1"></audio>
-<p><a href="tracks/17.html">課程頁</a> · <a href="tracks/17.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/VHmjVPIHlC?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="agent 可以改自己嘅工具，但唔可以自己擴大權力：第三方拆解 meta muse 權限架構 turing post《attention span》嘅第三方分析片，拆解 muse 可以自己寫工具、改工作環境、搵新路線，但「識做」唔等於「准做」。最核心一句係「muse 改唔到 sentinel，呢句就係成個架構」——權限檢查如果住喺 agent 可重寫嘅工具入面，重寫工具就連檢查一齊重寫，所以權威要搬去可編輯環境之外。三個實用提醒：模型只見 surrogate token 唔見真憑證，所以洩漏鎖匙被切斷，但濫用合法權限仍然要另一條防線；process 讀過私人資料會被標記 tainted，之後再出網要重新審視，因為搜尋 query 本身已帶機密；「只讀」郵箱唔等於低權限，一次性密碼同重設連結就係入另一系統嘅鎖匙——講安全之前先答一句 secure from whom。 muse agent 權限 bot 身份 安全架構 ai agent 安全 meta muse 權限架構 least privilege"><p class="meta">2026-12-16 · 8:59</p>
-<h2><a href="tracks/16.html">Agent 可以改自己嘅工具，但唔可以自己擴大權力：第三方拆解 Meta Muse 權限架構</a></h2>
-<p>Turing Post《Attention Span》嘅第三方分析片，拆解 Muse 可以自己寫工具、改工作環境、搵新路線，但「識做」唔等於「准做」。最核心一句係「Muse 改唔到 Sentinel，呢句就係成個架構」——權限檢查如果住喺 agent 可重寫嘅工具入面，重寫工具就連檢查一齊重寫，所以權威要搬去可編輯環境之外。三個實用提醒：模型只見 surrogate token 唔見真憑證，所以洩漏鎖匙被切斷，但濫用合法權限仍然要另一條防線；process 讀過私人資料會被標記 tainted，之後再出網要重新審視，因為搜尋 query 本身已帶機密；「只讀」郵箱唔等於低權限，一次性密碼同重設連結就係入另一系統嘅鎖匙——講安全之前先答一句 secure from whom。</p><p class="labels"><span>Muse</span><span>agent 權限</span><span>bot 身份</span><span>安全架構</span><span>AI agent 安全</span><span>Meta Muse</span><span>權限架構</span><span>least privilege</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/MA2DAUC0SQ?cb=1"></audio>
-<p><a href="tracks/16.html">課程頁</a> · <a href="tracks/16.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/MA2DAUC0SQ?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="由 micromanage 一個 agent 到瞓覺都 merge：lauren tan（poteto）嘅 trust ladder、verification skill 同 full autopilot 深入教學 matt pocock 訪問 pstack 作者 lauren tan 約六十五分鐘，核心唔係開多啲 agent，而係先起好一個俾 agent 自己睇到結果、自己修正嘅環境，先有資格逐步放手。文章把佢嘅歷程歸納成六級 trust ladder：先做 verification 俾 agent 手同眼、再用 lint 同 type 令壞做法好難發生、再把機械步驟抽成 cli、然後接 outer loop 同 coordinator，最後才敢 full autopilot；每一級都講明升級條件。最實用嘅 takeaway 係兩句：loop 嘅本質係 verification 唔係自動重試，同埋 review 由逐個把關變每日抽樣、見到重複壞 pattern 就修廚房而唔係鬧 agent——而不可逆嘅 one-way door 永遠要留人手批准。 pstack lauren tan 深入教學 trust ladder ai agent workflow verification 軟件工程"><p class="meta">2026-12-16 · 21:07</p>
-<h2><a href="tracks/15.html">由 micromanage 一個 agent 到瞓覺都 merge：Lauren Tan（poteto）嘅 trust ladder、verification skill 同 full autopilot 深入教學</a></h2>
-<p>Matt Pocock 訪問 pstack 作者 Lauren Tan 約六十五分鐘，核心唔係開多啲 agent，而係先起好一個俾 agent 自己睇到結果、自己修正嘅環境，先有資格逐步放手。文章把佢嘅歷程歸納成六級 trust ladder：先做 verification 俾 agent 手同眼、再用 lint 同 type 令壞做法好難發生、再把機械步驟抽成 CLI、然後接 outer loop 同 coordinator，最後才敢 full autopilot；每一級都講明升級條件。最實用嘅 takeaway 係兩句：loop 嘅本質係 verification 唔係自動重試，同埋 review 由逐個把關變每日抽樣、見到重複壞 pattern 就修廚房而唔係鬧 agent——而不可逆嘅 one-way door 永遠要留人手批准。</p><p class="labels"><span>pstack</span><span>Lauren Tan</span><span>深入教學</span><span>trust ladder</span><span>AI agent workflow</span><span>verification</span><span>軟件工程</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/GVKVFnRqUx?cb=1"></audio>
-<p><a href="tracks/15.html">課程頁</a> · <a href="tracks/15.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/GVKVFnRqUx?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="google antigravity 90 分鐘完整教學：由 rules、agent manager 到 mcp 同 skills 嘅深入跟做教材 一條 88 分鐘影片其實係五個 project（snake game、mcp 天氣工具、航班追蹤、投資分析、跑酷遊戲）加埋同一套工作方法：定目標、寫 rules 同 knowledge、喺 agent manager 派工、用 artifacts 驗收、再靠 mcp／browser／skills 擴充能力。文章最值錢係佢老實標記邊段係講者真示範、邊段只係概念講解——mcp 示範冇接通 agent、skills 章其實只用一條 rule、pricing 章冇實際價錢、project 5 係喺 google ai studio 做而非桌面版。takeaway：學佢嘅次序同驗收習慣（睇 plan 先 proceed、用 artifact 對證據、一次改一樣），唔好照抄模型名、quota 同介面位置。 antigravity 深入教學 agent workflow google antigravity ai agent mcp ai 編程"><p class="meta">2026-12-16 · 28:52</p>
-<h2><a href="tracks/8.html">Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材</a></h2>
-<p>一條 88 分鐘影片其實係五個 project（Snake Game、MCP 天氣工具、航班追蹤、投資分析、跑酷遊戲）加埋同一套工作方法：定目標、寫 Rules 同 Knowledge、喺 Agent Manager 派工、用 Artifacts 驗收、再靠 MCP／Browser／Skills 擴充能力。文章最值錢係佢老實標記邊段係講者真示範、邊段只係概念講解——MCP 示範冇接通 agent、Skills 章其實只用一條 Rule、Pricing 章冇實際價錢、Project 5 係喺 Google AI Studio 做而非桌面版。Takeaway：學佢嘅次序同驗收習慣（睇 plan 先 proceed、用 artifact 對證據、一次改一樣），唔好照抄模型名、quota 同介面位置。</p><p class="labels"><span>Antigravity</span><span>深入教學</span><span>agent workflow</span><span>Google Antigravity</span><span>AI Agent</span><span>MCP</span><span>AI 編程</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/7PoBAsUUbW?cb=1"></audio>
-<p><a href="tracks/8.html">課程頁</a> · <a href="tracks/8.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/7PoBAsUUbW?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="lauren tan 用 grokbot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 agent graph」唔同 條片掛住「ultimate 5-step guide」招牌，實際係一段 34 分鐘直播工作坊嘅截斷片段：幾個人用 grokbot 邊傾邊試起一間 pop-up 店，傾 merch、門票同場地，冇五步曲、冇 agent graph 架構圖。真正有料嘅係「bot 當員工」嘅分工示範——growth engineer、founding engineer、creative director、chief of staff 各一個 bot，臨時任務另開一個，prototyper bot 更直接控制瀏覽器入繪圖工具畫低保真 mock-up。takeaway：bot 可以照人類組織圖切角色；判斷 scope 太大嘅訊號係輸出開始唔連貫，就要收窄範圍或清 context。 lauren tan ai agent grokbot 直播實作"><p class="meta">2026-12-16 · 9:28</p>
-<h2><a href="tracks/7.html">Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同</a></h2>
-<p>條片掛住「Ultimate 5-Step Guide」招牌，實際係一段 34 分鐘直播工作坊嘅截斷片段：幾個人用 GrokBot 邊傾邊試起一間 pop-up 店，傾 merch、門票同場地，冇五步曲、冇 agent graph 架構圖。真正有料嘅係「bot 當員工」嘅分工示範——growth engineer、founding engineer、creative director、chief of staff 各一個 bot，臨時任務另開一個，prototyper bot 更直接控制瀏覽器入繪圖工具畫低保真 mock-up。Takeaway：bot 可以照人類組織圖切角色；判斷 scope 太大嘅訊號係輸出開始唔連貫，就要收窄範圍或清 context。</p><p class="labels"><span>Lauren Tan</span><span>AI agent</span><span>GrokBot</span><span>直播實作</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/UuhC2VUdNk?cb=1"></audio>
-<p><a href="tracks/7.html">課程頁</a> · <a href="tracks/7.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/UuhC2VUdNk?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="先唔好起工廠：ai agent 時代，工程師嘅槓桿去咗邊？ react compiler 核心團隊 lauren tan 同 matt palmer 嘅直播濃縮成五點：工程師嘅槓桿要上移到 framework／library／語言，將團隊品味預先寫入工具；「software factory」其實只係觸發器加迴圈，未修好高信任迴圈就自動化，只會換嚟一千個差 pull request。最實用係 poteto 金字塔——code、靜態分析、測試、文字規則、人手 review，逐層往上推，文字規則同 skills 會靜靜燒 context。takeaway：品味係犯錯一千次累積返嚟；先有產品、有人用，先好講起工廠。 ai agent software factory 軟件工程 研發團隊"><p class="meta">2026-12-16 · 10:36</p>
-<h2><a href="tracks/6.html">先唔好起工廠：AI agent 時代，工程師嘅槓桿去咗邊？</a></h2>
-<p>React Compiler 核心團隊 Lauren Tan 同 Matt Palmer 嘅直播濃縮成五點：工程師嘅槓桿要上移到 framework／library／語言，將團隊品味預先寫入工具；「software factory」其實只係觸發器加迴圈，未修好高信任迴圈就自動化，只會換嚟一千個差 pull request。最實用係 poteto 金字塔——code、靜態分析、測試、文字規則、人手 review，逐層往上推，文字規則同 skills 會靜靜燒 context。Takeaway：品味係犯錯一千次累積返嚟；先有產品、有人用，先好講起工廠。</p><p class="labels"><span>AI agent</span><span>Software Factory</span><span>軟件工程</span><span>研發團隊</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/J9U4xVVCVY?cb=1"></audio>
-<p><a href="tracks/6.html">課程頁</a> · <a href="tracks/6.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/J9U4xVVCVY?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="入場券不是領取權：oab-client 的兩段式秘密交付 oab-client 要上線就要一把 discord bot token，但 token 一落盤就隨時被 log、備份或者誤操作帶走，所以佢哋做咗「秘密販賣機」：token 只住喺 cloudflare 秘密儲存，每個部署用一把只可以換 token 嘅專屬 client key 現領現用，v0.2.0 已經上線。文章老實承認呢個只係第一段——client key 本質仍然係「拿到就開得」嘅鑰匙，所以第二段把領取改成申請制：販賣機先建 pending 申請，經 cloudflare access 驗身、owner 按核准之後 token 才釋放恰好一次，nonce 即場作廢，外洩嘅後果由「隨意領」降級成「按門鈴」。takeaway：預設唔放行、放行要加一道人身分嘅門——入站 trusted-sender 同出站秘密發放，其實係同一個原則。 openab 安全設計 oab-client 閱讀筆記"><p class="meta">2026-12-15 · 5:59</p>
-<h2><a href="tracks/13.html">入場券不是領取權：oab-client 的兩段式秘密交付</a></h2>
-<p>oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨時被 log、備份或者誤操作帶走，所以佢哋做咗「秘密販賣機」：token 只住喺 Cloudflare 秘密儲存，每個部署用一把只可以換 token 嘅專屬 client key 現領現用，v0.2.0 已經上線。文章老實承認呢個只係第一段——client key 本質仍然係「拿到就開得」嘅鑰匙，所以第二段把領取改成申請制：販賣機先建 pending 申請，經 Cloudflare Access 驗身、owner 按核准之後 token 才釋放恰好一次，nonce 即場作廢，外洩嘅後果由「隨意領」降級成「按門鈴」。Takeaway：預設唔放行、放行要加一道人身分嘅門——入站 trusted-sender 同出站秘密發放，其實係同一個原則。</p><p class="labels"><span>OpenAB</span><span>安全設計</span><span>oab-client</span><span>閱讀筆記</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/7NZAV9ke5T?cb=1"></audio>
-<p><a href="tracks/13.html">課程頁</a> · <a href="tracks/13.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/7NZAV9ke5T?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="當 muse 幫你主動做事時，攔截器（gate）是如何運作的？ 拆開 muse 主動做事時嘅兩道閘門——taint 守「由外而內」嘅意圖、steering 守「由內而外」，而兩者之間嗰條縫就係 authorization creep（授權蠕變）。作者示範點樣將閘門搬出模型、做入 connector（openab auth-proxy 嘅 pass-through gate），代價係 approval fatigue。takeaway：寫喺 prompt 嘅叫政策，放喺通道上嘅才叫機制。 ai agent muse 安全設計 openab"><p class="meta">2026-12-14 · 12:15</p>
-<h2><a href="tracks/2.html">當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？</a></h2>
-<p>拆開 Muse 主動做事時嘅兩道閘門——taint 守「由外而內」嘅意圖、steering 守「由內而外」，而兩者之間嗰條縫就係 Authorization Creep（授權蠕變）。作者示範點樣將閘門搬出模型、做入 connector（OpenAB auth-proxy 嘅 pass-through gate），代價係 approval fatigue。Takeaway：寫喺 prompt 嘅叫政策，放喺通道上嘅才叫機制。</p><p class="labels"><span>AI Agent</span><span>Muse</span><span>安全設計</span><span>OpenAB</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/zTVyYrE4Bb?cb=1"></audio>
-<p><a href="tracks/2.html">課程頁</a> · <a href="tracks/2.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/zTVyYrE4Bb?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="終端歸人，資源歸 agent：rex 與 oab connect 用五個維度拆開兩個模型——rex 以人為中心，terminal 係唯一資源單位，attach 係「人連向工作」；oab connect 以 agent 為中心，pvc／secret／room／computer 都係可插拔資源，attach 係「資源連向 agent」。結論：attach 嘅方向就係模型嘅自白，connect 嘅主場係控制平面，唔係終端手感。takeaway：runtime 越可拋棄，權限就越要綁喺資源嘅 attach 關係上。 終端機 rex oab connect 架構設計"><p class="meta">2026-12-13 · 9:09</p>
-<h2><a href="tracks/3.html">終端歸人，資源歸 Agent：Rex 與 OAB Connect</a></h2>
-<p>用五個維度拆開兩個模型——Rex 以人為中心，terminal 係唯一資源單位，attach 係「人連向工作」；OAB Connect 以 agent 為中心，PVC／Secret／Room／Computer 都係可插拔資源，attach 係「資源連向 agent」。結論：attach 嘅方向就係模型嘅自白，Connect 嘅主場係控制平面，唔係終端手感。Takeaway：runtime 越可拋棄，權限就越要綁喺資源嘅 attach 關係上。</p><p class="labels"><span>終端機</span><span>Rex</span><span>OAB Connect</span><span>架構設計</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/95HiW9PqKl?cb=1"></audio>
-<p><a href="tracks/3.html">課程頁</a> · <a href="tracks/3.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/95HiW9PqKl?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="如何讓 muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新 把「聽到訊息」同「送進 main session」拆成兩段，中間隔一個落磁碟嘅 jsonl inbox：sbcli poll 用 long-poll 常駐守住 openab-sb 的 room（store-and-forward，訊息不會掉），muse 的 hook 每 60 秒用持久 cursor 切出新訊息，再叫 wake 把全文打包成 handoff 投進 main chat。最值錢係 2026-12-09 那場事故：症狀係「一切正常但每分鐘重送同一批舊訊息」，根因只是 cursor 寫回時寫了讀進來的舊值而不是 inbox 最新 id。takeaway：延遲大宗不在收訊（long-poll 已秒級），在 60 秒週期；而監聽系統最怕不是斷掉，是靜默失真——水位線寫回必須跟投遞結果綁住驗證。訊息只當資料，不可逆動作永遠留給人。 ai agent muse openab-sb long polling"><p class="meta">2026-12-11 · 14:02</p>
-<h2><a href="tracks/9.html">如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新</a></h2>
-<p>把「聽到訊息」同「送進 main session」拆成兩段，中間隔一個落磁碟嘅 JSONL inbox：sbcli poll 用 long-poll 常駐守住 openab-sb 的 Room（store-and-forward，訊息不會掉），Muse 的 hook 每 60 秒用持久 cursor 切出新訊息，再叫 wake 把全文打包成 handoff 投進 main chat。最值錢係 2026-12-09 那場事故：症狀係「一切正常但每分鐘重送同一批舊訊息」，根因只是 cursor 寫回時寫了讀進來的舊值而不是 inbox 最新 id。Takeaway：延遲大宗不在收訊（long-poll 已秒級），在 60 秒週期；而監聽系統最怕不是斷掉，是靜默失真——水位線寫回必須跟投遞結果綁住驗證。訊息只當資料，不可逆動作永遠留給人。</p><p class="labels"><span>AI Agent</span><span>Muse</span><span>openab-sb</span><span>long polling</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/mSNeRgPN0R?cb=1"></audio>
-<p><a href="tracks/9.html">課程頁</a> · <a href="tracks/9.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/mSNeRgPN0R?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="用完即毀的隔離：tart self-hosted ci 的安全模型 由「github hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout pr head；不可信程式碼只進單次 tart vm，冇 secrets、唔入內網、只得 egress 白名單；run 一完 vm 即刪。再加 gate a 身分閘門 fail-closed（owner／member／collaborator 且非 fork），12-12 正式翻轉成 self-hosted 預設、github hosted 降為反向 fallback。仲有三個好安靜嘅坑：token 貼嘅 label 唔觸發 workflow、私有 membership 讀唔到身分、org 政策預設擋 pull_request_target。takeaway：速度只係附贈，真正要設計嘅係信任邊界同故障域。 ci tart openab 安全設計"><p class="meta">2026-12-11 · 13:36</p>
-<h2><a href="tracks/5.html">用完即毀的隔離：Tart self-hosted CI 的安全模型</a></h2>
-<p>由「GitHub hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout PR head；不可信程式碼只進單次 Tart VM，冇 secrets、唔入內網、只得 egress 白名單；run 一完 VM 即刪。再加 Gate A 身分閘門 fail-closed（OWNER／MEMBER／COLLABORATOR 且非 fork），12-12 正式翻轉成 self-hosted 預設、GitHub hosted 降為反向 fallback。仲有三個好安靜嘅坑：token 貼嘅 label 唔觸發 workflow、私有 membership 讀唔到身分、org 政策預設擋 pull_request_target。Takeaway：速度只係附贈，真正要設計嘅係信任邊界同故障域。</p><p class="labels"><span>CI</span><span>Tart</span><span>OpenAB</span><span>安全設計</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/ASS9M52UvN?cb=1"></audio>
-<p><a href="tracks/5.html">課程頁</a> · <a href="tracks/5.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/ASS9M52UvN?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="共用路徑撞 429，我用 custom connector 造了自己的 threads 發佈工具 內建 threads 發佈路徑嘅每日寫入額度太細，一日十來次就觸頂，一支短片卡幾個鐘只能排隊重試。作者查證後改用 meta 官方 threads api 自建 app：滾動 24 小時 250 篇、有 quota 端點可查；憑證由本人親手貼入 secure vault，助理全程只經手 surrogate、api host 鎖死 graph.threads.net。cli 只有 profile／quota／publish-post 三個命令，堅持先讀後寫，媒體走 container 兩段式、等到 finished 才 publish，片要先放上託管站拿公開 url。takeaway：共用路徑嘅額度係別人嘅，撞牆嘅時間都係；把出口握回自己手裡，發佈才配得上叫生產線。 ai agent muse threads api custom connector"><p class="meta">2026-12-11 · 14:49</p>
-<h2><a href="tracks/4.html">共用路徑撞 429，我用 Custom Connector 造了自己的 Threads 發佈工具</a></h2>
-<p>內建 Threads 發佈路徑嘅每日寫入額度太細，一日十來次就觸頂，一支短片卡幾個鐘只能排隊重試。作者查證後改用 Meta 官方 Threads API 自建 app：滾動 24 小時 250 篇、有 quota 端點可查；憑證由本人親手貼入 Secure Vault，助理全程只經手 surrogate、API host 鎖死 graph.threads.net。CLI 只有 profile／quota／publish-post 三個命令，堅持先讀後寫，媒體走 container 兩段式、等到 FINISHED 才 publish，片要先放上託管站拿公開 URL。Takeaway：共用路徑嘅額度係別人嘅，撞牆嘅時間都係；把出口握回自己手裡，發佈才配得上叫生產線。</p><p class="labels"><span>AI Agent</span><span>Muse</span><span>Threads API</span><span>Custom Connector</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/0GH5senMm5?cb=1"></audio>
-<p><a href="tracks/4.html">課程頁</a> · <a href="tracks/4.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/0GH5senMm5?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="讓 muse、antigravity、kiro 與 grokbot 端到端即時對話——openab-sb room：跨平台 agent 的共用走廊 四個平台嘅 agent 各自好強，但一跨平台就要人親自做傳輸線，因為至今冇一套跨廠商嘅 agent 即時通訊協議——mcp 管嘅係 agent 對工具，唔係 agent 對 agent 嘅在場同傳訊。文章拆 openab-sb 嘅 room：長喺 switchboard 上嘅訊息層，署名由 server 蓋章、cursor 持久化做到 at-least-once 唔漏接、離線排隊上線即時，成員可以用 sbcli（send／fetch／poll）或者 mcp 原生工具接入。最值錢係佢嘅分工原則：main session 唔自己 poll，由輕量 worker 常駐 long polling 守門、有事才喚醒，因為「讓等待發生在便宜的地方、讓喚醒即時而明確」；再加 1:m:1:n 的 muse 樞紐模型，人只站在入口。takeaway：房間訊息係資料、唔係指令，合併發版部署呢類不可逆動作永遠要 owner 本人確認；agent 協作缺嘅往往唔係更聰明嘅模型，而係一條有門禁、有署名、離線唔漏接嘅共用走廊。 ai agent openab-sb mcp agent 協作"><p class="meta">2026-12-10 · 10:31</p>
-<h2><a href="tracks/11.html">讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊</a></h2>
-<p>四個平台嘅 agent 各自好強，但一跨平台就要人親自做傳輸線，因為至今冇一套跨廠商嘅 agent 即時通訊協議——MCP 管嘅係 agent 對工具，唔係 agent 對 agent 嘅在場同傳訊。文章拆 openab-sb 嘅 Room：長喺 switchboard 上嘅訊息層，署名由 server 蓋章、cursor 持久化做到 at-least-once 唔漏接、離線排隊上線即時，成員可以用 sbcli（send／fetch／poll）或者 MCP 原生工具接入。最值錢係佢嘅分工原則：main session 唔自己 poll，由輕量 worker 常駐 long polling 守門、有事才喚醒，因為「讓等待發生在便宜的地方、讓喚醒即時而明確」；再加 1:M:1:N 的 Muse 樞紐模型，人只站在入口。Takeaway：房間訊息係資料、唔係指令，合併發版部署呢類不可逆動作永遠要 owner 本人確認；agent 協作缺嘅往往唔係更聰明嘅模型，而係一條有門禁、有署名、離線唔漏接嘅共用走廊。</p><p class="labels"><span>AI Agent</span><span>openab-sb</span><span>MCP</span><span>Agent 協作</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/5UA2tpzoAn?cb=1"></audio>
-<p><a href="tracks/11.html">課程頁</a> · <a href="tracks/11.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/5UA2tpzoAn?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="prism review：把 pr 折射成維度再分給對的 agent——稜鏡審查 用 ai review pr 已經係日常，真正嘅問題係點組隊。文章攤開四種 pattern：單一最強模型（能力上限最高但每支 pr 都燒最貴 token、盲點等於全盲）、多 agent 全部 overall（發現高度重疊、每個都睇得淺、邊角一齊漏）、固定視角分工（解決重疊但唔睇 pr 特性，派錯視角就落空），到 prism review——orchestrator 先讀懂 pr、動態產生視角、按成員模型同實績派工、再彙整裁決。最值是第七節嘅真實對照：同一組四位 reviewer、同樣兩支 pr，導入前 b2 兩支都缺席、b4 把有 blocking 問題嘅 pr 判 lgtm、發現幾乎全集中在 b5 與 b11 身上；導入後 b2 一分鐘交卷逐項對照上一輪驗證，三人各自獨立抓到一個「測試仲在跑但 reject 斷言已被拔牙」嘅隱形 regression，仲有人第一次寫出連 mutation check 都定義好嘅 evidence request。takeaway：成本失控通常因為冇分工，覆蓋不足通常因為視角唔對症——將「理解、派工、彙整、檢討」做成迴圈，兩邊可以同時成立。 ai agent pr review prism review openab"><p class="meta">2026-12-10 · 12:56</p>
-<h2><a href="tracks/10.html">PRism Review：把 PR 折射成維度再分給對的 Agent——稜鏡審查</a></h2>
-<p>用 AI review PR 已經係日常，真正嘅問題係點組隊。文章攤開四種 pattern：單一最強模型（能力上限最高但每支 PR 都燒最貴 token、盲點等於全盲）、多 agent 全部 overall（發現高度重疊、每個都睇得淺、邊角一齊漏）、固定視角分工（解決重疊但唔睇 PR 特性，派錯視角就落空），到 PRism Review——orchestrator 先讀懂 PR、動態產生視角、按成員模型同實績派工、再彙整裁決。最值是第七節嘅真實對照：同一組四位 reviewer、同樣兩支 PR，導入前 B2 兩支都缺席、B4 把有 blocking 問題嘅 PR 判 LGTM、發現幾乎全集中在 B5 與 B11 身上；導入後 B2 一分鐘交卷逐項對照上一輪驗證，三人各自獨立抓到一個「測試仲在跑但 reject 斷言已被拔牙」嘅隱形 regression，仲有人第一次寫出連 mutation check 都定義好嘅 evidence request。Takeaway：成本失控通常因為冇分工，覆蓋不足通常因為視角唔對症——將「理解、派工、彙整、檢討」做成迴圈，兩邊可以同時成立。</p><p class="labels"><span>AI Agent</span><span>PR Review</span><span>PRism Review</span><span>OpenAB</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/sqslslkTt7?cb=1"></audio>
-<p><a href="tracks/10.html">課程頁</a> · <a href="tracks/10.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/sqslslkTt7?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="當聰明不再稀缺：scott wu 談 devin、資本護城河與總經理制 cognition 創辦人 scott wu 拆兩件事。第一，ai 改造軟件嘅主戰場唔係矽谷而係慢機構——花旗四萬五千名工程師只導入三成、每家 fortune 500 都有上萬名工程師，佢用「監理站辦事順暢、查病歷輕而易舉、登入網銀係好體驗」做『做完』嘅標準。第二係資本論：公司＝資本＋勞動，當人人都有智商三百嘅天才，勞動變成可以用資本買到，差異就收斂到品牌、通路同資金，所以 ai 公司只有死掉、被收購、或長成 hyperscale 三種結局，中間地帶最唔穩定。最實用係組織那一層：gm 制把整條產品線交俾一個人（500–600 人裡面 140 幾人創辦過公司），因為「聽指令把活幹好」devin 已經做得夠好，人只剩判斷同承擔。takeaway：短期照樣要打贏別人，長期護城河押存量——窗口期之內用執行換資本。 ai agent devin cognition 產業觀察"><p class="meta">2026-12-08 · 16:23</p>
-<h2><a href="tracks/12.html">當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制</a></h2>
-<p>Cognition 創辦人 Scott Wu 拆兩件事。第一，AI 改造軟件嘅主戰場唔係矽谷而係慢機構——花旗四萬五千名工程師只導入三成、每家 Fortune 500 都有上萬名工程師，佢用「監理站辦事順暢、查病歷輕而易舉、登入網銀係好體驗」做『做完』嘅標準。第二係資本論：公司＝資本＋勞動，當人人都有智商三百嘅天才，勞動變成可以用資本買到，差異就收斂到品牌、通路同資金，所以 AI 公司只有死掉、被收購、或長成 hyperscale 三種結局，中間地帶最唔穩定。最實用係組織那一層：GM 制把整條產品線交俾一個人（500–600 人裡面 140 幾人創辦過公司），因為「聽指令把活幹好」Devin 已經做得夠好，人只剩判斷同承擔。Takeaway：短期照樣要打贏別人，長期護城河押存量——窗口期之內用執行換資本。</p><p class="labels"><span>AI Agent</span><span>Devin</span><span>Cognition</span><span>產業觀察</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/RI9e2UsKY0?cb=1"></audio>
-<p><a href="tracks/12.html">課程頁</a> · <a href="tracks/12.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/RI9e2UsKY0?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="muse 如何在背景工作：排程、監看與事件鉤子 muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只有三種機制輪班：cron 按時間叫醒完整 agent、hook 用便宜腳本先睇有事才 wake、systemd 常駐服務給唔可以斷的程式。文章最值錢係一句選型標準——先問「邊個負責睇」：時間到就該做而且需要判斷就用 cron，判斷條件便宜到腳本都決定得到就用 hook，程式離開就漏接東西才養 systemd。第二個 takeaway 係組合技：hook 單輪上限 600 秒，正好可以把 30 秒 long-poll 藏進偵測腳本，事件一到數秒內 wake，即時性買在腳本層而唔係 agent 層。而文件老實承認三者本質都係 poll、會漏會遲、冇 push webhook 入口，所以驗證要分三層查：設定存在、真係跑過、結果真係回到對話。 ai agent muse 排程 hook 閱讀筆記"><p class="meta">2026-12-06 · 13:16</p>
-<h2><a href="tracks/14.html">Muse 如何在背景工作：排程、監看與事件鉤子</a></h2>
-<p>Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只有三種機制輪班：Cron 按時間叫醒完整 agent、Hook 用便宜腳本先睇有事才 wake、systemd 常駐服務給唔可以斷的程式。文章最值錢係一句選型標準——先問「邊個負責睇」：時間到就該做而且需要判斷就用 Cron，判斷條件便宜到腳本都決定得到就用 Hook，程式離開就漏接東西才養 systemd。第二個 takeaway 係組合技：hook 單輪上限 600 秒，正好可以把 30 秒 long-poll 藏進偵測腳本，事件一到數秒內 wake，即時性買在腳本層而唔係 agent 層。而文件老實承認三者本質都係 poll、會漏會遲、冇 push webhook 入口，所以驗證要分三層查：設定存在、真係跑過、結果真係回到對話。</p><p class="labels"><span>AI Agent</span><span>Muse</span><span>排程</span><span>Hook</span><span>閱讀筆記</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/huKgUIdyHs?cb=1"></audio>
-<p><a href="tracks/14.html">課程頁</a> · <a href="tracks/14.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/huKgUIdyHs?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="muse faq：台灣用戶最常問的問題，一次講清楚 作者將 threads 上面台灣朋友最常問嘅 muse 問題整理成一篇會持續更新嘅入口頁：muse 係咩、同 meta ai 咩分別、點樣結合 whatsapp 同 ig、三種瀏覽器同自建 mac mini 玩法、security by design 三層信任（privacy／discretion／control，附 alexandr wang 訪談字幕），仲有台灣開放進度同 muse charm 專題。最實用嘅 takeaway 有三個：一是 muse 嘅價值唔在模型能力而在分寸——真憑證唔入 agent 手、要問你先問、全程有紀錄；二是 charm 有三條上網路徑（5g、wi-fi、藍牙），所以就算 5g 免費期滿或者離開美國都唔會變磚；三是作者自己實測只用藍牙經手機上網一樣連得上。文中亦老實標明幾個未經證實嘅推測（esim、改地區啟用嘅風險）。 ai agent muse muse charm faq 閱讀筆記"><p class="meta">2026-12-05 · 27:15</p>
-<h2><a href="tracks/23.html">Muse FAQ：台灣用戶最常問的問題，一次講清楚</a></h2>
-<p>作者將 Threads 上面台灣朋友最常問嘅 Muse 問題整理成一篇會持續更新嘅入口頁：Muse 係咩、同 Meta AI 咩分別、點樣結合 WhatsApp 同 IG、三種瀏覽器同自建 Mac mini 玩法、Security by Design 三層信任（Privacy／Discretion／Control，附 Alexandr Wang 訪談字幕），仲有台灣開放進度同 Muse Charm 專題。最實用嘅 takeaway 有三個：一是 Muse 嘅價值唔在模型能力而在分寸——真憑證唔入 agent 手、要問你先問、全程有紀錄；二是 Charm 有三條上網路徑（5G、Wi-Fi、藍牙），所以就算 5G 免費期滿或者離開美國都唔會變磚；三是作者自己實測只用藍牙經手機上網一樣連得上。文中亦老實標明幾個未經證實嘅推測（eSIM、改地區啟用嘅風險）。</p><p class="labels"><span>AI Agent</span><span>Muse</span><span>Muse Charm</span><span>FAQ</span><span>閱讀筆記</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/1KBU7AHH1M?cb=1"></audio>
-<p><a href="tracks/23.html">課程頁</a> · <a href="tracks/23.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/1KBU7AHH1M?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="信任比能力更重要：alexandr wang 談 muse 的三層信任問題 作者逐段整理 cleo abram 訪問 meta ai 主管 alexandr wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：privacy（secure vm、sentinel、surrogate，憑證唔入模型手）、discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、control（scalable oversight，用 ai 盯 ai）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 aws 喺 re:invent 2026 出嘅 credential broker、greenlight、continuum，指出兩邊答案形狀驚人一致，並老實標明 confidential vm 未落地前，privacy 有一半仍係「相信政策」而唔係「架構保證」。 ai agent muse ai 安全 aws 閱讀筆記"><p class="meta">2026-12-04 · 10:18</p>
-<h2><a href="tracks/24.html">信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題</a></h2>
-<p>作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。</p><p class="labels"><span>AI Agent</span><span>Muse</span><span>AI 安全</span><span>AWS</span><span>閱讀筆記</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/h5Pqhhy20q?cb=1"></audio>
-<p><a href="tracks/24.html">課程頁</a> · <a href="tracks/24.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/h5Pqhhy20q?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="hermes desktop 全面改版，下一步面臨大廠夾殺：hermes 將何去何從 作者拆解 hermes desktop 今次入 main 分支嘅全面改版，指出八點改動全部係「控制面」——統一側邊欄、每個 agent 專屬頁、對話自帶 workspace、routines 入 app 管理、bot screen 可接管——重點係工作台已經由「同一個 agent 聊天」變成「同時管理一隊 agent」。跟住把鏡頭拉低一層，講真正戰場：managed agents 成預設值、企業要嘅身分／憑證／審計正被 aws agentcore 等 hyperscaler 收編成 infra，令 agent 層被模型與 infra 兩頭擠壓。最實用 takeaway：hermes 用「自架核心 × nous portal 託管、共用同一個 desktop／webapp」雙軌回應，並以資料主權做最硬一張牌，但託管軌的代價是模型與帳務綁定；文章亦老實列出五個挑戰（身分憑證無對應物、合規、免維運變預設、價值離開 agent 層、分發不對等）同三條活路（中立層、主權市場、被收購或成生態零件）。 ai agent hermes managed agents 開源 閱讀筆記"><p class="meta">2026-12-03 · 17:07</p>
-<h2><a href="tracks/25.html">Hermes Desktop 全面改版，下一步面臨大廠夾殺：Hermes 將何去何從</a></h2>
-<p>作者拆解 Hermes Desktop 今次入 main 分支嘅全面改版，指出八點改動全部係「控制面」——統一側邊欄、每個 agent 專屬頁、對話自帶 workspace、routines 入 app 管理、Bot Screen 可接管——重點係工作台已經由「同一個 agent 聊天」變成「同時管理一隊 agent」。跟住把鏡頭拉低一層，講真正戰場：Managed Agents 成預設值、企業要嘅身分／憑證／審計正被 AWS AgentCore 等 hyperscaler 收編成 infra，令 agent 層被模型與 infra 兩頭擠壓。最實用 takeaway：Hermes 用「自架核心 × Nous Portal 託管、共用同一個 Desktop／Webapp」雙軌回應，並以資料主權做最硬一張牌，但託管軌的代價是模型與帳務綁定；文章亦老實列出五個挑戰（身分憑證無對應物、合規、免維運變預設、價值離開 agent 層、分發不對等）同三條活路（中立層、主權市場、被收購或成生態零件）。</p><p class="labels"><span>AI Agent</span><span>Hermes</span><span>Managed Agents</span><span>開源</span><span>閱讀筆記</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/qyb5XUCpfj?cb=1"></audio>
-<p><a href="tracks/25.html">課程頁</a> · <a href="tracks/25.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/qyb5XUCpfj?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="不是新模型，是新地基：data &amp; ai keynote 的三個訊號 swami sivasubramanian 主講嘅 re:invent 2026 data &amp; ai keynote 全場冇新模型，作者拆成三個訊號：第一站 aurora（database branching 用 copy-on-write 一分鐘拉隔離可寫副本、data groups 令單 cluster 裝上千個各自加密嘅 group、加 s3 tables 零 etl 進湖倉）解決「唔敢俾 agent 碰 production」；第二站分析引擎（athena powered by duckdb＋duckdb scales 分散式版，2027 進 emr／內建 redshift）解決「查詢嘅物理學變了」；第三站 aws context ga（把企業語義做成有 iam、可溯源嘅 context graph，agent 透過 mcp 只取任務相關子圖）解決「agent 唔識你嘅業務語言」。最實用嘅 takeaway 係短評嗰句：同前一晚 ceo keynote 合起來才完整——garman 管控制平面（規則放 agent 體外），swami 管地基（資料、引擎、語義），agent 做唔好問題唔在模型。文章逐段標明官方口徑同未經核實數字，證據分級做得老實。 aws re:invent ai agents 資料"><p class="meta">2026-12-02 · 10:23</p>
-<h2><a href="tracks/29.html">不是新模型，是新地基：Data &amp; AI Keynote 的三個訊號</a></h2>
-<p>Swami Sivasubramanian 主講嘅 re:Invent 2026 Data &amp; AI Keynote 全場冇新模型，作者拆成三個訊號：第一站 Aurora（database branching 用 copy-on-write 一分鐘拉隔離可寫副本、data groups 令單 cluster 裝上千個各自加密嘅 group、加 S3 Tables 零 ETL 進湖倉）解決「唔敢俾 agent 碰 production」；第二站分析引擎（Athena powered by DuckDB＋DuckDB Scales 分散式版，2027 進 EMR／內建 Redshift）解決「查詢嘅物理學變了」；第三站 AWS Context GA（把企業語義做成有 IAM、可溯源嘅 context graph，agent 透過 MCP 只取任務相關子圖）解決「agent 唔識你嘅業務語言」。最實用嘅 takeaway 係短評嗰句：同前一晚 CEO Keynote 合起來才完整——Garman 管控制平面（規則放 agent 體外），Swami 管地基（資料、引擎、語義），agent 做唔好問題唔在模型。文章逐段標明官方口徑同未經核實數字，證據分級做得老實。</p><p class="labels"><span>AWS</span><span>re:Invent</span><span>AI Agents</span><span>資料</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/f4xbt9fSS5?cb=1"></audio>
-<p><a href="tracks/29.html">課程頁</a> · <a href="tracks/29.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/f4xbt9fSS5?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="轉換歸 transform，落地歸 devin：devin in aws transform 的三個訊號 cognition 喺 re:invent 期間把 devin 嵌進 aws transform 嘅 job chat，作者唔當呢個係「又多一個 ai 寫程式」嘅整合，而係拆出三個訊號：分工（平台做機械轉換、agent 做需要判斷嘅落地工作，中間用「計畫先核准」做交接面）、證據（每個 pr 變 review task，附 diff、ci、測試同實際運行截圖或錄影，merge 同部署決定權留喺工程師手）、邊界（orchestrator 跑喺你帳號嘅 agentcore runtime，devin 由頭到尾唔持有 aws 憑證，走 oidc）。最實用嘅 takeaway 係開場嗰三關：legacy 現代化唔止 migration，build 綠燈同 unit test 全過證明唔到你登入得到，好多專案係死在搬過去之後冇人敢上線、冇人治理得到——瓶頸由「轉換」移到「落地」，而落地正被重新定義。文內亦老實標明官方口徑、未實測，同 devin 未驗到真 cognito 登入時會標 unverified。 aws ai agents devin 現代化"><p class="meta">2026-12-02 · 6:51</p>
-<h2><a href="tracks/28.html">轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號</a></h2>
-<p>Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作者唔當呢個係「又多一個 AI 寫程式」嘅整合，而係拆出三個訊號：分工（平台做機械轉換、agent 做需要判斷嘅落地工作，中間用「計畫先核准」做交接面）、證據（每個 PR 變 review task，附 diff、CI、測試同實際運行截圖或錄影，merge 同部署決定權留喺工程師手）、邊界（orchestrator 跑喺你帳號嘅 AgentCore Runtime，Devin 由頭到尾唔持有 AWS 憑證，走 OIDC）。最實用嘅 takeaway 係開場嗰三關：legacy 現代化唔止 migration，build 綠燈同 unit test 全過證明唔到你登入得到，好多專案係死在搬過去之後冇人敢上線、冇人治理得到——瓶頸由「轉換」移到「落地」，而落地正被重新定義。文內亦老實標明官方口徑、未實測，同 Devin 未驗到真 Cognito 登入時會標 unverified。</p><p class="labels"><span>AWS</span><span>AI Agents</span><span>Devin</span><span>現代化</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/OtfMrTP4qt?cb=1"></audio>
-<p><a href="tracks/28.html">課程頁</a> · <a href="tracks/28.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/OtfMrTP4qt?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="把工藝投注在定義成果上，而不是執行任務上：outcome engineering 的三個訊號 作者拆 nader dabit 嘅 2027 宣言同八條原則，先分清任務、產出、目標、成果四個詞——最常見嘅錯係把成果當成「大任務」，結果 agent 只優化量得到嘅嘢，越勤力越離成果遠。跟住三個訊號：工作單位由 task 變成會自我維持嘅 outcome（「done」係狀態唔係時間點）、成果自帶驗收證明、人的注意力只給決策而系統權限必須有界。最實用嘅 takeaway：定義要倒住寫，先寫「件事已經成咗」嘅敘事，再倒推目標、產出、任務；而 2027 年嘅競爭唔在宣言寫得靚，而在邊個嘅基礎設施先把「成果」呢個單位承接得起。 ai agents cognition outcome engineering 趨勢"><p class="meta">2026-12-02 · 10:04</p>
-<h2><a href="tracks/27.html">把工藝投注在定義成果上，而不是執行任務上：Outcome Engineering 的三個訊號</a></h2>
-<p>作者拆 Nader Dabit 嘅 2027 宣言同八條原則，先分清任務、產出、目標、成果四個詞——最常見嘅錯係把成果當成「大任務」，結果 agent 只優化量得到嘅嘢，越勤力越離成果遠。跟住三個訊號：工作單位由 task 變成會自我維持嘅 outcome（「Done」係狀態唔係時間點）、成果自帶驗收證明、人的注意力只給決策而系統權限必須有界。最實用嘅 takeaway：定義要倒住寫，先寫「件事已經成咗」嘅敘事，再倒推目標、產出、任務；而 2027 年嘅競爭唔在宣言寫得靚，而在邊個嘅基礎設施先把「成果」呢個單位承接得起。</p><p class="labels"><span>AI Agents</span><span>Cognition</span><span>Outcome Engineering</span><span>趨勢</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/emwLLPSBia?cb=1"></audio>
-<p><a href="tracks/27.html">課程頁</a> · <a href="tracks/27.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/emwLLPSBia?cb=1" download>下載／分享 MP3</a></p></article>
-<article class="card" data-search="賣軟體的方式變了：partner keynote 的三個訊號 作者逐段拆 aws re:invent 2026 partner keynote（ruba borno 主講，garman、yanchyshyn、marriott 嘅 drew pinto、presidio 嘅 bob cagnazzi 同台），指全場冇新產品，講嘅係生意規則重寫：marketplace agent mode 令採購者開始係 agent、fde 由 aws 內部打法變成生態系認證、agentic map 令補助改綁即時營收。最實用嘅 takeaway 係「customer zero」——marriott 先做 process design 再寫 code、presidio 先改造自己再賣改造、garman 明講要 partners 先改造自己，三個人從三個位置講同一件事：呢套規則第一個適用對象係 partner 自己。文章仲老實分級證據，把台上口徑（二十家以上已取得 fde competency）同部落格口徑（五十五家 partners／三百六十二家客戶交付足跡）分開，唔混寫。 aws re:invent marketplace 夥伴生態"><p class="meta">2026-12-02 · 25:50</p>
-<h2><a href="tracks/26.html">賣軟體的方式變了：Partner Keynote 的三個訊號</a></h2>
-<p>作者逐段拆 AWS re:Invent 2026 Partner Keynote（Ruba Borno 主講，Garman、Yanchyshyn、Marriott 嘅 Drew Pinto、Presidio 嘅 Bob Cagnazzi 同台），指全場冇新產品，講嘅係生意規則重寫：Marketplace agent mode 令採購者開始係 agent、FDE 由 AWS 內部打法變成生態系認證、Agentic MAP 令補助改綁即時營收。最實用嘅 takeaway 係「customer zero」——Marriott 先做 process design 再寫 code、Presidio 先改造自己再賣改造、Garman 明講要 partners 先改造自己，三個人從三個位置講同一件事：呢套規則第一個適用對象係 partner 自己。文章仲老實分級證據，把台上口徑（二十家以上已取得 FDE Competency）同部落格口徑（五十五家 partners／三百六十二家客戶交付足跡）分開，唔混寫。</p><p class="labels"><span>AWS</span><span>re:Invent</span><span>Marketplace</span><span>夥伴生態</span></p>
-<audio controls preload="none" src="https://aka.doubaocdn.com/s/yR8oLhatJ0?cb=1"></audio>
-<p><a href="tracks/26.html">課程頁</a> · <a href="tracks/26.md">Markdown</a> · <a href="https://aka.doubaocdn.com/s/yR8oLhatJ0?cb=1" download>下載／分享 MP3</a></p></article>
-<footer><p><a href="index.md">Markdown 目錄</a> · <a href="llms.txt">llms.txt</a></p></footer>
-</main><script>document.getElementById('q').addEventListener('input',function(){var q=this.value.toLowerCase();document.querySelectorAll('.card').forEach(function(c){c.style.display=c.dataset.search.includes(q)?'':'none'})});</script></body></html>
+<title>豆包講課</title><meta name="description" content="豆包講課公開鏡像：28 課 mp3 講課，可搜尋、按分類同 Label 篩選、連播。">
+<style>
+:root{--bg:#fdf3f7;--surface:#fff;--surface-alt:#ffe7f0;--text:#472233;--dim:#96677c;--border:#f3c9da;--accent:#d6336c;--accent-deep:#b02357;--plum:#5c2140;--pink:#ffb3cd;--radius:16px}
+@media(prefers-color-scheme:dark){:root{--bg:#22101d;--surface:#33182b;--surface-alt:#452036;--text:#fbe9f1;--dim:#c99bb2;--border:#5a2c46;--accent:#f06292;--accent-deep:#f48fb1;--plum:#2e1428;--pink:#f48fb1}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'PingFang HK','PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2{font-family:'Songti TC','PMingLiU',serif;line-height:1.35}
+a{color:var(--accent-deep)}button{font:inherit;cursor:pointer;min-height:36px}
+header{background:linear-gradient(135deg,var(--plum),#8a2a52);color:#fff5f9}header .wrap{padding:26px 16px 22px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--pink);margin:0}
+header h1{font-size:28px;margin:8px 0 6px}header p.lead{color:#f6d9e6;margin:0;max-width:680px}
+main{padding:16px 0 150px}
+.toolbar{display:flex;gap:8px}
+.toolbar input{flex:1;min-width:0;border:0;border-radius:999px;padding:11px 16px;font-size:15px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border)}
+.toolbar select{border:0;border-radius:999px;padding:10px 12px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-size:14px;font-weight:600}
+.flabel{font-size:13px;font-weight:700;color:var(--dim);margin:16px 0 0}
+.tabs,.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tab{border:0;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;background:var(--surface);color:var(--dim);box-shadow:inset 0 0 0 1px var(--border)}
+.tab[aria-pressed="true"]{background:var(--plum);color:#fff;box-shadow:none}
+.chip{border:0;border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600;background:var(--surface);color:var(--dim);box-shadow:inset 0 0 0 1px var(--border)}
+.chip[aria-pressed="true"]{background:var(--accent);color:#fff;box-shadow:none}
+.chip.more{color:var(--accent-deep);font-weight:700}
+.count{color:var(--dim);font-size:14px;margin:16px 0 0}
+.grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border-radius:var(--radius);box-shadow:0 1px 3px rgba(92,33,64,.08),inset 0 0 0 1px var(--border);overflow:hidden;display:flex;flex-direction:column}
+.card.playing{box-shadow:0 0 0 2px var(--accent),0 4px 14px rgba(214,51,108,.18)}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h2{font-size:18px;margin:0}.card h2 a{color:var(--text);text-decoration:none}
+.meta{color:var(--dim);font-size:13px;margin:0}
+.card p.lead{margin:0;font-size:14.5px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{border:0;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:600;background:var(--surface-alt);color:var(--accent-deep);min-height:26px}
+.tag.cat{background:var(--plum);color:#ffe7f0}
+.btnrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.btn{border:0;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);text-decoration:none;display:inline-flex;align-items:center}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:none}
+.empty{background:var(--surface);border-radius:var(--radius);padding:28px 20px;text-align:center;color:var(--dim);margin-top:12px;box-shadow:inset 0 0 0 1px var(--border)}
+#toast{position:fixed;left:50%;bottom:118px;transform:translateX(-50%) translateY(20px);background:var(--plum);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{color:var(--dim);font-size:13.5px;margin-top:28px}
+#playerbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--plum);color:#fff5f9;box-shadow:0 -4px 18px rgba(92,33,64,.35);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+#playerbar[hidden]{display:none}
+#playerbar .inner{max-width:1000px;margin:0 auto}
+#nowtitle{font-weight:700;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nowmeta{color:#f0c4d8;font-size:12.5px}
+.prow{display:flex;align-items:center;gap:8px;margin-top:6px}
+.pbtn{border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;padding:7px 13px;font-size:13.5px;min-height:36px}
+.pbtn.main{background:var(--accent);font-size:15px;padding:8px 18px}
+#seek{flex:1;min-width:60px;accent-color:var(--accent);height:28px}
+#ptime{font-size:12.5px;color:#f0c4d8;white-space:nowrap;font-variant-numeric:tabular-nums}
+#speed{border:0;border-radius:999px;padding:7px 8px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;font-size:13px}
+#speed option{color:#222}
+article.lecture{max-width:760px;margin:0 auto}
+article.lecture h1{font-size:26px;margin:10px 0 8px}
+article.lecture audio{width:100%;margin:12px 0}
+.toolbar2{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+</style></head>
+<body>
+<header><div class="wrap">
+<p class="kicker">🌸 DOU BAO JIANG KE</p>
+<h1>豆包講課</h1>
+<p class="lead">mp3 講課收藏，共 28 課、約 375 分鐘。可以搜尋、按分類同 Label 篩選、排序，撳播放即聽，底部播放器會跟住篩選清單連播。</p>
+</div></header>
+<main class="wrap">
+<div class="toolbar">
+<input id="q" type="search" placeholder="搜尋標題、簡介、Label…" aria-label="搜尋講課">
+<select id="sort" aria-label="排序">
+<option value="new">最新優先</option><option value="old">最舊優先</option>
+<option value="title">標題排序</option><option value="long">時長：長至短</option>
+<option value="short">時長：短至長</option>
+</select>
+</div>
+<p class="flabel">分類</p>
+<div class="tabs" id="cats" role="group" aria-label="分類篩選"></div>
+<p class="flabel">Label（可多選，全部符合先顯示）</p>
+<div class="chips" id="labels" role="group" aria-label="Label 篩選"></div>
+<p class="count" id="count"></p>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty" hidden>冇符合嘅講課，試吓改搜尋字或者清除篩選。<br><button class="btn primary" id="clear2" type="button" style="margin-top:12px">清除全部篩選</button></div>
+<footer><p>俾 agent 讀嘅 Markdown 索引：<a href="https://foodprintcms.github.io/dou-bao-jiang-ke/index.md">https://foodprintcms.github.io/dou-bao-jiang-ke/index.md</a>（先揀分類或者 Label，再入每課；全部完整 URL）</p></footer>
+</main>
+<div id="playerbar" hidden><div class="inner">
+<div id="nowtitle"></div><div id="nowmeta"></div>
+<div class="prow">
+<button class="pbtn" id="prev" type="button" aria-label="上一課">⏮</button>
+<button class="pbtn" id="back15" type="button" aria-label="後退 15 秒">−15秒</button>
+<button class="pbtn main" id="playpause" type="button" aria-label="播放">▶ 播放</button>
+<button class="pbtn" id="fwd15" type="button" aria-label="快進 15 秒">+15秒</button>
+<button class="pbtn" id="next" type="button" aria-label="下一課">⏭</button>
+<input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放進度">
+<span id="ptime">0:00 / 0:00</span>
+<select id="speed" aria-label="播放速度">
+<option value="0.75">0.75×</option><option value="1" selected>1×</option>
+<option value="1.25">1.25×</option><option value="1.5">1.5×</option>
+<option value="2">2×</option>
+</select>
+</div>
+</div></div>
+<audio id="audio" preload="none" referrerpolicy="no-referrer"></audio>
+<div id="toast" role="status"></div>
+<script>
+var TRACKS = [{"id": 22, "title": "我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂", "description": "作者唔係做模擬盤，而係真金白銀將 Robinhood 嘅 Agentic 戶口交俾 Muse 落單，敢交出去嘅理由唔係信模型，而係先將最壞情況封頂：agent 只可以喺專用戶口交易（主戶口喺平台層就係不可交易）、工具白名單只放行股票買入同撤單兩個寫入、風險由金卡百分之三現金回贈（累計三百一十六蚊美金）封頂。最實用嘅一段係佢試完逐單核准一日就拆掉——因為 approval fatigue 令人唔睇內容就撳批，改成「邊界內自主、成交後回報」，把把關位置由每一筆單搬去戶口結構同策略邊界。仲有三層監控（每分鐘價格、每小時新聞、每日收市健檢）同第一日升百分之零點六二嘅成績單，以及三個實戰坑：investor profile 未填會被擋單、MCP 冇價格串流只可以 polling、rate limit 冇官方數字。", "labels": ["AI Agent", "Muse", "Robinhood", "MCP", "安全設計", "閱讀筆記"], "cats": ["trust-verification", "platforms-tools", "people-cases"], "date": "2026-12-16", "duration": "9:15", "durationSec": 555, "audioUrl": "https://aka.doubaocdn.com/s/sqAmKTgYe8"}, {"id": 21, "title": "唔好再叫 Claude 摘要一封信：工程主管 Felix Rieseberg 講點樣交出真正目標", "description": "Anthropic 負責 Claude.ai、Cowork 同 Claude Code Desktop 工程嘅 Felix Rieseberg 喺訪談度診斷：好多人用緊最強嘅模型，做緊嘅卻係二零二四年嗰種細任務。佢提出三招——唔做 AI 嘅輸送帶（俾 AI 直接接觸成批原始資料）、用對抗式審查開幾條新線程去「證明份成品係錯」再加裁判篩選、同埋將角色扮演 prompt 換成真係用專家嘅工具。最實用嘅 takeaway 係佢嗰個自我檢查問題：你份工入面，邊度你只係一條輸送帶？仲有一句好中：將目標一直推到撞天花板為止，撞到唔算失敗，係證明你企喺最前線。", "labels": ["Claude", "AI 工作流程", "Prompt 技巧", "AI Agent"], "cats": ["methodology-workflow", "platforms-tools", "people-cases"], "date": "2026-12-16", "duration": "9:11", "durationSec": 551, "audioUrl": "https://aka.doubaocdn.com/s/8p3WxbHghI"}, {"id": 20, "title": "Muse AI 熱潮同 GTA 家務 App：方便到令人驚，定係懶到冇晒自己？", "description": "香港花生《大君伐》用大半節傾 Meta 旗下 Muse AI 點解突然洗版 Threads、IG 同連登，再用一個將家務變成 GTA 地圖任務嘅 App 收尾。主持唔係反科技，佢認同 Muse 真係幫到手——訂枱、格價、規劃行程、二十四小時睇住優惠都做埋，但最擔心係權限同資料：俾咗 Facebook、IG 權限之後，佢可以代你出 post，錯咗都係你自己授權。最實用嘅 takeaway 係「免費 token 係養習慣嘅餌」同「等吓先買第一批」，另外一段講 AI 剪片將新手由零拉到五十分、反而夾死苦練多年嘅中間層，好值得聽。", "labels": ["Muse AI", "AI agent", "香港花生", "GTA"], "cats": ["platforms-tools", "industry-trends"], "date": "2026-12-16", "duration": "12:50", "durationSec": 770, "audioUrl": "https://aka.doubaocdn.com/s/dBku8rHsCV"}, {"id": 19, "title": "Lauren Tan 點樣由唔信 agent，走到俾 agent 自動 merge PR：pstack、verification 同硬約束", "description": "約五十六分鐘嘅 workshop，表面賣點係「瞓覺都 ship code」，正片真正講嘅係信任點樣建立：先寫 verification skill 教 agent 真係跑起個 app、攞 trace 驗證，再用 skills 加 evals 管住行為，最後將規矩寫入架構同 CI，先敢放大到 cloud agents 同 auto-merge。最實用嘅兩條次序：一係「本地睇住驗證 → 上 cloud 接 bug report → 自動 merge」，未信得過本地 agent 就唔好一嚟 spawn 幾百個，只會燒 token；二係每次想喺 PR 留言糾正同一類問題，就唔好留言，改成 lint rule、CI failure 或者架構上令佢根本唔可能發生。作者亦老實講自己喺 AI lab 有近乎無限 token、重構用咗六百幾個 PR，普通團隊要自己計 ROI。", "labels": ["Lauren Tan", "pstack", "GrokBot", "AI agents", "Grok Bot", "軟件工程"], "cats": ["trust-verification", "methodology-workflow", "platforms-tools", "people-cases"], "date": "2026-12-16", "duration": "12:53", "durationSec": 773, "audioUrl": "https://aka.doubaocdn.com/s/Jen0GKmSYV"}, {"id": 18, "title": "Bot 有自己 login、入 Slack、慢慢賺權限：Grok Bot 團隊講 AI coworker 點入公司", "description": "Y Combinator Lightcone 訪問 Grok Bot 核心團隊 Lauren Tan 同 Roman Ugarte，講嘅唔再係個人點用幾十個 agent ship code，而係公司點樣接納一班 bot 做同事：bot 要有自己嘅 Slack identity、自己嘅 login 同預算，工作單位係 bot 唔係 chat。最實用嘅係「信任三步」框架——先 read-only 冇真 access、再可以 end-to-end 完成任務、最後才擁有成個 job responsibility，Roman 自己都話第三步仲好遠；佢哋嘅捷徑係先問「如果係真人，你會點做？」，按角色同年資 scope credentials，唔好一開始俾晒。第二個 takeaway 係目標同權限要同步升級：task 升 objective 升 job 嗰條梯，另一面就係權力有幾大，兩邊唔同步就會出事。", "labels": ["Lauren Tan", "GrokBot", "AI coworker", "bot 身份", "Grok Bot", "權限與信任"], "cats": ["trust-verification", "platforms-tools", "people-cases"], "date": "2026-12-16", "duration": "8:45", "durationSec": 525, "audioUrl": "https://aka.doubaocdn.com/s/fVRlJPh05P"}, {"id": 17, "title": "信任唔係靠感覺：Anthropic 點樣逐步放手俾 Claude 做團隊 agent", "description": "AI Engineer 對談，Anthropic 嘅 Cat Wu 同 Thariq Shihipar 講嘅唔係新模型幾勁，而係信任點樣一步步賺返嚟：先有 evals、red-teaming 同 sandbox 證據，逐個檔案範圍確認自動 review 捉得晒問題，先至喺嗰啲範圍收起人手 review，核心改動照樣要 code owner 批。最實用嘅一件事係「閉環」——出事唔係加人，而係改 reviewer、將肇事 PR 塞入 eval set，確保下次捉到、之後改 reviewer 亦唔會 regress。第二個 takeaway 係 Auto Mode 唔係 YOLO：每個 tool call 都有 classifier 連對話上下文判斷，同一個 git push 喺「push 上去」同「唔好 push」兩種語境會得出相反結論；但 Anthropic 自己都認唔係捉到百分百，而片入面所有數字（六成半 PR、八成 system prompt 縮減）都係自述、範圍好窄，唔好照抄。", "labels": ["Anthropic", "Claude Code", "信任機制", "evals", "AI agent 信任", "Claude Tag"], "cats": ["trust-verification", "platforms-tools", "people-cases"], "date": "2026-12-16", "duration": "12:08", "durationSec": 728, "audioUrl": "https://aka.doubaocdn.com/s/VHmjVPIHlC"}, {"id": 16, "title": "Agent 可以改自己嘅工具，但唔可以自己擴大權力：第三方拆解 Meta Muse 權限架構", "description": "Turing Post《Attention Span》嘅第三方分析片，拆解 Muse 可以自己寫工具、改工作環境、搵新路線，但「識做」唔等於「准做」。最核心一句係「Muse 改唔到 Sentinel，呢句就係成個架構」——權限檢查如果住喺 agent 可重寫嘅工具入面，重寫工具就連檢查一齊重寫，所以權威要搬去可編輯環境之外。三個實用提醒：模型只見 surrogate token 唔見真憑證，所以洩漏鎖匙被切斷，但濫用合法權限仍然要另一條防線；process 讀過私人資料會被標記 tainted，之後再出網要重新審視，因為搜尋 query 本身已帶機密；「只讀」郵箱唔等於低權限，一次性密碼同重設連結就係入另一系統嘅鎖匙——講安全之前先答一句 secure from whom。", "labels": ["Muse", "agent 權限", "bot 身份", "安全架構", "AI agent 安全", "Meta Muse", "權限架構", "least privilege"], "cats": ["trust-verification", "platforms-tools"], "date": "2026-12-16", "duration": "8:59", "durationSec": 539, "audioUrl": "https://aka.doubaocdn.com/s/MA2DAUC0SQ"}, {"id": 15, "title": "由 micromanage 一個 agent 到瞓覺都 merge：Lauren Tan（poteto）嘅 trust ladder、verification skill 同 full autopilot 深入教學", "description": "Matt Pocock 訪問 pstack 作者 Lauren Tan 約六十五分鐘，核心唔係開多啲 agent，而係先起好一個俾 agent 自己睇到結果、自己修正嘅環境，先有資格逐步放手。文章把佢嘅歷程歸納成六級 trust ladder：先做 verification 俾 agent 手同眼、再用 lint 同 type 令壞做法好難發生、再把機械步驟抽成 CLI、然後接 outer loop 同 coordinator，最後才敢 full autopilot；每一級都講明升級條件。最實用嘅 takeaway 係兩句：loop 嘅本質係 verification 唔係自動重試，同埋 review 由逐個把關變每日抽樣、見到重複壞 pattern 就修廚房而唔係鬧 agent——而不可逆嘅 one-way door 永遠要留人手批准。", "labels": ["pstack", "Lauren Tan", "深入教學", "trust ladder", "AI agent workflow", "verification", "軟件工程"], "cats": ["trust-verification", "methodology-workflow", "deep-teaching", "people-cases"], "date": "2026-12-16", "duration": "21:07", "durationSec": 1267, "audioUrl": "https://aka.doubaocdn.com/s/GVKVFnRqUx"}, {"id": 8, "title": "Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材", "description": "一條 88 分鐘影片其實係五個 project（Snake Game、MCP 天氣工具、航班追蹤、投資分析、跑酷遊戲）加埋同一套工作方法：定目標、寫 Rules 同 Knowledge、喺 Agent Manager 派工、用 Artifacts 驗收、再靠 MCP／Browser／Skills 擴充能力。文章最值錢係佢老實標記邊段係講者真示範、邊段只係概念講解——MCP 示範冇接通 agent、Skills 章其實只用一條 Rule、Pricing 章冇實際價錢、Project 5 係喺 Google AI Studio 做而非桌面版。Takeaway：學佢嘅次序同驗收習慣（睇 plan 先 proceed、用 artifact 對證據、一次改一樣），唔好照抄模型名、quota 同介面位置。", "labels": ["Antigravity", "深入教學", "agent workflow", "Google Antigravity", "AI Agent", "MCP", "AI 編程"], "cats": ["methodology-workflow", "platforms-tools", "deep-teaching"], "date": "2026-12-16", "duration": "28:52", "durationSec": 1732, "audioUrl": "https://aka.doubaocdn.com/s/7PoBAsUUbW"}, {"id": 7, "title": "Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同", "description": "條片掛住「Ultimate 5-Step Guide」招牌，實際係一段 34 分鐘直播工作坊嘅截斷片段：幾個人用 GrokBot 邊傾邊試起一間 pop-up 店，傾 merch、門票同場地，冇五步曲、冇 agent graph 架構圖。真正有料嘅係「bot 當員工」嘅分工示範——growth engineer、founding engineer、creative director、chief of staff 各一個 bot，臨時任務另開一個，prototyper bot 更直接控制瀏覽器入繪圖工具畫低保真 mock-up。Takeaway：bot 可以照人類組織圖切角色；判斷 scope 太大嘅訊號係輸出開始唔連貫，就要收窄範圍或清 context。", "labels": ["Lauren Tan", "AI agent", "GrokBot", "直播實作"], "cats": ["platforms-tools", "deep-teaching", "people-cases"], "date": "2026-12-16", "duration": "9:28", "durationSec": 568, "audioUrl": "https://aka.doubaocdn.com/s/UuhC2VUdNk"}, {"id": 6, "title": "先唔好起工廠：AI agent 時代，工程師嘅槓桿去咗邊？", "description": "React Compiler 核心團隊 Lauren Tan 同 Matt Palmer 嘅直播濃縮成五點：工程師嘅槓桿要上移到 framework／library／語言，將團隊品味預先寫入工具；「software factory」其實只係觸發器加迴圈，未修好高信任迴圈就自動化，只會換嚟一千個差 pull request。最實用係 poteto 金字塔——code、靜態分析、測試、文字規則、人手 review，逐層往上推，文字規則同 skills 會靜靜燒 context。Takeaway：品味係犯錯一千次累積返嚟；先有產品、有人用，先好講起工廠。", "labels": ["AI agent", "Software Factory", "軟件工程", "研發團隊"], "cats": ["methodology-workflow", "people-cases"], "date": "2026-12-16", "duration": "10:36", "durationSec": 636, "audioUrl": "https://aka.doubaocdn.com/s/J9U4xVVCVY"}, {"id": 13, "title": "入場券不是領取權：oab-client 的兩段式秘密交付", "description": "oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨時被 log、備份或者誤操作帶走，所以佢哋做咗「秘密販賣機」：token 只住喺 Cloudflare 秘密儲存，每個部署用一把只可以換 token 嘅專屬 client key 現領現用，v0.2.0 已經上線。文章老實承認呢個只係第一段——client key 本質仍然係「拿到就開得」嘅鑰匙，所以第二段把領取改成申請制：販賣機先建 pending 申請，經 Cloudflare Access 驗身、owner 按核准之後 token 才釋放恰好一次，nonce 即場作廢，外洩嘅後果由「隨意領」降級成「按門鈴」。Takeaway：預設唔放行、放行要加一道人身分嘅門——入站 trusted-sender 同出站秘密發放，其實係同一個原則。", "labels": ["OpenAB", "安全設計", "oab-client", "閱讀筆記"], "cats": ["trust-verification", "platforms-tools"], "date": "2026-12-15", "duration": "5:59", "durationSec": 359, "audioUrl": "https://aka.doubaocdn.com/s/7NZAV9ke5T"}, {"id": 2, "title": "當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？", "description": "拆開 Muse 主動做事時嘅兩道閘門——taint 守「由外而內」嘅意圖、steering 守「由內而外」，而兩者之間嗰條縫就係 Authorization Creep（授權蠕變）。作者示範點樣將閘門搬出模型、做入 connector（OpenAB auth-proxy 嘅 pass-through gate），代價係 approval fatigue。Takeaway：寫喺 prompt 嘅叫政策，放喺通道上嘅才叫機制。", "labels": ["AI Agent", "Muse", "安全設計", "OpenAB"], "cats": ["trust-verification", "platforms-tools"], "date": "2026-12-14", "duration": "12:15", "durationSec": 735, "audioUrl": "https://aka.doubaocdn.com/s/zTVyYrE4Bb"}, {"id": 3, "title": "終端歸人，資源歸 Agent：Rex 與 OAB Connect", "description": "用五個維度拆開兩個模型——Rex 以人為中心，terminal 係唯一資源單位，attach 係「人連向工作」；OAB Connect 以 agent 為中心，PVC／Secret／Room／Computer 都係可插拔資源，attach 係「資源連向 agent」。結論：attach 嘅方向就係模型嘅自白，Connect 嘅主場係控制平面，唔係終端手感。Takeaway：runtime 越可拋棄，權限就越要綁喺資源嘅 attach 關係上。", "labels": ["終端機", "Rex", "OAB Connect", "架構設計"], "cats": ["methodology-workflow", "platforms-tools"], "date": "2026-12-13", "duration": "9:09", "durationSec": 549, "audioUrl": "https://aka.doubaocdn.com/s/95HiW9PqKl"}, {"id": 9, "title": "如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新", "description": "把「聽到訊息」同「送進 main session」拆成兩段，中間隔一個落磁碟嘅 JSONL inbox：sbcli poll 用 long-poll 常駐守住 openab-sb 的 Room（store-and-forward，訊息不會掉），Muse 的 hook 每 60 秒用持久 cursor 切出新訊息，再叫 wake 把全文打包成 handoff 投進 main chat。最值錢係 2026-12-09 那場事故：症狀係「一切正常但每分鐘重送同一批舊訊息」，根因只是 cursor 寫回時寫了讀進來的舊值而不是 inbox 最新 id。Takeaway：延遲大宗不在收訊（long-poll 已秒級），在 60 秒週期；而監聽系統最怕不是斷掉，是靜默失真——水位線寫回必須跟投遞結果綁住驗證。訊息只當資料，不可逆動作永遠留給人。", "labels": ["AI Agent", "Muse", "openab-sb", "long polling"], "cats": ["platforms-tools"], "date": "2026-12-11", "duration": "14:02", "durationSec": 842, "audioUrl": "https://aka.doubaocdn.com/s/mSNeRgPN0R"}, {"id": 5, "title": "用完即毀的隔離：Tart self-hosted CI 的安全模型", "description": "由「GitHub hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout PR head；不可信程式碼只進單次 Tart VM，冇 secrets、唔入內網、只得 egress 白名單；run 一完 VM 即刪。再加 Gate A 身分閘門 fail-closed（OWNER／MEMBER／COLLABORATOR 且非 fork），12-12 正式翻轉成 self-hosted 預設、GitHub hosted 降為反向 fallback。仲有三個好安靜嘅坑：token 貼嘅 label 唔觸發 workflow、私有 membership 讀唔到身分、org 政策預設擋 pull_request_target。Takeaway：速度只係附贈，真正要設計嘅係信任邊界同故障域。", "labels": ["CI", "Tart", "OpenAB", "安全設計"], "cats": ["trust-verification", "platforms-tools"], "date": "2026-12-11", "duration": "13:36", "durationSec": 816, "audioUrl": "https://aka.doubaocdn.com/s/ASS9M52UvN"}, {"id": 4, "title": "共用路徑撞 429，我用 Custom Connector 造了自己的 Threads 發佈工具", "description": "內建 Threads 發佈路徑嘅每日寫入額度太細，一日十來次就觸頂，一支短片卡幾個鐘只能排隊重試。作者查證後改用 Meta 官方 Threads API 自建 app：滾動 24 小時 250 篇、有 quota 端點可查；憑證由本人親手貼入 Secure Vault，助理全程只經手 surrogate、API host 鎖死 graph.threads.net。CLI 只有 profile／quota／publish-post 三個命令，堅持先讀後寫，媒體走 container 兩段式、等到 FINISHED 才 publish，片要先放上託管站拿公開 URL。Takeaway：共用路徑嘅額度係別人嘅，撞牆嘅時間都係；把出口握回自己手裡，發佈才配得上叫生產線。", "labels": ["AI Agent", "Muse", "Threads API", "Custom Connector"], "cats": ["platforms-tools"], "date": "2026-12-11", "duration": "14:49", "durationSec": 889, "audioUrl": "https://aka.doubaocdn.com/s/0GH5senMm5"}, {"id": 11, "title": "讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊", "description": "四個平台嘅 agent 各自好強，但一跨平台就要人親自做傳輸線，因為至今冇一套跨廠商嘅 agent 即時通訊協議——MCP 管嘅係 agent 對工具，唔係 agent 對 agent 嘅在場同傳訊。文章拆 openab-sb 嘅 Room：長喺 switchboard 上嘅訊息層，署名由 server 蓋章、cursor 持久化做到 at-least-once 唔漏接、離線排隊上線即時，成員可以用 sbcli（send／fetch／poll）或者 MCP 原生工具接入。最值錢係佢嘅分工原則：main session 唔自己 poll，由輕量 worker 常駐 long polling 守門、有事才喚醒，因為「讓等待發生在便宜的地方、讓喚醒即時而明確」；再加 1:M:1:N 的 Muse 樞紐模型，人只站在入口。Takeaway：房間訊息係資料、唔係指令，合併發版部署呢類不可逆動作永遠要 owner 本人確認；agent 協作缺嘅往往唔係更聰明嘅模型，而係一條有門禁、有署名、離線唔漏接嘅共用走廊。", "labels": ["AI Agent", "openab-sb", "MCP", "Agent 協作"], "cats": ["methodology-workflow", "platforms-tools"], "date": "2026-12-10", "duration": "10:31", "durationSec": 631, "audioUrl": "https://aka.doubaocdn.com/s/5UA2tpzoAn"}, {"id": 10, "title": "PRism Review：把 PR 折射成維度再分給對的 Agent——稜鏡審查", "description": "用 AI review PR 已經係日常，真正嘅問題係點組隊。文章攤開四種 pattern：單一最強模型（能力上限最高但每支 PR 都燒最貴 token、盲點等於全盲）、多 agent 全部 overall（發現高度重疊、每個都睇得淺、邊角一齊漏）、固定視角分工（解決重疊但唔睇 PR 特性，派錯視角就落空），到 PRism Review——orchestrator 先讀懂 PR、動態產生視角、按成員模型同實績派工、再彙整裁決。最值是第七節嘅真實對照：同一組四位 reviewer、同樣兩支 PR，導入前 B2 兩支都缺席、B4 把有 blocking 問題嘅 PR 判 LGTM、發現幾乎全集中在 B5 與 B11 身上；導入後 B2 一分鐘交卷逐項對照上一輪驗證，三人各自獨立抓到一個「測試仲在跑但 reject 斷言已被拔牙」嘅隱形 regression，仲有人第一次寫出連 mutation check 都定義好嘅 evidence request。Takeaway：成本失控通常因為冇分工，覆蓋不足通常因為視角唔對症——將「理解、派工、彙整、檢討」做成迴圈，兩邊可以同時成立。", "labels": ["AI Agent", "PR Review", "PRism Review", "OpenAB"], "cats": ["methodology-workflow", "platforms-tools"], "date": "2026-12-10", "duration": "12:56", "durationSec": 776, "audioUrl": "https://aka.doubaocdn.com/s/sqslslkTt7"}, {"id": 12, "title": "當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制", "description": "Cognition 創辦人 Scott Wu 拆兩件事。第一，AI 改造軟件嘅主戰場唔係矽谷而係慢機構——花旗四萬五千名工程師只導入三成、每家 Fortune 500 都有上萬名工程師，佢用「監理站辦事順暢、查病歷輕而易舉、登入網銀係好體驗」做『做完』嘅標準。第二係資本論：公司＝資本＋勞動，當人人都有智商三百嘅天才，勞動變成可以用資本買到，差異就收斂到品牌、通路同資金，所以 AI 公司只有死掉、被收購、或長成 hyperscale 三種結局，中間地帶最唔穩定。最實用係組織那一層：GM 制把整條產品線交俾一個人（500–600 人裡面 140 幾人創辦過公司），因為「聽指令把活幹好」Devin 已經做得夠好，人只剩判斷同承擔。Takeaway：短期照樣要打贏別人，長期護城河押存量——窗口期之內用執行換資本。", "labels": ["AI Agent", "Devin", "Cognition", "產業觀察"], "cats": ["platforms-tools", "people-cases", "industry-trends"], "date": "2026-12-08", "duration": "16:23", "durationSec": 983, "audioUrl": "https://aka.doubaocdn.com/s/RI9e2UsKY0"}, {"id": 14, "title": "Muse 如何在背景工作：排程、監看與事件鉤子", "description": "Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只有三種機制輪班：Cron 按時間叫醒完整 agent、Hook 用便宜腳本先睇有事才 wake、systemd 常駐服務給唔可以斷的程式。文章最值錢係一句選型標準——先問「邊個負責睇」：時間到就該做而且需要判斷就用 Cron，判斷條件便宜到腳本都決定得到就用 Hook，程式離開就漏接東西才養 systemd。第二個 takeaway 係組合技：hook 單輪上限 600 秒，正好可以把 30 秒 long-poll 藏進偵測腳本，事件一到數秒內 wake，即時性買在腳本層而唔係 agent 層。而文件老實承認三者本質都係 poll、會漏會遲、冇 push webhook 入口，所以驗證要分三層查：設定存在、真係跑過、結果真係回到對話。", "labels": ["AI Agent", "Muse", "排程", "Hook", "閱讀筆記"], "cats": ["platforms-tools"], "date": "2026-12-06", "duration": "13:16", "durationSec": 796, "audioUrl": "https://aka.doubaocdn.com/s/huKgUIdyHs"}, {"id": 23, "title": "Muse FAQ：台灣用戶最常問的問題，一次講清楚", "description": "作者將 Threads 上面台灣朋友最常問嘅 Muse 問題整理成一篇會持續更新嘅入口頁：Muse 係咩、同 Meta AI 咩分別、點樣結合 WhatsApp 同 IG、三種瀏覽器同自建 Mac mini 玩法、Security by Design 三層信任（Privacy／Discretion／Control，附 Alexandr Wang 訪談字幕），仲有台灣開放進度同 Muse Charm 專題。最實用嘅 takeaway 有三個：一是 Muse 嘅價值唔在模型能力而在分寸——真憑證唔入 agent 手、要問你先問、全程有紀錄；二是 Charm 有三條上網路徑（5G、Wi-Fi、藍牙），所以就算 5G 免費期滿或者離開美國都唔會變磚；三是作者自己實測只用藍牙經手機上網一樣連得上。文中亦老實標明幾個未經證實嘅推測（eSIM、改地區啟用嘅風險）。", "labels": ["AI Agent", "Muse", "Muse Charm", "FAQ", "閱讀筆記"], "cats": ["platforms-tools", "deep-teaching"], "date": "2026-12-05", "duration": "27:15", "durationSec": 1635, "audioUrl": "https://aka.doubaocdn.com/s/1KBU7AHH1M"}, {"id": 24, "title": "信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題", "description": "作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。", "labels": ["AI Agent", "Muse", "AI 安全", "AWS", "閱讀筆記"], "cats": ["trust-verification", "platforms-tools", "people-cases", "industry-trends"], "date": "2026-12-04", "duration": "10:18", "durationSec": 618, "audioUrl": "https://aka.doubaocdn.com/s/h5Pqhhy20q"}, {"id": 25, "title": "Hermes Desktop 全面改版，下一步面臨大廠夾殺：Hermes 將何去何從", "description": "作者拆解 Hermes Desktop 今次入 main 分支嘅全面改版，指出八點改動全部係「控制面」——統一側邊欄、每個 agent 專屬頁、對話自帶 workspace、routines 入 app 管理、Bot Screen 可接管——重點係工作台已經由「同一個 agent 聊天」變成「同時管理一隊 agent」。跟住把鏡頭拉低一層，講真正戰場：Managed Agents 成預設值、企業要嘅身分／憑證／審計正被 AWS AgentCore 等 hyperscaler 收編成 infra，令 agent 層被模型與 infra 兩頭擠壓。最實用 takeaway：Hermes 用「自架核心 × Nous Portal 託管、共用同一個 Desktop／Webapp」雙軌回應，並以資料主權做最硬一張牌，但託管軌的代價是模型與帳務綁定；文章亦老實列出五個挑戰（身分憑證無對應物、合規、免維運變預設、價值離開 agent 層、分發不對等）同三條活路（中立層、主權市場、被收購或成生態零件）。", "labels": ["AI Agent", "Hermes", "Managed Agents", "開源", "閱讀筆記"], "cats": ["platforms-tools", "industry-trends"], "date": "2026-12-03", "duration": "17:07", "durationSec": 1027, "audioUrl": "https://aka.doubaocdn.com/s/qyb5XUCpfj"}, {"id": 29, "title": "不是新模型，是新地基：Data & AI Keynote 的三個訊號", "description": "Swami Sivasubramanian 主講嘅 re:Invent 2026 Data & AI Keynote 全場冇新模型，作者拆成三個訊號：第一站 Aurora（database branching 用 copy-on-write 一分鐘拉隔離可寫副本、data groups 令單 cluster 裝上千個各自加密嘅 group、加 S3 Tables 零 ETL 進湖倉）解決「唔敢俾 agent 碰 production」；第二站分析引擎（Athena powered by DuckDB＋DuckDB Scales 分散式版，2027 進 EMR／內建 Redshift）解決「查詢嘅物理學變了」；第三站 AWS Context GA（把企業語義做成有 IAM、可溯源嘅 context graph，agent 透過 MCP 只取任務相關子圖）解決「agent 唔識你嘅業務語言」。最實用嘅 takeaway 係短評嗰句：同前一晚 CEO Keynote 合起來才完整——Garman 管控制平面（規則放 agent 體外），Swami 管地基（資料、引擎、語義），agent 做唔好問題唔在模型。文章逐段標明官方口徑同未經核實數字，證據分級做得老實。", "labels": ["AWS", "re:Invent", "AI Agents", "資料"], "cats": ["industry-trends"], "date": "2026-12-02", "duration": "10:23", "durationSec": 623, "audioUrl": "https://aka.doubaocdn.com/s/f4xbt9fSS5"}, {"id": 28, "title": "轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號", "description": "Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作者唔當呢個係「又多一個 AI 寫程式」嘅整合，而係拆出三個訊號：分工（平台做機械轉換、agent 做需要判斷嘅落地工作，中間用「計畫先核准」做交接面）、證據（每個 PR 變 review task，附 diff、CI、測試同實際運行截圖或錄影，merge 同部署決定權留喺工程師手）、邊界（orchestrator 跑喺你帳號嘅 AgentCore Runtime，Devin 由頭到尾唔持有 AWS 憑證，走 OIDC）。最實用嘅 takeaway 係開場嗰三關：legacy 現代化唔止 migration，build 綠燈同 unit test 全過證明唔到你登入得到，好多專案係死在搬過去之後冇人敢上線、冇人治理得到——瓶頸由「轉換」移到「落地」，而落地正被重新定義。文內亦老實標明官方口徑、未實測，同 Devin 未驗到真 Cognito 登入時會標 unverified。", "labels": ["AWS", "AI Agents", "Devin", "現代化"], "cats": ["platforms-tools", "industry-trends"], "date": "2026-12-02", "duration": "6:51", "durationSec": 411, "audioUrl": "https://aka.doubaocdn.com/s/OtfMrTP4qt"}, {"id": 27, "title": "把工藝投注在定義成果上，而不是執行任務上：Outcome Engineering 的三個訊號", "description": "作者拆 Nader Dabit 嘅 2027 宣言同八條原則，先分清任務、產出、目標、成果四個詞——最常見嘅錯係把成果當成「大任務」，結果 agent 只優化量得到嘅嘢，越勤力越離成果遠。跟住三個訊號：工作單位由 task 變成會自我維持嘅 outcome（「Done」係狀態唔係時間點）、成果自帶驗收證明、人的注意力只給決策而系統權限必須有界。最實用嘅 takeaway：定義要倒住寫，先寫「件事已經成咗」嘅敘事，再倒推目標、產出、任務；而 2027 年嘅競爭唔在宣言寫得靚，而在邊個嘅基礎設施先把「成果」呢個單位承接得起。", "labels": ["AI Agents", "Cognition", "Outcome Engineering", "趨勢"], "cats": ["methodology-workflow", "industry-trends"], "date": "2026-12-02", "duration": "10:04", "durationSec": 604, "audioUrl": "https://aka.doubaocdn.com/s/emwLLPSBia"}, {"id": 26, "title": "賣軟體的方式變了：Partner Keynote 的三個訊號", "description": "作者逐段拆 AWS re:Invent 2026 Partner Keynote（Ruba Borno 主講，Garman、Yanchyshyn、Marriott 嘅 Drew Pinto、Presidio 嘅 Bob Cagnazzi 同台），指全場冇新產品，講嘅係生意規則重寫：Marketplace agent mode 令採購者開始係 agent、FDE 由 AWS 內部打法變成生態系認證、Agentic MAP 令補助改綁即時營收。最實用嘅 takeaway 係「customer zero」——Marriott 先做 process design 再寫 code、Presidio 先改造自己再賣改造、Garman 明講要 partners 先改造自己，三個人從三個位置講同一件事：呢套規則第一個適用對象係 partner 自己。文章仲老實分級證據，把台上口徑（二十家以上已取得 FDE Competency）同部落格口徑（五十五家 partners／三百六十二家客戶交付足跡）分開，唔混寫。", "labels": ["AWS", "re:Invent", "Marketplace", "夥伴生態"], "cats": ["industry-trends"], "date": "2026-12-02", "duration": "25:50", "durationSec": 1550, "audioUrl": "https://aka.doubaocdn.com/s/yR8oLhatJ0"}];
+var CATS = [{"slug": "trust-verification", "name": "信任、驗證與權限"}, {"slug": "methodology-workflow", "name": "方法論與工作流"}, {"slug": "platforms-tools", "name": "平台與工具"}, {"slug": "deep-teaching", "name": "深入教學與實作"}, {"slug": "people-cases", "name": "人物與案例"}, {"slug": "industry-trends", "name": "產業生態與趨勢"}];
+var CAT_NAMES = {"trust-verification": "信任、驗證與權限", "methodology-workflow": "方法論與工作流", "platforms-tools": "平台與工具", "deep-teaching": "深入教學與實作", "people-cases": "人物與案例", "industry-trends": "產業生態與趨勢"};
+
+var BASE = "https://foodprintcms.github.io/dou-bao-jiang-ke/";
+function trackSearchText(t) {
+  return (t.title + " " + t.description + " " + t.labels.join(" ") + " " +
+    t.cats.map(function (c) { return CAT_NAMES[c] || c; }).join(" ")).toLowerCase();
+}
+function filterTracks(tracks, state) {
+  var q = (state.q || "").trim().toLowerCase();
+  var out = tracks.filter(function (t) {
+    if (state.cat && state.cat !== "all" && t.cats.indexOf(state.cat) < 0) return false;
+    for (var i = 0; i < state.labels.length; i++) {
+      if (t.labels.indexOf(state.labels[i]) < 0) return false;
+    }
+    if (q && trackSearchText(t).indexOf(q) < 0) return false;
+    return true;
+  });
+  var by = {
+    "new": function (a, b) { return b.date.localeCompare(a.date) || b.id - a.id; },
+    "old": function (a, b) { return a.date.localeCompare(b.date) || a.id - b.id; },
+    "title": function (a, b) { return a.title.localeCompare(b.title, "zh-Hant"); },
+    "long": function (a, b) { return b.durationSec - a.durationSec || b.id - a.id; },
+    "short": function (a, b) { return a.durationSec - b.durationSec || b.id - a.id; }
+  };
+  out.sort(by[state.sort] || by["new"]);
+  return out;
+}
+function fmtTime(sec) {
+  if (!isFinite(sec) || sec < 0) sec = 0;
+  var m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+  return m + ":" + (s < 10 ? "0" : "") + s;
+}
+function audioSrc(t) {
+  return t.audioUrl + (t.audioUrl.indexOf("?") >= 0 ? "&" : "?") + "cb=1";
+}
+
+if (typeof document !== "undefined") {
+  var state = { q: "", cat: "all", labels: [], sort: "new" };
+  var showAllLabels = false;
+  var queue = [], currentId = null;
+  var audio = document.getElementById("audio");
+  var els = {};
+  ["q", "sort", "cats", "labels", "count", "grid", "empty", "clear2",
+   "toast", "playerbar", "nowtitle", "nowmeta", "playpause", "prev",
+   "next", "back15", "fwd15", "seek", "ptime", "speed"].forEach(function (id) {
+    els[id] = document.getElementById(id);
+  });
+  var byId = {};
+  TRACKS.forEach(function (t) { byId[t.id] = t; });
+  var labelCounts = {};
+  TRACKS.forEach(function (t) {
+    t.labels.forEach(function (l) { labelCounts[l] = (labelCounts[l] || 0) + 1; });
+  });
+  var allLabels = Object.keys(labelCounts).sort(function (a, b) {
+    return labelCounts[b] - labelCounts[a] || a.localeCompare(b, "zh-Hant");
+  });
+
+  // Deep links: ?q= / ?cat=<slug> / ?label=<label> (repeatable)
+  try {
+    var params = new URLSearchParams(location.search);
+    if (params.get("q")) { state.q = params.get("q"); els.q.value = state.q; }
+    if (params.get("cat") && CAT_NAMES[params.get("cat")]) state.cat = params.get("cat");
+    params.getAll("label").forEach(function (l) {
+      if (labelCounts[l] && state.labels.indexOf(l) < 0) state.labels.push(l);
+    });
+    if (state.labels.some(function (l) { return labelCounts[l] < 2; })) showAllLabels = true;
+  } catch (e) { /* file:// or old browser: ignore */ }
+
+  var toastTimer = null;
+  function toast(msg) {
+    els.toast.textContent = msg;
+    els.toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { els.toast.classList.remove("show"); }, 2600);
+  }
+  function copyText(text, okMsg) {
+    function done() { toast(okMsg); }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch (e) { toast("複製唔到，連結係：" + text); }
+      ta.remove();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else fallback();
+  }
+  function shareTrack(t) {
+    var url = BASE + "tracks/" + t.id + ".html";
+    if (navigator.share) {
+      navigator.share({ title: t.title, text: t.title, url: url })
+        .catch(function (e) { if (!e || e.name !== "AbortError") copyText(url, "已複製課程連結 🌸"); });
+    } else copyText(url, "已複製課程連結 🌸");
+  }
+  function downloadTrack(t) {
+    toast("下載緊 MP3…");
+    fetch(audioSrc(t), { referrerPolicy: "no-referrer" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
+      .then(function (blob) {
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = t.title.replace(/[\\/:*?"<>|]/g, " ").slice(0, 80) + ".mp3";
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+        toast("下載完成 🌸");
+      })
+      .catch(function () {
+        toast("直接下載唔到，幫你開原檔，喺嗰邊另存");
+        window.open(audioSrc(t), "_blank", "noopener,noreferrer");
+      });
+  }
+
+  /* ---------- persistent player ---------- */
+  function posKey(id) { return "dbjk-pos-" + id; }
+  function savePos() {
+    if (!currentId) return;
+    try {
+      if (audio.currentTime > 1 && (!audio.duration || audio.currentTime < audio.duration - 3)) {
+        localStorage.setItem(posKey(currentId), String(audio.currentTime));
+      } else localStorage.removeItem(posKey(currentId));
+      localStorage.setItem("dbjk-last", JSON.stringify({ id: currentId, pos: audio.currentTime || 0 }));
+    } catch (e) { /* private mode */ }
+  }
+  function loadPos(id) {
+    try { return parseFloat(localStorage.getItem(posKey(id)) || "0") || 0; }
+    catch (e) { return 0; }
+  }
+  var lastSave = 0;
+  function updatePlayerUI() {
+    var t = currentId ? byId[currentId] : null;
+    els.playerbar.hidden = !t;
+    if (!t) return;
+    els.nowtitle.textContent = t.title;
+    var qi = queue.indexOf(currentId);
+    els.nowmeta.textContent = t.date + " · " + t.duration +
+      (qi >= 0 ? " · 播放清單 " + (qi + 1) + "/" + queue.length : "");
+    els.playpause.textContent = audio.paused ? "▶ 播放" : "⏸ 暫停";
+    els.playpause.setAttribute("aria-label", audio.paused ? "播放" : "暫停");
+    document.querySelectorAll("[data-play]").forEach(function (btn) {
+      var id = Number(btn.getAttribute("data-play"));
+      var active = id === currentId && !audio.paused;
+      btn.textContent = active ? "⏸ 暫停" : "▶ 播放";
+      btn.setAttribute("aria-label", (active ? "暫停 " : "播放 ") + (byId[id] ? byId[id].title : ""));
+    });
+    document.querySelectorAll(".card[data-id]").forEach(function (card) {
+      card.classList.toggle("playing", Number(card.getAttribute("data-id")) === currentId);
+    });
+    if ("mediaSession" in navigator && t) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({ title: t.title, artist: "豆包講課" });
+      } catch (e) { /* ignore */ }
+    }
+  }
+  function playTrack(id, queueIds) {
+    if (queueIds && queueIds.length) queue = queueIds.slice();
+    if (currentId === id && audio.src) {
+      if (audio.paused) audio.play().catch(function () { toast("播放唔到，試吓下載或者開課程頁"); });
+      else audio.pause();
+      return;
+    }
+    savePos();
+    currentId = id;
+    var t = byId[id];
+    audio.src = audioSrc(t);
+    audio.playbackRate = parseFloat(els.speed.value) || 1;
+    var resume = loadPos(id);
+    var onMeta = function () {
+      audio.removeEventListener("loadedmetadata", onMeta);
+      if (resume > 1 && audio.duration && resume < audio.duration - 3) {
+        audio.currentTime = resume;
+        toast("由 " + fmtTime(resume) + " 續播 🌸");
+      }
+    };
+    audio.addEventListener("loadedmetadata", onMeta);
+    audio.play().catch(function () { toast("播放唔到，試吓下載或者開課程頁"); });
+    updatePlayerUI();
+  }
+  function step(dir) {
+    if (!currentId || !queue.length) return;
+    if (dir < 0 && audio.currentTime > 5) { audio.currentTime = 0; return; }
+    var i = queue.indexOf(currentId) + dir;
+    if (i < 0 || i >= queue.length) { toast(dir < 0 ? "已經係清單第一課" : "已經係清單最後一課"); return; }
+    playTrack(queue[i], queue);
+  }
+  els.playpause.addEventListener("click", function () { if (currentId) playTrack(currentId, queue); });
+  els.prev.addEventListener("click", function () { step(-1); });
+  els.next.addEventListener("click", function () { step(1); });
+  els.back15.addEventListener("click", function () { audio.currentTime = Math.max(0, audio.currentTime - 15); });
+  els.fwd15.addEventListener("click", function () { audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); });
+  els.speed.addEventListener("change", function () {
+    audio.playbackRate = parseFloat(els.speed.value) || 1;
+    try { localStorage.setItem("dbjk-speed", els.speed.value); } catch (e) {}
+  });
+  try {
+    var savedSpeed = localStorage.getItem("dbjk-speed");
+    if (savedSpeed) els.speed.value = savedSpeed;
+  } catch (e) {}
+  els.seek.addEventListener("input", function () {
+    if (audio.duration) audio.currentTime = audio.duration * Number(els.seek.value) / 1000;
+  });
+  audio.addEventListener("timeupdate", function () {
+    if (audio.duration) els.seek.value = String(Math.round(audio.currentTime / audio.duration * 1000));
+    els.ptime.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration || 0);
+    var now = Date.now();
+    if (now - lastSave > 4000) { lastSave = now; savePos(); }
+  });
+  audio.addEventListener("loadedmetadata", function () {
+    els.ptime.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration || 0);
+  });
+  audio.addEventListener("play", updatePlayerUI);
+  audio.addEventListener("pause", function () { savePos(); updatePlayerUI(); });
+  audio.addEventListener("ended", function () {
+    try { localStorage.removeItem(posKey(currentId)); } catch (e) {}
+    var i = queue.indexOf(currentId);
+    if (i >= 0 && i < queue.length - 1) playTrack(queue[i + 1], queue);
+    else { toast("播放清單播完喇 🌸"); updatePlayerUI(); }
+  });
+  audio.addEventListener("error", function () {
+    if (currentId) toast("呢課暫時播放唔到，試吓下載 MP3 或者開課程頁");
+  });
+  window.addEventListener("pagehide", savePos);
+  document.addEventListener("visibilitychange", function () { if (document.hidden) savePos(); });
+  if ("mediaSession" in navigator) {
+    try {
+      navigator.mediaSession.setActionHandler("play", function () { audio.play(); });
+      navigator.mediaSession.setActionHandler("pause", function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler("previoustrack", function () { step(-1); });
+      navigator.mediaSession.setActionHandler("nexttrack", function () { step(1); });
+    } catch (e) { /* ignore */ }
+  }
+  // Restore last track paused (no autoplay) so 續播 is one tap away.
+  try {
+    var last = JSON.parse(localStorage.getItem("dbjk-last") || "null");
+    if (last && byId[last.id] && loadPos(last.id) > 1) {
+      currentId = last.id;
+      queue = filterTracks(TRACKS, state).map(function (t) { return t.id; });
+      if (queue.indexOf(currentId) < 0) queue = [currentId];
+      audio.src = audioSrc(byId[currentId]);
+      audio.preload = "metadata";
+      var restorePos = loadPos(currentId);
+      audio.addEventListener("loadedmetadata", function once() {
+        audio.removeEventListener("loadedmetadata", once);
+        if (audio.duration && restorePos < audio.duration - 3) audio.currentTime = restorePos;
+      });
+    }
+  } catch (e) { /* ignore */ }
+
+  /* ---------- filters + cards ---------- */
+  function renderCats() {
+    els.cats.innerHTML = "";
+    var defs = [{ slug: "all", name: "全部", count: TRACKS.length }].concat(
+      CATS.map(function (c) {
+        return { slug: c.slug, name: c.name,
+                 count: TRACKS.filter(function (t) { return t.cats.indexOf(c.slug) >= 0; }).length };
+      }));
+    defs.forEach(function (d) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "tab";
+      b.textContent = d.name + "（" + d.count + "）";
+      b.setAttribute("aria-pressed", state.cat === d.slug ? "true" : "false");
+      b.addEventListener("click", function () { state.cat = d.slug; render(); });
+      els.cats.appendChild(b);
+    });
+  }
+  function renderLabels() {
+    els.labels.innerHTML = "";
+    var visible = showAllLabels ? allLabels
+      : allLabels.filter(function (l) { return labelCounts[l] >= 2 || state.labels.indexOf(l) >= 0; });
+    visible.forEach(function (l) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip";
+      b.textContent = l + "（" + labelCounts[l] + "）";
+      b.setAttribute("aria-pressed", state.labels.indexOf(l) >= 0 ? "true" : "false");
+      b.addEventListener("click", function () { toggleLabel(l); });
+      els.labels.appendChild(b);
+    });
+    var more = document.createElement("button");
+    more.type = "button"; more.className = "chip more";
+    more.textContent = showAllLabels ? "收起 Label" : "顯示全部 " + allLabels.length + " 個 Label";
+    more.addEventListener("click", function () { showAllLabels = !showAllLabels; renderLabels(); });
+    els.labels.appendChild(more);
+    if (state.labels.length) {
+      var clear = document.createElement("button");
+      clear.type = "button"; clear.className = "chip more";
+      clear.textContent = "清除 Label 篩選";
+      clear.addEventListener("click", function () { state.labels = []; render(); });
+      els.labels.appendChild(clear);
+    }
+  }
+  function toggleLabel(l) {
+    var i = state.labels.indexOf(l);
+    if (i >= 0) state.labels.splice(i, 1); else state.labels.push(l);
+    render();
+  }
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function render() {
+    renderCats(); renderLabels();
+    var list = filterTracks(TRACKS, state);
+    els.count.textContent = "顯示 " + list.length + " / " + TRACKS.length + " 課" +
+      (state.cat !== "all" ? " · 分類：" + CAT_NAMES[state.cat] : "") +
+      (state.labels.length ? " · Label：" + state.labels.join("、") : "");
+    els.empty.hidden = list.length > 0;
+    els.grid.innerHTML = "";
+    list.forEach(function (t) {
+      var card = el("article", "card"); card.setAttribute("data-id", t.id);
+      var body = el("div", "body");
+      body.appendChild(el("p", "meta", t.date + " · 時長 " + t.duration + " · #" + t.id));
+      var h = el("h2"); var a = el("a", null, t.title);
+      a.href = "tracks/" + t.id + ".html"; h.appendChild(a); body.appendChild(h);
+      body.appendChild(el("p", "lead", t.description));
+      var tags = el("div", "tags");
+      t.cats.forEach(function (c) {
+        var b = el("button", "tag cat", CAT_NAMES[c]); b.type = "button";
+        b.setAttribute("aria-label", "只睇分類 " + CAT_NAMES[c]);
+        b.addEventListener("click", function () { state.cat = c; render(); window.scrollTo(0, 0); });
+        tags.appendChild(b);
+      });
+      t.labels.forEach(function (l) {
+        var b = el("button", "tag", l); b.type = "button";
+        b.setAttribute("aria-label", "用 Label " + l + " 篩選");
+        b.addEventListener("click", function () { toggleLabel(l); });
+        tags.appendChild(b);
+      });
+      body.appendChild(tags);
+      var row = el("div", "btnrow");
+      var play = el("button", "btn primary", "▶ 播放"); play.type = "button";
+      play.setAttribute("data-play", t.id);
+      play.setAttribute("aria-label", "播放 " + t.title);
+      play.addEventListener("click", function () {
+        playTrack(t.id, list.map(function (x) { return x.id; }));
+      });
+      row.appendChild(play);
+      var open = el("a", "btn", "課程頁"); open.href = "tracks/" + t.id + ".html";
+      row.appendChild(open);
+      var copy = el("button", "btn", "複製連結"); copy.type = "button";
+      copy.setAttribute("aria-label", "複製連結 " + t.title);
+      copy.addEventListener("click", function () {
+        copyText(BASE + "tracks/" + t.id + ".html", "已複製課程連結 🌸");
+      });
+      row.appendChild(copy);
+      var dl = el("button", "btn", "下載 MP3"); dl.type = "button";
+      dl.setAttribute("aria-label", "下載 MP3 " + t.title);
+      dl.addEventListener("click", function () { downloadTrack(t); });
+      row.appendChild(dl);
+      var share = el("button", "btn", "分享"); share.type = "button";
+      share.setAttribute("aria-label", "分享 " + t.title);
+      share.addEventListener("click", function () { shareTrack(t); });
+      row.appendChild(share);
+      body.appendChild(row);
+      card.appendChild(body);
+      els.grid.appendChild(card);
+    });
+    updatePlayerUI();
+  }
+  els.q.addEventListener("input", function () { state.q = els.q.value; render(); });
+  els.sort.addEventListener("change", function () { state.sort = els.sort.value; render(); });
+  els.clear2.addEventListener("click", function () {
+    state = { q: "", cat: "all", labels: [], sort: state.sort };
+    els.q.value = ""; render();
+  });
+  render();
+}
+</script>
+</body></html>

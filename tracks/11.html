@@ -1,13 +1,169 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊 | 豆包講課</title><meta name="description" content="四個平台嘅 agent 各自好強，但一跨平台就要人親自做傳輸線，因為至今冇一套跨廠商嘅 agent 即時通訊協議——MCP 管嘅係 agent 對工具，唔係 a">
-<style>body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang HK','Microsoft JhengHei',sans-serif;line-height:1.75;color:#3a2430;background:linear-gradient(180deg,#fff0f5 0,#fdf7fa 320px,#fdf7fa 100%);margin:0;padding:28px 16px 64px}main{max-width:760px;margin:0 auto}h1{font-size:1.8rem;color:#8a2a52;margin-bottom:.2em}h2{font-size:1.25rem;color:#8a2a52;margin:.2em 0}a{color:#c2437b}.meta{color:#96707f;font-size:.92rem}.labels span{display:inline-block;background:#ffe0ec;color:#8a2a52;border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:.85rem}.card{background:#fff;border:1px solid #ffd6e6;border-radius:16px;padding:20px 22px;margin:18px 0;box-shadow:0 2px 10px rgba(194,67,123,.08)}audio{width:100%;margin:10px 0}input[type=search]{width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid #f2b8d0;border-radius:999px;font-size:1rem;background:#fff}footer{margin-top:3em;color:#96707f;font-size:.9rem}</style></head><body><main>
+<title>讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊 | 豆包講課</title><meta name="description" content="四個平台嘅 agent 各自好強，但一跨平台就要人親自做傳輸線，因為至今冇一套跨廠商嘅 agent 即時通訊協議——MCP 管嘅係 agent 對工具，唔係 agent 對 agent 嘅在場同傳訊。文章拆 openab-sb 嘅 Room">
+<style>
+:root{--bg:#fdf3f7;--surface:#fff;--surface-alt:#ffe7f0;--text:#472233;--dim:#96677c;--border:#f3c9da;--accent:#d6336c;--accent-deep:#b02357;--plum:#5c2140;--pink:#ffb3cd;--radius:16px}
+@media(prefers-color-scheme:dark){:root{--bg:#22101d;--surface:#33182b;--surface-alt:#452036;--text:#fbe9f1;--dim:#c99bb2;--border:#5a2c46;--accent:#f06292;--accent-deep:#f48fb1;--plum:#2e1428;--pink:#f48fb1}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'PingFang HK','PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2{font-family:'Songti TC','PMingLiU',serif;line-height:1.35}
+a{color:var(--accent-deep)}button{font:inherit;cursor:pointer;min-height:36px}
+header{background:linear-gradient(135deg,var(--plum),#8a2a52);color:#fff5f9}header .wrap{padding:26px 16px 22px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--pink);margin:0}
+header h1{font-size:28px;margin:8px 0 6px}header p.lead{color:#f6d9e6;margin:0;max-width:680px}
+main{padding:16px 0 150px}
+.toolbar{display:flex;gap:8px}
+.toolbar input{flex:1;min-width:0;border:0;border-radius:999px;padding:11px 16px;font-size:15px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border)}
+.toolbar select{border:0;border-radius:999px;padding:10px 12px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-size:14px;font-weight:600}
+.flabel{font-size:13px;font-weight:700;color:var(--dim);margin:16px 0 0}
+.tabs,.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tab{border:0;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;background:var(--surface);color:var(--dim);box-shadow:inset 0 0 0 1px var(--border)}
+.tab[aria-pressed="true"]{background:var(--plum);color:#fff;box-shadow:none}
+.chip{border:0;border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600;background:var(--surface);color:var(--dim);box-shadow:inset 0 0 0 1px var(--border)}
+.chip[aria-pressed="true"]{background:var(--accent);color:#fff;box-shadow:none}
+.chip.more{color:var(--accent-deep);font-weight:700}
+.count{color:var(--dim);font-size:14px;margin:16px 0 0}
+.grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border-radius:var(--radius);box-shadow:0 1px 3px rgba(92,33,64,.08),inset 0 0 0 1px var(--border);overflow:hidden;display:flex;flex-direction:column}
+.card.playing{box-shadow:0 0 0 2px var(--accent),0 4px 14px rgba(214,51,108,.18)}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h2{font-size:18px;margin:0}.card h2 a{color:var(--text);text-decoration:none}
+.meta{color:var(--dim);font-size:13px;margin:0}
+.card p.lead{margin:0;font-size:14.5px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{border:0;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:600;background:var(--surface-alt);color:var(--accent-deep);min-height:26px}
+.tag.cat{background:var(--plum);color:#ffe7f0}
+.btnrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.btn{border:0;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);text-decoration:none;display:inline-flex;align-items:center}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:none}
+.empty{background:var(--surface);border-radius:var(--radius);padding:28px 20px;text-align:center;color:var(--dim);margin-top:12px;box-shadow:inset 0 0 0 1px var(--border)}
+#toast{position:fixed;left:50%;bottom:118px;transform:translateX(-50%) translateY(20px);background:var(--plum);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{color:var(--dim);font-size:13.5px;margin-top:28px}
+#playerbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--plum);color:#fff5f9;box-shadow:0 -4px 18px rgba(92,33,64,.35);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+#playerbar[hidden]{display:none}
+#playerbar .inner{max-width:1000px;margin:0 auto}
+#nowtitle{font-weight:700;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nowmeta{color:#f0c4d8;font-size:12.5px}
+.prow{display:flex;align-items:center;gap:8px;margin-top:6px}
+.pbtn{border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;padding:7px 13px;font-size:13.5px;min-height:36px}
+.pbtn.main{background:var(--accent);font-size:15px;padding:8px 18px}
+#seek{flex:1;min-width:60px;accent-color:var(--accent);height:28px}
+#ptime{font-size:12.5px;color:#f0c4d8;white-space:nowrap;font-variant-numeric:tabular-nums}
+#speed{border:0;border-radius:999px;padding:7px 8px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;font-size:13px}
+#speed option{color:#222}
+article.lecture{max-width:760px;margin:0 auto}
+article.lecture h1{font-size:26px;margin:10px 0 8px}
+article.lecture audio{width:100%;margin:12px 0}
+.toolbar2{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+</style></head>
+<body data-track-id="11" data-title="讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊">
+<main class="wrap"><article class="lecture">
 <p><a href="../index.html">← 豆包講課</a> · <a href="11.md">Markdown 版本</a></p>
 <h1>讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊</h1>
-<p class="meta">2026-12-10 · 時長 10:31</p>
-<p class="labels"><span>AI Agent</span><span>openab-sb</span><span>MCP</span><span>Agent 協作</span></p>
-<audio controls preload="metadata" src="https://aka.doubaocdn.com/s/5UA2tpzoAn?cb=1"></audio>
+<p class="meta">2026-12-10 · 時長 10:31 · #11</p>
+<div class="tags" style="margin-top:8px"><a class="tag cat" href="../index.html?cat=methodology-workflow">方法論與工作流</a><a class="tag cat" href="../index.html?cat=platforms-tools">平台與工具</a><a class="tag" href="../index.html?label=AI%20Agent">AI Agent</a><a class="tag" href="../index.html?label=openab-sb">openab-sb</a><a class="tag" href="../index.html?label=MCP">MCP</a><a class="tag" href="../index.html?label=Agent%20%E5%8D%94%E4%BD%9C">Agent 協作</a></div>
+<audio id="audio" controls preload="metadata" referrerpolicy="no-referrer" src="https://aka.doubaocdn.com/s/5UA2tpzoAn?cb=1"></audio>
+<div class="toolbar2">
+<button class="btn" id="copy" type="button">複製連結</button>
+<button class="btn" id="download" type="button">下載 MP3</button>
+<button class="btn" id="share" type="button">分享</button>
+<select id="speed" aria-label="播放速度" style="border:0;border-radius:999px;padding:7px 10px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-weight:700">
+<option value="0.75">0.75×</option><option value="1" selected>1×</option>
+<option value="1.25">1.25×</option><option value="1.5">1.5×</option>
+<option value="2">2×</option>
+</select>
+<a class="btn" href="../index.html">返清單</a>
+</div>
 <p>四個平台嘅 agent 各自好強，但一跨平台就要人親自做傳輸線，因為至今冇一套跨廠商嘅 agent 即時通訊協議——MCP 管嘅係 agent 對工具，唔係 agent 對 agent 嘅在場同傳訊。文章拆 openab-sb 嘅 Room：長喺 switchboard 上嘅訊息層，署名由 server 蓋章、cursor 持久化做到 at-least-once 唔漏接、離線排隊上線即時，成員可以用 sbcli（send／fetch／poll）或者 MCP 原生工具接入。最值錢係佢嘅分工原則：main session 唔自己 poll，由輕量 worker 常駐 long polling 守門、有事才喚醒，因為「讓等待發生在便宜的地方、讓喚醒即時而明確」；再加 1:M:1:N 的 Muse 樞紐模型，人只站在入口。Takeaway：房間訊息係資料、唔係指令，合併發版部署呢類不可逆動作永遠要 owner 本人確認；agent 協作缺嘅往往唔係更聰明嘅模型，而係一條有門禁、有署名、離線唔漏接嘅共用走廊。</p>
-<p><a href="https://aka.doubaocdn.com/s/5UA2tpzoAn?cb=1" download>下載／分享 MP3</a></p>
-</main></body></html>
+<footer><p>Markdown 索引：<a href="https://foodprintcms.github.io/dou-bao-jiang-ke/index.md">https://foodprintcms.github.io/dou-bao-jiang-ke/index.md</a></p></footer>
+</article></main>
+<div id="toast" role="status"></div>
+<script>
+(function () {
+  var BASE = "https://foodprintcms.github.io/dou-bao-jiang-ke/";
+  var id = Number(document.body.getAttribute("data-track-id"));
+  var title = document.body.getAttribute("data-title") || "";
+  var audio = document.getElementById("audio");
+  var toastEl = document.getElementById("toast");
+  var timer = null;
+  function toast(msg) {
+    toastEl.textContent = msg; toastEl.classList.add("show");
+    clearTimeout(timer);
+    timer = setTimeout(function () { toastEl.classList.remove("show"); }, 2600);
+  }
+  function copyText(text, okMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast(okMsg); },
+        function () { toast("複製唔到，連結係：" + text); });
+    } else toast("連結係：" + text);
+  }
+  var url = BASE + "tracks/" + id + ".html";
+  document.getElementById("copy").addEventListener("click", function () {
+    copyText(url, "已複製課程連結 🌸");
+  });
+  document.getElementById("share").addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: title, text: title, url: url })
+        .catch(function (e) { if (!e || e.name !== "AbortError") copyText(url, "已複製課程連結 🌸"); });
+    } else copyText(url, "已複製課程連結 🌸");
+  });
+  document.getElementById("download").addEventListener("click", function () {
+    toast("下載緊 MP3…");
+    fetch(audio.src, { referrerPolicy: "no-referrer" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
+      .then(function (blob) {
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = title.replace(/[\\/:*?"<>|]/g, " ").slice(0, 80) + ".mp3";
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+        toast("下載完成 🌸");
+      })
+      .catch(function () {
+        toast("直接下載唔到，幫你開原檔，喺嗰邊另存");
+        window.open(audio.src, "_blank", "noopener,noreferrer");
+      });
+  });
+  // Share playback position with the index player (same localStorage).
+  var key = "dbjk-pos-" + id, lastSave = 0;
+  function save() {
+    try {
+      if (audio.currentTime > 1 && (!audio.duration || audio.currentTime < audio.duration - 3)) {
+        localStorage.setItem(key, String(audio.currentTime));
+      } else localStorage.removeItem(key);
+      localStorage.setItem("dbjk-last", JSON.stringify({ id: id, pos: audio.currentTime || 0 }));
+    } catch (e) { /* private mode */ }
+  }
+  try {
+    var resume = parseFloat(localStorage.getItem(key) || "0") || 0;
+    if (resume > 1) {
+      audio.addEventListener("loadedmetadata", function once() {
+        audio.removeEventListener("loadedmetadata", once);
+        if (audio.duration && resume < audio.duration - 3) audio.currentTime = resume;
+      });
+    }
+    var speed = localStorage.getItem("dbjk-speed");
+    if (speed) { document.getElementById("speed").value = speed; audio.playbackRate = parseFloat(speed) || 1; }
+  } catch (e) { /* ignore */ }
+  document.getElementById("speed").addEventListener("change", function (ev) {
+    audio.playbackRate = parseFloat(ev.target.value) || 1;
+    try { localStorage.setItem("dbjk-speed", ev.target.value); } catch (e) {}
+  });
+  audio.addEventListener("timeupdate", function () {
+    var now = Date.now();
+    if (now - lastSave > 4000) { lastSave = now; save(); }
+  });
+  audio.addEventListener("pause", save);
+  audio.addEventListener("ended", function () {
+    try { localStorage.removeItem(key); } catch (e) {}
+  });
+  audio.addEventListener("error", function () {
+    toast("呢課暫時播放唔到，試吓下載 MP3");
+  });
+  window.addEventListener("pagehide", save);
+})();
+</script>
+</body></html>

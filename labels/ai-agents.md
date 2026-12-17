@@ -1,0 +1,42 @@
+# 豆包講課 Label：AI Agents
+
+呢個 Label 有 3 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+
+## 不是新模型，是新地基：Data & AI Keynote 的三個訊號
+
+- 編號: #29
+- 日期: 2026-12-02
+- 時長: 10:23
+- 分類: 產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 資料
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.md
+- MP3: https://aka.doubaocdn.com/s/f4xbt9fSS5
+
+Swami Sivasubramanian 主講嘅 re:Invent 2026 Data & AI Keynote 全場冇新模型，作者拆成三個訊號：第一站 Aurora（database branching 用 copy-on-write 一分鐘拉隔離可寫副本、data groups 令單 cluster 裝上千個各自加密嘅 group、加 S3 Tables 零 ETL 進湖倉）解決「唔敢俾 agent 碰 production」；第二站分析引擎（Athena powered by DuckDB＋DuckDB Scales 分散式版，2027 進 EMR／內建 Redshift）解決「查詢嘅物理學變了」；第三站 AWS Context GA（把企業語義做成有 IAM、可溯源嘅 context graph，agent 透過 MCP 只取任務相關子圖）解決「agent 唔識你嘅業務語言」。最實用嘅 takeaway 係短評嗰句：同前一晚 CEO Keynote 合起來才完整——Garman 管控制平面（規則放 agent 體外），Swami 管地基（資料、引擎、語義），agent 做唔好問題唔在模型。文章逐段標明官方口徑同未經核實數字，證據分級做得老實。
+
+## 轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號
+
+- 編號: #28
+- 日期: 2026-12-02
+- 時長: 6:51
+- 分類: 平台與工具、產業生態與趨勢
+- Labels: AWS, AI Agents, Devin, 現代化
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.md
+- MP3: https://aka.doubaocdn.com/s/OtfMrTP4qt
+
+Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作者唔當呢個係「又多一個 AI 寫程式」嘅整合，而係拆出三個訊號：分工（平台做機械轉換、agent 做需要判斷嘅落地工作，中間用「計畫先核准」做交接面）、證據（每個 PR 變 review task，附 diff、CI、測試同實際運行截圖或錄影，merge 同部署決定權留喺工程師手）、邊界（orchestrator 跑喺你帳號嘅 AgentCore Runtime，Devin 由頭到尾唔持有 AWS 憑證，走 OIDC）。最實用嘅 takeaway 係開場嗰三關：legacy 現代化唔止 migration，build 綠燈同 unit test 全過證明唔到你登入得到，好多專案係死在搬過去之後冇人敢上線、冇人治理得到——瓶頸由「轉換」移到「落地」，而落地正被重新定義。文內亦老實標明官方口徑、未實測，同 Devin 未驗到真 Cognito 登入時會標 unverified。
+
+## 把工藝投注在定義成果上，而不是執行任務上：Outcome Engineering 的三個訊號
+
+- 編號: #27
+- 日期: 2026-12-02
+- 時長: 10:04
+- 分類: 方法論與工作流、產業生態與趨勢
+- Labels: AI Agents, Cognition, Outcome Engineering, 趨勢
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.md
+- MP3: https://aka.doubaocdn.com/s/emwLLPSBia
+
+作者拆 Nader Dabit 嘅 2027 宣言同八條原則，先分清任務、產出、目標、成果四個詞——最常見嘅錯係把成果當成「大任務」，結果 agent 只優化量得到嘅嘢，越勤力越離成果遠。跟住三個訊號：工作單位由 task 變成會自我維持嘅 outcome（「Done」係狀態唔係時間點）、成果自帶驗收證明、人的注意力只給決策而系統權限必須有界。最實用嘅 takeaway：定義要倒住寫，先寫「件事已經成咗」嘅敘事，再倒推目標、產出、任務；而 2027 年嘅競爭唔在宣言寫得靚，而在邊個嘅基礎設施先把「成果」呢個單位承接得起。

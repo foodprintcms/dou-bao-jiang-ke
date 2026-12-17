@@ -1,6 +1,6 @@
 # 豆包講課 Label：OpenAB
 
-呢個 Label 有 7 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個 Label 有 8 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 入場券不是領取權：oab-client 的兩段式秘密交付
 
@@ -92,3 +92,16 @@ nearpush 本來只係枱面狀態牌（display 唔係 notifier，手機鎖屏或
 - MP3: https://aka.doubaocdn.com/s/WM99hV9mvj
 
 Muse 平台自己嘅敏感動作有原生核准 gate，但 custom connector 嘅流量唔在呢道 gate 範圍之內——connector 一授權，佢發嘅 API call 就當正常流量直接執行，即係 agent 經 connector 寫嘢出去，路徑上冇任何系統層檢查點。呢篇就係補呢個洞：auth-proxy 加 gated passthrough，請求先過 gate，寫入類一律 hold，owner 喺 Telegram 㩒 Approve 才轉送，拒絕回 423、逾時回 410、兩者都啟動六十秒 cooldown。兩個實測 takeaway 好值得記：第一，Muse 一個 connector 只可以放一個 secret，同一個請求帶兩份 surrogate 會喺 egress 換證層被 credential_ambiguity 拒，所以要用 option B——用 token 嘅 SHA-256 雜湊認人，gate 由頭到尾唔保管任何憑證；第二，核准管道由網頁登入改為 Telegram 掣之後，轉送時間由經常爆九十秒窗口變成約十二秒，證明瓶頸在人唔在 gate。最值錢反而係佢把限制寫得同功能一樣清楚：gate 約束嘅係 agent 唔係平台、舊直連 connector 一日唔移除都仲有繞路、token identity 只係 pilot、唔宣稱 exactly-once。
+
+## 不要混了，趕快回：讓 Muse 當 ACP 的 outer layer 巡邏員
+
+- 編號: #36
+- 日期: 2026-11-19
+- 時長: 12:02
+- 分類: 平台與工具
+- Labels: OpenAB, ACP, Outer Layer, Muse
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.md
+- MP3: https://aka.doubaocdn.com/s/F5p64pFD4b
+
+OpenAB 嘅 ACP group review 有個好安靜嘅故障模式：lead bot B0 收唔齊 reviewer 報告就一直等，verdict 永遠發唔出，而 thread 外觀同「仲審緊」一模一樣，冇人會發現。作者稽核最近二十四小時四十三條 thread，有三十一條 B0 從未發 verdict；解法唔係喺 B0 加 timeout 或 steering，而係喺體制外放一個 Muse 巡邏員，每十分鐘掃一次，B0 超過三十分鐘冇 verdict 就 mention 戳醒。實測十五條 pending 全部有回應、多條直接補發 verdict，但亦有七條回 Service Busy，證明巡邏解決「冇人發現」而唔係「冇容量」；後續再加去重（同一 PR 只留最新 thread）同驗證（PR 仲 open、真係召開過、靜置逾十五分鐘）兩個動作。

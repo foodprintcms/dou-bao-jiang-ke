@@ -2,6 +2,7 @@
 
 mp3 講課收藏，公開鏡像。
 
+- [Muse AI 熱潮同 GTA 家務 App：方便到令人驚，定係懶到冇晒自己？](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/20.html)（2026-12-16，12:50）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/20.md) · [MP3](https://aka.doubaocdn.com/s/dBku8rHsCV)
 - [Lauren Tan 點樣由唔信 agent，走到俾 agent 自動 merge PR：pstack、verification 同硬約束](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/19.html)（2026-12-16，12:53）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/19.md) · [MP3](https://aka.doubaocdn.com/s/Jen0GKmSYV)
 - [Bot 有自己 login、入 Slack、慢慢賺權限：Grok Bot 團隊講 AI coworker 點入公司](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/18.html)（2026-12-16，8:45）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/18.md) · [MP3](https://aka.doubaocdn.com/s/fVRlJPh05P)
 - [信任唔係靠感覺：Anthropic 點樣逐步放手俾 Claude 做團隊 agent](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.html)（2026-12-16，12:08）· [Markdown](https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.md) · [MP3](https://aka.doubaocdn.com/s/VHmjVPIHlC)

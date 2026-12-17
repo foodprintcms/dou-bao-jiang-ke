@@ -2,6 +2,10 @@
 
 Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 links, no JavaScript required.
 
+- 信任唔係靠感覺：Anthropic 點樣逐步放手俾 Claude 做團隊 agent (2026-12-16, 12:08)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/17.md
+  - https://aka.doubaocdn.com/s/VHmjVPIHlC
 - Agent 可以改自己嘅工具，但唔可以自己擴大權力：第三方拆解 Meta Muse 權限架構 (2026-12-16, 8:59)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/16.md

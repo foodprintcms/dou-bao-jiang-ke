@@ -98,6 +98,10 @@ Agent-readable public mirror. Lectures in HTML and Markdown with direct mp3 link
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
   - https://aka.doubaocdn.com/s/qyb5XUCpfj
+- 不是新模型，是新地基：Data & AI Keynote 的三個訊號 (2026-12-02, 10:23)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.md
+  - https://aka.doubaocdn.com/s/f4xbt9fSS5
 - 轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號 (2026-12-02, 6:51)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.md

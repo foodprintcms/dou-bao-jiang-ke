@@ -7,7 +7,7 @@
 - 編號: #44
 - 日期: 2026-11-28
 - 時長: 16:18
-- 分類: 平台與工具
+- 分類: 方法論與工作流、平台與工具、人物與案例
 - Labels: Addy Osmani, Claude Code, Agent 工作法, 批判思考
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md

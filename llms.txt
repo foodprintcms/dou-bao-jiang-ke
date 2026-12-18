@@ -7,11 +7,11 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
 
 ## 分類索引
 
-- 信任、驗證與權限（11 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/trust-verification.md
-- 方法論與工作流（10 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/methodology-workflow.md
-- 平台與工具（34 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/platforms-tools.md
+- 信任、驗證與權限（16 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/trust-verification.md
+- 方法論與工作流（15 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/methodology-workflow.md
+- 平台與工具（36 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/platforms-tools.md
 - 深入教學與實作（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/deep-teaching.md
-- 人物與案例（10 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/people-cases.md
+- 人物與案例（12 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/people-cases.md
 - 產業生態與趨勢（13 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/industry-trends.md
 
 ## Label 索引
@@ -32,7 +32,7 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
 - GrokBot（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/grokbot.md
 - 軟件工程（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/software-engineering.md
 - Addy Osmani（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/addy-osmani.md
-- Agent 工作法（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent.md
+- Agent 工作法（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-work-practice.md
 - bot 身份（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/bot-identity.md
 - Cognition（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/cognition.md
 - Devin（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/devin.md
@@ -42,14 +42,14 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
 - Outer Layer（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/outer-layer.md
 - pstack（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/pstack.md
 - Software Factory（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/software-factory.md
-- 治理（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label.md
+- 治理（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/governance.md
 - 深入教學（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/deep-teaching-label.md
-- 解讀（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-2.md
+- 解讀（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/reading.md
 - ACP（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/acp.md
-- Agent（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-2.md
+- Agent（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent.md
 - agent workflow（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-workflow.md
 - Agent 協作（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-collaboration.md
-- Agent 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-3.md
+- Agent 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-security.md
 - agent 權限（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-permissions.md
 - AI agent workflow（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-workflow.md
 - AI agent 信任（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-trust.md
@@ -110,15 +110,15 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
 - verification（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/verification.md
 - Web Push（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/web-push.md
 - 信任機制（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/trust-mechanism.md
-- 公開發布（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-3.md
+- 公開發布（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/public-publishing.md
 - 夥伴生態（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/partner-ecosystem.md
-- 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-4.md
+- 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/security.md
 - 安全架構（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/security-architecture.md
-- 實測（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-5.md
-- 批判思考（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-6.md
+- 實測（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hands-on-testing.md
+- 批判思考（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/critical-thinking.md
 - 排程（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/scheduling.md
 - 架構設計（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/architecture-design.md
-- 核准閘門（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-7.md
+- 核准閘門（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/approval-gate.md
 - 權限架構（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/permissions-architecture.md
 - 權限與信任（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/permissions-trust.md
 - 現代化（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/modernization.md
@@ -128,12 +128,104 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
 - 終端機（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/terminal.md
 - 資料（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/data.md
 - 趨勢（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/trends.md
-- 身分（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-8.md
+- 身分（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/identity.md
 - 開源（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/open-source.md
 - 香港花生（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hong-kong-buzz.md
 
-## 全部講課（最新優先）
+## 全部講課（最新收錄行先）
 
+- 讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰 (2026-11-08, 14:03)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.md
+  - https://aka.doubaocdn.com/s/uFuWmzgt7F
+- 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考 (2026-11-28, 16:18)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
+  - https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
+- 規則在 agent 外面：AWS Greenlight 如何用數學證明 agent 不越界 (2026-12-01, 21:03)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.md
+  - https://drive.google.com/uc?id=1UkAs5mO0NKuIWchc3NQ4qRp45ypmOT2U&export=download
+- 是誰做的？IAM for Agents 讓每個 agent 有自己的身分 (2026-12-01, 24:00)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.md
+  - https://drive.google.com/uc?id=1xArazQzROrcPXpZQq3kNvQFb9Nx-GQlC&export=download
+- 從 Kiro Memory 的產品設計思考 OAB Memory 的路線圖 (2026-11-29, 44:25)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.md
+  - https://drive.google.com/uc?id=1w9VeY1omsh7rNRl0nESXJ-glMDiB2gUs&export=download
+- credentials 再也不存本地了：credsd 的密封、縮權限與稽核 (2026-12-01, 12:37)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.md
+  - https://drive.google.com/uc?id=1GAzAlsb5OrljC2uhP5rMEMBvDU67eHmI&export=download
+- 控制平面之戰：re:Invent 2026 CEO Keynote 全記錄 (2026-12-01, 20:53)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.md
+  - https://drive.google.com/uc?id=1cEmwsHGqqIOp_9cNgziE4ArDQNS22rkw&export=download
+- 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review (2026-11-30, 24:10)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
+  - https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
+- 當 AWS 也開始做 Credential Broker：agent 不該再碰你的 secret (2026-11-30, 23:10)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.md
+  - https://drive.google.com/uc?export=download&id=1uRAOGkQx_SsIri3jA6f1OPuCz7i91O-_
+- 不要混了，趕快回：讓 Muse 當 ACP 的 outer layer 巡邏員 (2026-11-19, 12:02)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.md
+  - https://aka.doubaocdn.com/s/F5p64pFD4b
+- 只動口，不動手：Kiro Crew 的 conductor mode (2026-11-20, 12:12)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.md
+  - https://aka.doubaocdn.com/s/hhY6xuVUbV
+- 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode (2026-11-22, 13:34)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
+  - https://aka.doubaocdn.com/s/WM99hV9mvj
+- Muse and GrokBot 的 Connector 到底有什麼不同 (2026-11-23, 15:59)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
+  - https://aka.doubaocdn.com/s/ckpCzU8ASR
+- 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上 (2026-11-26, 19:07)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
+  - https://aka.doubaocdn.com/s/V60nMcMAfK
+- 去客廳打 GTA，Agent 叫你再回來：oab-nearpush 如何支援 Apple Watch 推送 (2026-11-26, 6:35)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.md
+  - https://aka.doubaocdn.com/s/YfCuVHuxn2
+- 不用模型的牧羊人：openab-shepherd 的極簡，與它的三個功課 (2026-12-01, 9:47)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.md
+  - https://aka.doubaocdn.com/s/Cjb97y2Whh
+- 不是新模型，是新地基：Data & AI Keynote 的三個訊號 (2026-12-02, 10:23)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.md
+  - https://aka.doubaocdn.com/s/f4xbt9fSS5
+- 轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號 (2026-12-02, 6:51)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.md
+  - https://aka.doubaocdn.com/s/OtfMrTP4qt
+- 把工藝投注在定義成果上，而不是執行任務上：Outcome Engineering 的三個訊號 (2026-12-02, 10:04)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.md
+  - https://aka.doubaocdn.com/s/emwLLPSBia
+- 賣軟體的方式變了：Partner Keynote 的三個訊號 (2026-12-02, 25:50)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/26.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/26.md
+  - https://aka.doubaocdn.com/s/yR8oLhatJ0
+- Hermes Desktop 全面改版，下一步面臨大廠夾殺：Hermes 將何去何從 (2026-12-03, 17:07)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
+  - https://aka.doubaocdn.com/s/qyb5XUCpfj
+- 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題 (2026-12-04, 10:18)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
+  - https://aka.doubaocdn.com/s/h5Pqhhy20q
+- Muse FAQ：台灣用戶最常問的問題，一次講清楚 (2026-12-05, 27:15)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.md
+  - https://aka.doubaocdn.com/s/1KBU7AHH1M
 - 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂 (2026-12-16, 9:15)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/22.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/22.md
@@ -166,6 +258,30 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/15.md
   - https://aka.doubaocdn.com/s/GVKVFnRqUx
+- Muse 如何在背景工作：排程、監看與事件鉤子 (2026-12-06, 13:16)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.md
+  - https://aka.doubaocdn.com/s/huKgUIdyHs
+- 入場券不是領取權：oab-client 的兩段式秘密交付 (2026-12-15, 5:59)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/13.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/13.md
+  - https://aka.doubaocdn.com/s/7NZAV9ke5T
+- 當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制 (2026-12-08, 16:23)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md
+  - https://aka.doubaocdn.com/s/RI9e2UsKY0
+- 讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊 (2026-12-10, 10:31)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/11.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/11.md
+  - https://aka.doubaocdn.com/s/5UA2tpzoAn
+- PRism Review：把 PR 折射成維度再分給對的 Agent——稜鏡審查 (2026-12-10, 12:56)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.md
+  - https://aka.doubaocdn.com/s/sqslslkTt7
+- 如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新 (2026-12-11, 14:02)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.md
+  - https://aka.doubaocdn.com/s/mSNeRgPN0R
 - Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材 (2026-12-16, 28:52)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.md
@@ -178,22 +294,6 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/6.md
   - https://aka.doubaocdn.com/s/J9U4xVVCVY
-- 入場券不是領取權：oab-client 的兩段式秘密交付 (2026-12-15, 5:59)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/13.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/13.md
-  - https://aka.doubaocdn.com/s/7NZAV9ke5T
-- 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？ (2026-12-14, 12:15)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
-  - https://aka.doubaocdn.com/s/zTVyYrE4Bb
-- 終端歸人，資源歸 Agent：Rex 與 OAB Connect (2026-12-13, 9:09)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.md
-  - https://aka.doubaocdn.com/s/95HiW9PqKl
-- 如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新 (2026-12-11, 14:02)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.md
-  - https://aka.doubaocdn.com/s/mSNeRgPN0R
 - 用完即毀的隔離：Tart self-hosted CI 的安全模型 (2026-12-11, 13:36)
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.md
@@ -202,111 +302,11 @@ Agent-readable public mirror of an mp3 lecture collection. Pick a category or la
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.html
   - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.md
   - https://aka.doubaocdn.com/s/0GH5senMm5
-- 讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊 (2026-12-10, 10:31)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/11.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/11.md
-  - https://aka.doubaocdn.com/s/5UA2tpzoAn
-- PRism Review：把 PR 折射成維度再分給對的 Agent——稜鏡審查 (2026-12-10, 12:56)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/10.md
-  - https://aka.doubaocdn.com/s/sqslslkTt7
-- 當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制 (2026-12-08, 16:23)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md
-  - https://aka.doubaocdn.com/s/RI9e2UsKY0
-- Muse 如何在背景工作：排程、監看與事件鉤子 (2026-12-06, 13:16)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.md
-  - https://aka.doubaocdn.com/s/huKgUIdyHs
-- Muse FAQ：台灣用戶最常問的問題，一次講清楚 (2026-12-05, 27:15)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.md
-  - https://aka.doubaocdn.com/s/1KBU7AHH1M
-- 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題 (2026-12-04, 10:18)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
-  - https://aka.doubaocdn.com/s/h5Pqhhy20q
-- Hermes Desktop 全面改版，下一步面臨大廠夾殺：Hermes 將何去何從 (2026-12-03, 17:07)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
-  - https://aka.doubaocdn.com/s/qyb5XUCpfj
-- 不是新模型，是新地基：Data & AI Keynote 的三個訊號 (2026-12-02, 10:23)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/29.md
-  - https://aka.doubaocdn.com/s/f4xbt9fSS5
-- 轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號 (2026-12-02, 6:51)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.md
-  - https://aka.doubaocdn.com/s/OtfMrTP4qt
-- 把工藝投注在定義成果上，而不是執行任務上：Outcome Engineering 的三個訊號 (2026-12-02, 10:04)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/27.md
-  - https://aka.doubaocdn.com/s/emwLLPSBia
-- 賣軟體的方式變了：Partner Keynote 的三個訊號 (2026-12-02, 25:50)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/26.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/26.md
-  - https://aka.doubaocdn.com/s/yR8oLhatJ0
-- 規則在 agent 外面：AWS Greenlight 如何用數學證明 agent 不越界 (2026-12-01, 21:03)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.md
-  - https://drive.google.com/uc?id=1UkAs5mO0NKuIWchc3NQ4qRp45ypmOT2U&export=download
-- 是誰做的？IAM for Agents 讓每個 agent 有自己的身分 (2026-12-01, 24:00)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.md
-  - https://drive.google.com/uc?id=1xArazQzROrcPXpZQq3kNvQFb9Nx-GQlC&export=download
-- credentials 再也不存本地了：credsd 的密封、縮權限與稽核 (2026-12-01, 12:37)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.md
-  - https://drive.google.com/uc?id=1GAzAlsb5OrljC2uhP5rMEMBvDU67eHmI&export=download
-- 控制平面之戰：re:Invent 2026 CEO Keynote 全記錄 (2026-12-01, 20:53)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.md
-  - https://drive.google.com/uc?id=1cEmwsHGqqIOp_9cNgziE4ArDQNS22rkw&export=download
-- 不用模型的牧羊人：openab-shepherd 的極簡，與它的三個功課 (2026-12-01, 9:47)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.md
-  - https://aka.doubaocdn.com/s/Cjb97y2Whh
-- 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review (2026-11-30, 24:10)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
-  - https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
-- 當 AWS 也開始做 Credential Broker：agent 不該再碰你的 secret (2026-11-30, 23:10)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.md
-  - https://drive.google.com/uc?export=download&id=1uRAOGkQx_SsIri3jA6f1OPuCz7i91O-_
-- 從 Kiro Memory 的產品設計思考 OAB Memory 的路線圖 (2026-11-29, 44:25)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.md
-  - https://drive.google.com/uc?id=1w9VeY1omsh7rNRl0nESXJ-glMDiB2gUs&export=download
-- 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考 (2026-11-28, 16:18)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
-  - https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
-- 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上 (2026-11-26, 19:07)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
-  - https://aka.doubaocdn.com/s/V60nMcMAfK
-- 去客廳打 GTA，Agent 叫你再回來：oab-nearpush 如何支援 Apple Watch 推送 (2026-11-26, 6:35)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.md
-  - https://aka.doubaocdn.com/s/YfCuVHuxn2
-- Muse and GrokBot 的 Connector 到底有什麼不同 (2026-11-23, 15:59)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
-  - https://aka.doubaocdn.com/s/ckpCzU8ASR
-- 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode (2026-11-22, 13:34)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
-  - https://aka.doubaocdn.com/s/WM99hV9mvj
-- 只動口，不動手：Kiro Crew 的 conductor mode (2026-11-20, 12:12)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.md
-  - https://aka.doubaocdn.com/s/hhY6xuVUbV
-- 不要混了，趕快回：讓 Muse 當 ACP 的 outer layer 巡邏員 (2026-11-19, 12:02)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.md
-  - https://aka.doubaocdn.com/s/F5p64pFD4b
-- 讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰 (2026-11-08, 14:03)
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.html
-  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.md
-  - https://aka.doubaocdn.com/s/uFuWmzgt7F
+- 終端歸人，資源歸 Agent：Rex 與 OAB Connect (2026-12-13, 9:09)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.md
+  - https://aka.doubaocdn.com/s/95HiW9PqKl
+- 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？ (2026-12-14, 12:15)
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
+  - https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
+  - https://aka.doubaocdn.com/s/zTVyYrE4Bb

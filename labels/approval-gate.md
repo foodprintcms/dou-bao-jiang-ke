@@ -7,7 +7,7 @@
 - 編號: #34
 - 日期: 2026-11-22
 - 時長: 13:34
-- 分類: 平台與工具
+- 分類: 信任、驗證與權限、平台與工具
 - Labels: OpenAB, auth-proxy, Muse, Gated Passthrough, 核准閘門
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md

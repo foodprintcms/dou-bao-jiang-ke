@@ -7,12 +7,13 @@
 @media(prefers-color-scheme:dark){:root{--bg:#22101d;--surface:#33182b;--surface-alt:#452036;--text:#fbe9f1;--dim:#c99bb2;--border:#5a2c46;--accent:#f06292;--accent-deep:#f48fb1;--plum:#2e1428;--pink:#f48fb1}}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,'PingFang HK','PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
 h1,h2{font-family:'Songti TC','PMingLiU',serif;line-height:1.35}
-a{color:var(--accent-deep)}button{font:inherit;cursor:pointer;min-height:36px}
+a{color:var(--accent-deep)}button{font:inherit;cursor:pointer;min-height:40px}
 header{background:linear-gradient(135deg,var(--plum),#8a2a52);color:#fff5f9}header .wrap{padding:26px 16px 22px}
 .wrap{max-width:1000px;margin:0 auto;padding:0 16px}
 .kicker{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--pink);margin:0}
 header h1{font-size:28px;margin:8px 0 6px}header p.lead{color:#f6d9e6;margin:0;max-width:680px}
-main{padding:16px 0 150px}
+main{padding:16px 0 460px}
+@media(min-width:720px){main{padding-bottom:380px}}
 .toolbar{display:flex;gap:8px}
 .toolbar input{flex:1;min-width:0;border:0;border-radius:999px;padding:11px 16px;font-size:15px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border)}
 .toolbar select{border:0;border-radius:999px;padding:10px 12px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-size:14px;font-weight:600}
@@ -39,42 +40,77 @@ main{padding:16px 0 150px}
 .btn{border:0;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);text-decoration:none;display:inline-flex;align-items:center}
 .btn.primary{background:var(--accent);color:#fff;box-shadow:none}
 .empty{background:var(--surface);border-radius:var(--radius);padding:28px 20px;text-align:center;color:var(--dim);margin-top:12px;box-shadow:inset 0 0 0 1px var(--border)}
-#toast{position:fixed;left:50%;bottom:118px;transform:translateX(-50%) translateY(20px);background:var(--plum);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;max-width:90vw;text-align:center}
+#toast{position:fixed;left:50%;top:16px;transform:translateX(-50%) translateY(-12px);background:var(--plum);color:#fff;padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;max-width:92vw;text-align:center;box-shadow:0 6px 20px rgba(92,33,64,.35)}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 footer{color:var(--dim);font-size:13.5px;margin-top:28px}
-#playerbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--plum);color:#fff5f9;box-shadow:0 -4px 18px rgba(92,33,64,.35);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+/* Spacious player (深入學習 style): status line, full title, meta,
+   big seek + time/percent/remaining, next-track line, labelled
+   controls >=44px, speed chips. Never the old cramped one-line bar. */
+#playerbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--plum);color:#fff5f9;box-shadow:0 -6px 24px rgba(92,33,64,.4);padding:14px 16px calc(14px + env(safe-area-inset-bottom))}
 #playerbar[hidden]{display:none}
 #playerbar .inner{max-width:1000px;margin:0 auto}
-#nowtitle{font-weight:700;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#nowmeta{color:#f0c4d8;font-size:12.5px}
-.prow{display:flex;align-items:center;gap:8px;margin-top:6px}
-.pbtn{border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;padding:7px 13px;font-size:13.5px;min-height:36px}
-.pbtn.main{background:var(--accent);font-size:15px;padding:8px 18px}
-#seek{flex:1;min-width:60px;accent-color:var(--accent);height:28px}
-#ptime{font-size:12.5px;color:#f0c4d8;white-space:nowrap;font-variant-numeric:tabular-nums}
-#speed{border:0;border-radius:999px;padding:7px 8px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;font-size:13px}
-#speed option{color:#222}
+#nowstatus{color:var(--pink);font-size:13px;font-weight:700;letter-spacing:.02em}
+#nowtitle{font-weight:700;font-size:17px;line-height:1.45;margin-top:2px;overflow-wrap:anywhere}
+#nowmeta{color:#f0c4d8;font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+#nextline{color:#f0c4d8;font-size:13px;margin-top:6px;overflow-wrap:anywhere}
+#nowerror{color:#ffd7e6;background:rgba(214,51,108,.35);border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:600;margin-top:8px}
+#nowerror[hidden]{display:none}
+.seekrow{margin-top:8px}
+#seek{width:100%;accent-color:var(--accent);height:36px;margin:0}
+#ptime{font-size:13.5px;color:#f6d9e6;font-variant-numeric:tabular-nums;margin-top:2px}
+.prow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.pbtn{border:0;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;font-weight:700;padding:11px 16px;font-size:14.5px;min-height:44px}
+.pbtn.main{background:var(--accent);font-size:16px;padding:12px 24px;min-height:48px}
+.speedrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.speedrow .slabel{color:#f0c4d8;font-size:13px;font-weight:700;margin-right:2px}
+.speedchip{border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;padding:9px 14px;font-size:14px;min-height:40px}
+.speedchip[aria-pressed="true"]{background:var(--accent);color:#fff}
+.playerbox{background:var(--plum);color:#fff5f9;border-radius:var(--radius);padding:16px;margin:14px 0;box-shadow:0 6px 20px rgba(92,33,64,.25)}
+.playerbox #tstatus{color:var(--pink);font-size:13px;font-weight:700}
+.playerbox #ttitle{font-weight:700;font-size:17px;line-height:1.45;margin-top:2px;overflow-wrap:anywhere}
+.playerbox #tmeta{color:#f0c4d8;font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+.playerbox #terror{color:#ffd7e6;background:rgba(214,51,108,.35);border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:600;margin-top:8px}
+.playerbox #terror[hidden]{display:none}
+.playerbox #tseek{width:100%;accent-color:var(--accent);height:36px;margin:8px 0 0}
+.playerbox #tptime{font-size:13.5px;color:#f6d9e6;font-variant-numeric:tabular-nums;margin-top:2px}
 article.lecture{max-width:760px;margin:0 auto}
 article.lecture h1{font-size:26px;margin:10px 0 8px}
 article.lecture audio{width:100%;margin:12px 0}
 .toolbar2{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
 </style></head>
-<body data-track-id="45" data-title="讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰">
+<body data-track-id="45" data-title="讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰" data-duration-sec="843">
 <main class="wrap"><article class="lecture">
 <p><a href="../index.html">← 豆包講課</a> · <a href="45.md">Markdown 版本</a></p>
 <h1>讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰</h1>
 <p class="meta">2026-11-08 · 時長 14:03 · #45</p>
 <div class="tags" style="margin-top:8px"><a class="tag cat" href="../index.html?cat=platforms-tools">平台與工具</a><a class="tag" href="../index.html?label=Grok%20Bot">Grok Bot</a><a class="tag" href="../index.html?label=HTML">HTML</a><a class="tag" href="../index.html?label=cfdrop">cfdrop</a><a class="tag" href="../index.html?label=Cloudflare">Cloudflare</a><a class="tag" href="../index.html?label=Netlify">Netlify</a><a class="tag" href="../index.html?label=%E5%85%AC%E9%96%8B%E7%99%BC%E5%B8%83">公開發布</a></div>
-<audio id="audio" controls preload="metadata" referrerpolicy="no-referrer" src="https://aka.doubaocdn.com/s/uFuWmzgt7F?cb=1"></audio>
+<div class="playerbox">
+<div id="tstatus">已暫停，會記住位置</div>
+<div id="ttitle">讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰</div>
+<div id="tmeta">2026-11-08 · 平台與工具 · Grok Bot、HTML、cfdrop、Cloudflare、Netlify、公開發布</div>
+<div id="terror" hidden></div>
+<input id="tseek" type="range" min="0" max="1000" value="0" aria-label="播放進度">
+<div id="tptime">本課 0:00 / 總時長 14:03 · 0% · 剩餘 14:03</div>
+<div class="prow">
+<button class="pbtn" id="tback15" type="button" aria-label="後退 15 秒">−15秒</button>
+<button class="pbtn main" id="tplaypause" type="button" aria-label="播放">▶ 播放</button>
+<button class="pbtn" id="tfwd15" type="button" aria-label="快進 15 秒">+15秒</button>
+<button class="pbtn" id="trestart" type="button" aria-label="由頭聽">↺ 由頭聽</button>
+</div>
+<div class="speedrow" role="group" aria-label="播放速度">
+<span class="slabel">速度</span>
+<button class="speedchip" type="button" data-speed="0.75" aria-pressed="false">0.75×</button>
+<button class="speedchip" type="button" data-speed="1" aria-pressed="true">1×</button>
+<button class="speedchip" type="button" data-speed="1.25" aria-pressed="false">1.25×</button>
+<button class="speedchip" type="button" data-speed="1.5" aria-pressed="false">1.5×</button>
+<button class="speedchip" type="button" data-speed="2" aria-pressed="false">2×</button>
+</div>
+</div>
+<audio id="audio" preload="metadata" referrerpolicy="no-referrer" src="https://aka.doubaocdn.com/s/uFuWmzgt7F?cb=1"></audio>
 <div class="toolbar2">
 <button class="btn" id="copy" type="button">複製連結</button>
 <button class="btn" id="download" type="button">下載 MP3</button>
 <button class="btn" id="share" type="button">分享</button>
-<select id="speed" aria-label="播放速度" style="border:0;border-radius:999px;padding:7px 10px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-weight:700">
-<option value="0.75">0.75×</option><option value="1" selected>1×</option>
-<option value="1.25">1.25×</option><option value="1.5">1.5×</option>
-<option value="2">2×</option>
-</select>
 <a class="btn" href="../index.html">返清單</a>
 </div>
 <p>文章講點樣用 Grok Bot 將做好嘅 HTML 筆記變成別人開得到嘅公開網址：短期分享用 cfdrop 臨時預覽，約六十分鐘未認領就刪；長期累積就用自己的 Netlify 固定站名同文章子路徑，兩邊都以免費方案額度為前提。最實用嘅 takeaway 係 Netlify 每次部署都係完整快照，只上新資料夾會令舊文消失，所以要先保留 production 全部檔案再合併發布，最後仲要驗證 HTTP 200、text/html 同舊頁 hash 無變。</p>
@@ -137,33 +173,103 @@ article.lecture audio{width:100%;margin:12px 0}
       localStorage.setItem("dbjk-last", JSON.stringify({ id: id, pos: audio.currentTime || 0 }));
     } catch (e) { /* private mode */ }
   }
+  // Spacious player controls (same as index): status, full title,
+  // big seek + time/percent/remaining, labelled buttons, speed chips.
+  var fallbackDur = Number(document.body.getAttribute("data-duration-sec")) || 0;
+  var playpause = document.getElementById("tplaypause");
+  var seek = document.getElementById("tseek");
+  var ptime = document.getElementById("tptime");
+  var statusEl = document.getElementById("tstatus");
+  var errorEl = document.getElementById("terror");
+  function fmt(sec) {
+    if (!isFinite(sec) || sec < 0) sec = 0;
+    var m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return m + ":" + (s < 10 ? "0" : "") + s;
+  }
+  function updateUI() {
+    var total = audio.duration && isFinite(audio.duration) ? audio.duration : fallbackDur;
+    var cur = audio.currentTime || 0;
+    if (total > 0) seek.value = String(Math.round(cur / total * 1000));
+    var pct = total > 0 ? Math.round(cur / total * 100) : 0;
+    ptime.textContent = "本課 " + fmt(cur) + " / 總時長 " + fmt(total) +
+      " · " + pct + "% · 剩餘 " + fmt(Math.max(0, total - cur));
+    statusEl.textContent = audio.paused ? "已暫停，會記住位置" : "播放中";
+    playpause.textContent = audio.paused ? "▶ 播放" : "⏸ 暫停";
+    playpause.setAttribute("aria-label", audio.paused ? "播放" : "暫停");
+  }
+  playpause.addEventListener("click", function () {
+    errorEl.hidden = true;
+    if (audio.paused) audio.play().catch(function () {
+      errorEl.hidden = false;
+      errorEl.textContent = "⚠ 呢課暫時播放唔到（音檔載入失敗），試吓下載 MP3 再試。";
+    }); else audio.pause();
+  });
+  document.getElementById("tback15").addEventListener("click", function () {
+    audio.currentTime = Math.max(0, audio.currentTime - 15); updateUI();
+  });
+  document.getElementById("tfwd15").addEventListener("click", function () {
+    audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); updateUI();
+  });
+  document.getElementById("trestart").addEventListener("click", function () {
+    audio.currentTime = 0; updateUI();
+  });
+  seek.addEventListener("input", function () {
+    if (audio.duration) audio.currentTime = audio.duration * Number(seek.value) / 1000;
+    updateUI();
+  });
+  var speedChips = Array.prototype.slice.call(document.querySelectorAll("[data-speed]"));
+  function setSpeed(rate, saveIt) {
+    audio.playbackRate = rate || 1;
+    speedChips.forEach(function (chip) {
+      chip.setAttribute("aria-pressed",
+        parseFloat(chip.getAttribute("data-speed")) === audio.playbackRate ? "true" : "false");
+    });
+    if (saveIt) {
+      try { localStorage.setItem("dbjk-speed", String(audio.playbackRate)); } catch (e) {}
+    }
+  }
+  speedChips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      setSpeed(parseFloat(chip.getAttribute("data-speed")) || 1, true);
+    });
+  });
   try {
     var resume = parseFloat(localStorage.getItem(key) || "0") || 0;
     if (resume > 1) {
       audio.addEventListener("loadedmetadata", function once() {
         audio.removeEventListener("loadedmetadata", once);
-        if (audio.duration && resume < audio.duration - 3) audio.currentTime = resume;
+        if (audio.duration && resume < audio.duration - 3) {
+          audio.currentTime = resume;
+          toast("由 " + fmt(resume) + " 續播 🌸");
+        }
+        updateUI();
       });
     }
-    var speed = localStorage.getItem("dbjk-speed");
-    if (speed) { document.getElementById("speed").value = speed; audio.playbackRate = parseFloat(speed) || 1; }
-  } catch (e) { /* ignore */ }
-  document.getElementById("speed").addEventListener("change", function (ev) {
-    audio.playbackRate = parseFloat(ev.target.value) || 1;
-    try { localStorage.setItem("dbjk-speed", ev.target.value); } catch (e) {}
+    var speed = parseFloat(localStorage.getItem("dbjk-speed") || "1");
+    setSpeed(speed || 1, false);
+  } catch (e) { setSpeed(1, false); }
+  audio.addEventListener("loadedmetadata", function () {
+    setSpeed(audio.playbackRate || 1, false); updateUI();
   });
   audio.addEventListener("timeupdate", function () {
+    updateUI();
     var now = Date.now();
     if (now - lastSave > 4000) { lastSave = now; save(); }
   });
-  audio.addEventListener("pause", save);
+  audio.addEventListener("play", updateUI);
+  audio.addEventListener("pause", function () { save(); updateUI(); });
   audio.addEventListener("ended", function () {
     try { localStorage.removeItem(key); } catch (e) {}
+    updateUI();
   });
   audio.addEventListener("error", function () {
+    errorEl.hidden = false;
+    errorEl.textContent = "⚠ 呢課暫時播放唔到（音檔載入失敗），試吓下載 MP3 再試。";
     toast("呢課暫時播放唔到，試吓下載 MP3");
+    updateUI();
   });
   window.addEventListener("pagehide", save);
+  updateUI();
 })();
 </script>
 </body></html>

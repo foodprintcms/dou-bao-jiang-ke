@@ -7,7 +7,7 @@
 - 編號: #36
 - 日期: 2026-11-19
 - 時長: 12:02
-- 分類: 平台與工具
+- 分類: 方法論與工作流、平台與工具
 - Labels: OpenAB, ACP, Outer Layer, Muse
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.md

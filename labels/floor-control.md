@@ -7,7 +7,7 @@
 - 編號: #30
 - 日期: 2026-12-01
 - 時長: 9:47
-- 分類: 平台與工具
+- 分類: 方法論與工作流、平台與工具
 - Labels: OpenAB, openab-shepherd, Orchestrator, Floor Control
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.md

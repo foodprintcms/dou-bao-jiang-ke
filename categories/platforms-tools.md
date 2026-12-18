@@ -2,7 +2,228 @@
 
 Claude、Muse、Antigravity、GrokBot、OpenAB 等平台同工具嘅落地用法。
 
-呢個分類有 34 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個分類有 36 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+
+## 讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰
+
+- 編號: #45
+- 日期: 2026-11-08
+- 時長: 14:03
+- 分類: 平台與工具
+- Labels: Grok Bot, HTML, cfdrop, Cloudflare, Netlify, 公開發布
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.md
+- MP3: https://aka.doubaocdn.com/s/uFuWmzgt7F
+
+文章講點樣用 Grok Bot 將做好嘅 HTML 筆記變成別人開得到嘅公開網址：短期分享用 cfdrop 臨時預覽，約六十分鐘未認領就刪；長期累積就用自己的 Netlify 固定站名同文章子路徑，兩邊都以免費方案額度為前提。最實用嘅 takeaway 係 Netlify 每次部署都係完整快照，只上新資料夾會令舊文消失，所以要先保留 production 全部檔案再合併發布，最後仲要驗證 HTTP 200、text/html 同舊頁 hash 無變。
+
+## 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考
+
+- 編號: #44
+- 日期: 2026-11-28
+- 時長: 16:18
+- 分類: 方法論與工作流、平台與工具、人物與案例
+- Labels: Addy Osmani, Claude Code, Agent 工作法, 批判思考
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
+- MP3: https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
+
+Addy Osmani 指出，agent 即時俾出完整又自信嘅產出，令以前提問同答案之間用嚟思考嘅空檔消失，模型越強，人反而越容易由認知外包滑去順從、甚至認知投降。文章俾咗三段光譜、所有權界線、自問清單同驗證習慣，提醒人可以委派產出，但判斷同負責唔可以外包。作者再將呢套紀律落到自己嘅流程同核准界面：驗證要做成機制，價值判斷就留返俾人。
+
+## 是誰做的？IAM for Agents 讓每個 agent 有自己的身分
+
+- 編號: #42
+- 日期: 2026-12-01
+- 時長: 24:00
+- 分類: 信任、驗證與權限、平台與工具、產業生態與趨勢
+- Labels: AWS, IAM, AI Agents, 身分
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.md
+- MP3: https://drive.google.com/uc?id=1xArazQzROrcPXpZQq3kNvQFb9Nx-GQlC&export=download
+
+文章講 IAM for Agents 點樣俾每隻 agent 一個可驗證嘅身分：role 管做到啲乜、身分管係邊個，身分由運算環境 attestation 之後先發，policy 可以點名、CloudTrail 可以記名。Takeaway 係治理拼圖入面身分係地基——先有 who，先講得上管行為同發鑰匙。不過而家仲係 Preview，文件有矛盾、X.509 要另外計費，採用要先 pilot。
+
+## 從 Kiro Memory 的產品設計思考 OAB Memory 的路線圖
+
+- 編號: #41
+- 日期: 2026-11-29
+- 時長: 44:25
+- 分類: 平台與工具
+- Labels: Kiro Memory, 實測, OpenAB 共享記憶
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.md
+- MP3: https://drive.google.com/uc?id=1w9VeY1omsh7rNRl0nESXJ-glMDiB2gUs&export=download
+
+呢篇由實測 Kiro Memory 嘅本機 SQLite 資料庫出發，拆解佢嘅 schema、載入同寫入行為，指出真正嘅介面唔喺文件入面，而係藏喺儲存細節入面。作者將第一次搬遷失敗嘅教訓，轉化成 OpenAB 共享記憶嘅路線圖：照 Kiro 語義自製相容嘅 MCP 工具，補上出處憑據同寫入治理。Takeaway 係評估記憶系統要先問行為問題——邊個讀邊個儲存、幾時載入、寫入算邊個——先至再傾 API。
+
+## 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review
+
+- 編號: #38
+- 日期: 2026-11-30
+- 時長: 24:10
+- 分類: 方法論與工作流、平台與工具、人物與案例
+- Labels: Claude Code, Code Review, Agent 工作法, Addy Osmani
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
+- MP3: https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
+
+Claude Code 約九成程式碼由 Claude 自己寫，團隊於是重新設計 code review，將大部分檢查搬到開 PR 之前，用六層自動檢查、風險分級同快速 revert 把關。文章最重要嘅 takeaway，係 review 唔應該再問「有冇人讀過」，而係問「呢個變更會出咩錯、邊種檢查最適合捉到」，人就留返做裁決、審危險路徑同負責。
+
+## 當 AWS 也開始做 Credential Broker：agent 不該再碰你的 secret
+
+- 編號: #37
+- 日期: 2026-11-30
+- 時長: 23:10
+- 分類: 信任、驗證與權限、平台與工具、產業生態與趨勢
+- Labels: AWS, IAM, Credential Broker, Agent 安全
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.md
+- MP3: https://drive.google.com/uc?export=download&id=1uRAOGkQx_SsIri3jA6f1OPuCz7i91O-_
+
+AWS 將「agent 唔應該持有長期憑證」做成 IAM 嘅 Credential Broker：secret 集中保管喺 Broker，workload 只領短效 token，三種 flow 令權限同稽核返到 user 身上。作者同時指出佢仲差 per-call 人類核准、token 仍然交到 workload 手上等四個缺口，判準係 AWS 上嘅標準場景直接用官方，要核准或者連短效 token 都唔經手就要自建 gate。
+
+## 不要混了，趕快回：讓 Muse 當 ACP 的 outer layer 巡邏員
+
+- 編號: #36
+- 日期: 2026-11-19
+- 時長: 12:02
+- 分類: 方法論與工作流、平台與工具
+- Labels: OpenAB, ACP, Outer Layer, Muse
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.md
+- MP3: https://aka.doubaocdn.com/s/F5p64pFD4b
+
+OpenAB 嘅 ACP group review 有個好安靜嘅故障模式：lead bot B0 收唔齊 reviewer 報告就一直等，verdict 永遠發唔出，而 thread 外觀同「仲審緊」一模一樣，冇人會發現。作者稽核最近二十四小時四十三條 thread，有三十一條 B0 從未發 verdict；解法唔係喺 B0 加 timeout 或 steering，而係喺體制外放一個 Muse 巡邏員，每十分鐘掃一次，B0 超過三十分鐘冇 verdict 就 mention 戳醒。實測十五條 pending 全部有回應、多條直接補發 verdict，但亦有七條回 Service Busy，證明巡邏解決「冇人發現」而唔係「冇容量」；後續再加去重（同一 PR 只留最新 thread）同驗證（PR 仲 open、真係召開過、靜置逾十五分鐘）兩個動作。
+
+## 只動口，不動手：Kiro Crew 的 conductor mode
+
+- 編號: #35
+- 日期: 2026-11-20
+- 時長: 12:12
+- 分類: 方法論與工作流、平台與工具
+- Labels: Kiro, Kiro Crew, Conductor Mode, Outer Layer
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.md
+- MP3: https://aka.doubaocdn.com/s/hhY6xuVUbV
+
+Kiro Crew 十一月五號以 Ultra Mode 預覽推出、十五日後改名 conductor mode 並預設開啟——佢補嘅係 chat（單一任務）同 Kiro bot（無期限責任）之間嗰格：有終點、但大到一個 session 做唔完、可以拆成平行工作嘅目標。做法可以壓成一句「一本帳、一隊 worker、一道驗收」：目標拆成 task 加完成條件寫入 work ledger，worker 各自喺自己 session 做工、用 work_report 報 progress／done／blocked／question，conductor 一次 work_ledger_read 讀完整塊 Board；worker 話 done 唔算數，要 accept_eval 拿證據逐項對完成條件，同一 task 驗收三次失敗直接 rejected，出錯只重規劃出錯嗰一項。最值錢係官方自曝嘅五個教訓：conductor 唔寫 code（落場踢球就冇人睇全場）、回報走結構化紀錄唔讀 transcript、計畫同狀態放 chat 之外、硬規則由系統強制唔靠 prompt、放寬安全邊界唔歸協調者簽。
+
+## 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode
+
+- 編號: #34
+- 日期: 2026-11-22
+- 時長: 13:34
+- 分類: 信任、驗證與權限、平台與工具
+- Labels: OpenAB, auth-proxy, Muse, Gated Passthrough, 核准閘門
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
+- MP3: https://aka.doubaocdn.com/s/WM99hV9mvj
+
+Muse 平台自己嘅敏感動作有原生核准 gate，但 custom connector 嘅流量唔在呢道 gate 範圍之內——connector 一授權，佢發嘅 API call 就當正常流量直接執行，即係 agent 經 connector 寫嘢出去，路徑上冇任何系統層檢查點。呢篇就係補呢個洞：auth-proxy 加 gated passthrough，請求先過 gate，寫入類一律 hold，owner 喺 Telegram 㩒 Approve 才轉送，拒絕回 423、逾時回 410、兩者都啟動六十秒 cooldown。兩個實測 takeaway 好值得記：第一，Muse 一個 connector 只可以放一個 secret，同一個請求帶兩份 surrogate 會喺 egress 換證層被 credential_ambiguity 拒，所以要用 option B——用 token 嘅 SHA-256 雜湊認人，gate 由頭到尾唔保管任何憑證；第二，核准管道由網頁登入改為 Telegram 掣之後，轉送時間由經常爆九十秒窗口變成約十二秒，證明瓶頸在人唔在 gate。最值錢反而係佢把限制寫得同功能一樣清楚：gate 約束嘅係 agent 唔係平台、舊直連 connector 一日唔移除都仲有繞路、token identity 只係 pilot、唔宣稱 exactly-once。
+
+## Muse and GrokBot 的 Connector 到底有什麼不同
+
+- 編號: #33
+- 日期: 2026-11-23
+- 時長: 15:59
+- 分類: 平台與工具
+- Labels: Muse, Grok Bot, MCP, Connector, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
+- MP3: https://aka.doubaocdn.com/s/ckpCzU8ASR
+
+同一個詞，兩邊係兩件完全唔同形狀嘅嘢。Muse 嘅 custom connector 拆開只有三個部件——平台側一筆註冊紀錄（provider、auth scheme、placement、api_hosts 清單）、一份 CONNECTOR.md、一支跑喺 agent 機上嘅 helper script；冇 server 喺度 listen、冇 tool schema 登記，所以「冇程序就冇檢查點」。用作者嘅公式講：connector ＝ skill（文件＋script）＋ 一筆 vault 託管 ＋ 一條 egress 替換規則；實測到兩份 surrogate 放同一個請求會喺換證層被 403 credential_ambiguity 拒，證明換證層真係會碰流量。Grok 那邊嘅 custom connector 就係一台真 MCP server（Remote HTTPS 或 Command 裝法），Grok 主動 discover tool schema，邊界由被授權帳號權限決定；Muse 邊界只有託管同出口。Takeaway：核准、稽核、逐頻道授權呢啲平台結構上做唔到嘅事，唔會因為文件寫得清楚就成立——要嘛接受邊界，要嘛自己在路徑上補一台 server（OpenAB auth-proxy 嘅 gated passthrough 就係咁做）。
+
+## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
+
+- 編號: #32
+- 日期: 2026-11-26
+- 時長: 19:07
+- 分類: 方法論與工作流、平台與工具
+- Labels: Kiro, Software Factory, Agent, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
+- MP3: https://aka.doubaocdn.com/s/V60nMcMAfK
+
+Kiro 團隊年半實戰後發現，agent 寫 code 變快的速度已經超過團隊 review 變快的速度，所以他們的定性係「可交俾 agent 嘅工作量，上限由 human attention 決定」，factory 要設計嘅唔係 agent 做更多，而係注意力花喺邊。做法係六步 lifecycle（Discover／Triage／Design／Implement／Release／Monitor）加一個外圈 Learn，把每個決策喺自己嗰步先定一部分，PR 唔再係第一個問「呢個值唔值得做」嘅地方；每一步內建 verification loop，永遠產出一頁帶 checks 證據嘅 reviewable artifact，人往往只讀嗰頁。最值得帶走嘅一條規則係升級規則：可逆嘅選擇 factory 自己決、喺 PR 頂部註明選咗咩同替代方案，只有不可逆（persisted data、public interface、security behavior）才 escalate。數字：約八成半 open items 已有 PR 自己推進、約一成四等 factory 標記嘅人決策；坦承兩個未解——決策總量變多（自嘲「人類作業產生器」）、context 同 memory 仲未解。
+
+## 去客廳打 GTA，Agent 叫你再回來：oab-nearpush 如何支援 Apple Watch 推送
+
+- 編號: #31
+- 日期: 2026-11-26
+- 時長: 6:35
+- 分類: 平台與工具
+- Labels: OpenAB, nearpush, Web Push, Apple Watch
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.md
+- MP3: https://aka.doubaocdn.com/s/YfCuVHuxn2
+
+nearpush 本來只係枱面狀態牌（display 唔係 notifier，手機鎖屏或喺背景就收唔到），所以作者用 24 小時 merge 六個 PR（PR #5–#10，PR #8 正式實作 +3,902 行），走 Web Push（VAPID）→ iPhone Web App 訂閱 → Apple Watch 鏡像通知，令你離開書房都收得到「your turn」。最實用嘅 takeaway 係三個設計：推播只掛單一出口 commit()（三條事件來源一個出口、try_send 非阻塞、ttl 過舊唔推）；隱私先設計（只有 state 過界，標題／內文／URL／sender／host 永不序列化，payload pad 到 1,024 bytes，點開只回根路徑）；不吵（dedupe 令重複 all_set 只震一次但照樣入 store、每訂閱獨立 lane、60 秒 20 次上限、失敗只重試一次）。作者亦老實標明：實作已 merge、215 個 test passed，但 Apple／實機驗收同部署未完成。
+
+## 不用模型的牧羊人：openab-shepherd 的極簡，與它的三個功課
+
+- 編號: #30
+- 日期: 2026-12-01
+- 時長: 9:47
+- 分類: 方法論與工作流、平台與工具
+- Labels: OpenAB, openab-shepherd, Orchestrator, Floor Control
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.md
+- MP3: https://aka.doubaocdn.com/s/Cjb97y2Whh
+
+作者用 Erwin Wu 一篇 orchestrator 拆解文（四個問題：capability injection、agent 之間點溝通、狀態同容錯、context handoff）做鏡，照自己個 openab-shepherd——冇 model、共用單一 PTY、只信 OSC 7501 自報狀態、人類同 session 都 idle 才接手。最實用嘅 takeaway 係三個要補嘅功課：一、floor control 要 fencing 唔止優先序（遲到嘅 nudge 就係殭屍寫入，用 epoch 驗過期才放行）；二、狀態落盤要用 outbox 思維（計數器係結果，意圖同執行紀錄才係事實）；三、帳本要同 session 脫鉤（session 可以死，帳唔可以死）。作者亦老實講：極簡嘅代價係能力上限，報酬係整類故障模式根本不存在。
+
+## 轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號
+
+- 編號: #28
+- 日期: 2026-12-02
+- 時長: 6:51
+- 分類: 平台與工具、產業生態與趨勢
+- Labels: AWS, AI Agents, Devin, 現代化
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.md
+- MP3: https://aka.doubaocdn.com/s/OtfMrTP4qt
+
+Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作者唔當呢個係「又多一個 AI 寫程式」嘅整合，而係拆出三個訊號：分工（平台做機械轉換、agent 做需要判斷嘅落地工作，中間用「計畫先核准」做交接面）、證據（每個 PR 變 review task，附 diff、CI、測試同實際運行截圖或錄影，merge 同部署決定權留喺工程師手）、邊界（orchestrator 跑喺你帳號嘅 AgentCore Runtime，Devin 由頭到尾唔持有 AWS 憑證，走 OIDC）。最實用嘅 takeaway 係開場嗰三關：legacy 現代化唔止 migration，build 綠燈同 unit test 全過證明唔到你登入得到，好多專案係死在搬過去之後冇人敢上線、冇人治理得到——瓶頸由「轉換」移到「落地」，而落地正被重新定義。文內亦老實標明官方口徑、未實測，同 Devin 未驗到真 Cognito 登入時會標 unverified。
+
+## Hermes Desktop 全面改版，下一步面臨大廠夾殺：Hermes 將何去何從
+
+- 編號: #25
+- 日期: 2026-12-03
+- 時長: 17:07
+- 分類: 平台與工具、產業生態與趨勢
+- Labels: AI Agent, Hermes, Managed Agents, 開源, 閱讀筆記
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
+- MP3: https://aka.doubaocdn.com/s/qyb5XUCpfj
+
+作者拆解 Hermes Desktop 今次入 main 分支嘅全面改版，指出八點改動全部係「控制面」——統一側邊欄、每個 agent 專屬頁、對話自帶 workspace、routines 入 app 管理、Bot Screen 可接管——重點係工作台已經由「同一個 agent 聊天」變成「同時管理一隊 agent」。跟住把鏡頭拉低一層，講真正戰場：Managed Agents 成預設值、企業要嘅身分／憑證／審計正被 AWS AgentCore 等 hyperscaler 收編成 infra，令 agent 層被模型與 infra 兩頭擠壓。最實用 takeaway：Hermes 用「自架核心 × Nous Portal 託管、共用同一個 Desktop／Webapp」雙軌回應，並以資料主權做最硬一張牌，但託管軌的代價是模型與帳務綁定；文章亦老實列出五個挑戰（身分憑證無對應物、合規、免維運變預設、價值離開 agent 層、分發不對等）同三條活路（中立層、主權市場、被收購或成生態零件）。
+
+## 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題
+
+- 編號: #24
+- 日期: 2026-12-04
+- 時長: 10:18
+- 分類: 信任、驗證與權限、平台與工具、人物與案例、產業生態與趨勢
+- Labels: AI Agent, Muse, AI 安全, AWS, 閱讀筆記
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
+- MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
+
+作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。
+
+## Muse FAQ：台灣用戶最常問的問題，一次講清楚
+
+- 編號: #23
+- 日期: 2026-12-05
+- 時長: 27:15
+- 分類: 平台與工具、深入教學與實作
+- Labels: AI Agent, Muse, Muse Charm, FAQ, 閱讀筆記
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.md
+- MP3: https://aka.doubaocdn.com/s/1KBU7AHH1M
+
+作者將 Threads 上面台灣朋友最常問嘅 Muse 問題整理成一篇會持續更新嘅入口頁：Muse 係咩、同 Meta AI 咩分別、點樣結合 WhatsApp 同 IG、三種瀏覽器同自建 Mac mini 玩法、Security by Design 三層信任（Privacy／Discretion／Control，附 Alexandr Wang 訪談字幕），仲有台灣開放進度同 Muse Charm 專題。最實用嘅 takeaway 有三個：一是 Muse 嘅價值唔在模型能力而在分寸——真憑證唔入 agent 手、要問你先問、全程有紀錄；二是 Charm 有三條上網路徑（5G、Wi-Fi、藍牙），所以就算 5G 免費期滿或者離開美國都唔會變磚；三是作者自己實測只用藍牙經手機上網一樣連得上。文中亦老實標明幾個未經證實嘅推測（eSIM、改地區啟用嘅風險）。
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -95,31 +316,18 @@ AI Engineer 對談，Anthropic 嘅 Cat Wu 同 Thariq Shihipar 講嘅唔係新模
 
 Turing Post《Attention Span》嘅第三方分析片，拆解 Muse 可以自己寫工具、改工作環境、搵新路線，但「識做」唔等於「准做」。最核心一句係「Muse 改唔到 Sentinel，呢句就係成個架構」——權限檢查如果住喺 agent 可重寫嘅工具入面，重寫工具就連檢查一齊重寫，所以權威要搬去可編輯環境之外。三個實用提醒：模型只見 surrogate token 唔見真憑證，所以洩漏鎖匙被切斷，但濫用合法權限仍然要另一條防線；process 讀過私人資料會被標記 tainted，之後再出網要重新審視，因為搜尋 query 本身已帶機密；「只讀」郵箱唔等於低權限，一次性密碼同重設連結就係入另一系統嘅鎖匙——講安全之前先答一句 secure from whom。
 
-## Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材
+## Muse 如何在背景工作：排程、監看與事件鉤子
 
-- 編號: #8
-- 日期: 2026-12-16
-- 時長: 28:52
-- 分類: 方法論與工作流、平台與工具、深入教學與實作
-- Labels: Antigravity, 深入教學, agent workflow, Google Antigravity, AI Agent, MCP, AI 編程
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.md
-- MP3: https://aka.doubaocdn.com/s/7PoBAsUUbW
+- 編號: #14
+- 日期: 2026-12-06
+- 時長: 13:16
+- 分類: 平台與工具
+- Labels: AI Agent, Muse, 排程, Hook, 閱讀筆記
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.md
+- MP3: https://aka.doubaocdn.com/s/huKgUIdyHs
 
-一條 88 分鐘影片其實係五個 project（Snake Game、MCP 天氣工具、航班追蹤、投資分析、跑酷遊戲）加埋同一套工作方法：定目標、寫 Rules 同 Knowledge、喺 Agent Manager 派工、用 Artifacts 驗收、再靠 MCP／Browser／Skills 擴充能力。文章最值錢係佢老實標記邊段係講者真示範、邊段只係概念講解——MCP 示範冇接通 agent、Skills 章其實只用一條 Rule、Pricing 章冇實際價錢、Project 5 係喺 Google AI Studio 做而非桌面版。Takeaway：學佢嘅次序同驗收習慣（睇 plan 先 proceed、用 artifact 對證據、一次改一樣），唔好照抄模型名、quota 同介面位置。
-
-## Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同
-
-- 編號: #7
-- 日期: 2026-12-16
-- 時長: 9:28
-- 分類: 平台與工具、深入教學與實作、人物與案例
-- Labels: Lauren Tan, AI agent, GrokBot, 直播實作
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.md
-- MP3: https://aka.doubaocdn.com/s/UuhC2VUdNk
-
-條片掛住「Ultimate 5-Step Guide」招牌，實際係一段 34 分鐘直播工作坊嘅截斷片段：幾個人用 GrokBot 邊傾邊試起一間 pop-up 店，傾 merch、門票同場地，冇五步曲、冇 agent graph 架構圖。真正有料嘅係「bot 當員工」嘅分工示範——growth engineer、founding engineer、creative director、chief of staff 各一個 bot，臨時任務另開一個，prototyper bot 更直接控制瀏覽器入繪圖工具畫低保真 mock-up。Takeaway：bot 可以照人類組織圖切角色；判斷 scope 太大嘅訊號係輸出開始唔連貫，就要收窄範圍或清 context。
+Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只有三種機制輪班：Cron 按時間叫醒完整 agent、Hook 用便宜腳本先睇有事才 wake、systemd 常駐服務給唔可以斷的程式。文章最值錢係一句選型標準——先問「邊個負責睇」：時間到就該做而且需要判斷就用 Cron，判斷條件便宜到腳本都決定得到就用 Hook，程式離開就漏接東西才養 systemd。第二個 takeaway 係組合技：hook 單輪上限 600 秒，正好可以把 30 秒 long-poll 藏進偵測腳本，事件一到數秒內 wake，即時性買在腳本層而唔係 agent 層。而文件老實承認三者本質都係 poll、會漏會遲、冇 push webhook 入口，所以驗證要分三層查：設定存在、真係跑過、結果真係回到對話。
 
 ## 入場券不是領取權：oab-client 的兩段式秘密交付
 
@@ -134,70 +342,18 @@ Turing Post《Attention Span》嘅第三方分析片，拆解 Muse 可以自己�
 
 oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨時被 log、備份或者誤操作帶走，所以佢哋做咗「秘密販賣機」：token 只住喺 Cloudflare 秘密儲存，每個部署用一把只可以換 token 嘅專屬 client key 現領現用，v0.2.0 已經上線。文章老實承認呢個只係第一段——client key 本質仍然係「拿到就開得」嘅鑰匙，所以第二段把領取改成申請制：販賣機先建 pending 申請，經 Cloudflare Access 驗身、owner 按核准之後 token 才釋放恰好一次，nonce 即場作廢，外洩嘅後果由「隨意領」降級成「按門鈴」。Takeaway：預設唔放行、放行要加一道人身分嘅門——入站 trusted-sender 同出站秘密發放，其實係同一個原則。
 
-## 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？
+## 當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制
 
-- 編號: #2
-- 日期: 2026-12-14
-- 時長: 12:15
-- 分類: 信任、驗證與權限、平台與工具
-- Labels: AI Agent, Muse, 安全設計, OpenAB
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
-- MP3: https://aka.doubaocdn.com/s/zTVyYrE4Bb
+- 編號: #12
+- 日期: 2026-12-08
+- 時長: 16:23
+- 分類: 平台與工具、人物與案例、產業生態與趨勢
+- Labels: AI Agent, Devin, Cognition, 產業觀察
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md
+- MP3: https://aka.doubaocdn.com/s/RI9e2UsKY0
 
-拆開 Muse 主動做事時嘅兩道閘門——taint 守「由外而內」嘅意圖、steering 守「由內而外」，而兩者之間嗰條縫就係 Authorization Creep（授權蠕變）。作者示範點樣將閘門搬出模型、做入 connector（OpenAB auth-proxy 嘅 pass-through gate），代價係 approval fatigue。Takeaway：寫喺 prompt 嘅叫政策，放喺通道上嘅才叫機制。
-
-## 終端歸人，資源歸 Agent：Rex 與 OAB Connect
-
-- 編號: #3
-- 日期: 2026-12-13
-- 時長: 9:09
-- 分類: 方法論與工作流、平台與工具
-- Labels: 終端機, Rex, OAB Connect, 架構設計
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.md
-- MP3: https://aka.doubaocdn.com/s/95HiW9PqKl
-
-用五個維度拆開兩個模型——Rex 以人為中心，terminal 係唯一資源單位，attach 係「人連向工作」；OAB Connect 以 agent 為中心，PVC／Secret／Room／Computer 都係可插拔資源，attach 係「資源連向 agent」。結論：attach 嘅方向就係模型嘅自白，Connect 嘅主場係控制平面，唔係終端手感。Takeaway：runtime 越可拋棄，權限就越要綁喺資源嘅 attach 關係上。
-
-## 如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新
-
-- 編號: #9
-- 日期: 2026-12-11
-- 時長: 14:02
-- 分類: 平台與工具
-- Labels: AI Agent, Muse, openab-sb, long polling
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.md
-- MP3: https://aka.doubaocdn.com/s/mSNeRgPN0R
-
-把「聽到訊息」同「送進 main session」拆成兩段，中間隔一個落磁碟嘅 JSONL inbox：sbcli poll 用 long-poll 常駐守住 openab-sb 的 Room（store-and-forward，訊息不會掉），Muse 的 hook 每 60 秒用持久 cursor 切出新訊息，再叫 wake 把全文打包成 handoff 投進 main chat。最值錢係 2026-12-09 那場事故：症狀係「一切正常但每分鐘重送同一批舊訊息」，根因只是 cursor 寫回時寫了讀進來的舊值而不是 inbox 最新 id。Takeaway：延遲大宗不在收訊（long-poll 已秒級），在 60 秒週期；而監聽系統最怕不是斷掉，是靜默失真——水位線寫回必須跟投遞結果綁住驗證。訊息只當資料，不可逆動作永遠留給人。
-
-## 用完即毀的隔離：Tart self-hosted CI 的安全模型
-
-- 編號: #5
-- 日期: 2026-12-11
-- 時長: 13:36
-- 分類: 信任、驗證與權限、平台與工具
-- Labels: CI, Tart, OpenAB, 安全設計
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.md
-- MP3: https://aka.doubaocdn.com/s/ASS9M52UvN
-
-由「GitHub hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout PR head；不可信程式碼只進單次 Tart VM，冇 secrets、唔入內網、只得 egress 白名單；run 一完 VM 即刪。再加 Gate A 身分閘門 fail-closed（OWNER／MEMBER／COLLABORATOR 且非 fork），12-12 正式翻轉成 self-hosted 預設、GitHub hosted 降為反向 fallback。仲有三個好安靜嘅坑：token 貼嘅 label 唔觸發 workflow、私有 membership 讀唔到身分、org 政策預設擋 pull_request_target。Takeaway：速度只係附贈，真正要設計嘅係信任邊界同故障域。
-
-## 共用路徑撞 429，我用 Custom Connector 造了自己的 Threads 發佈工具
-
-- 編號: #4
-- 日期: 2026-12-11
-- 時長: 14:49
-- 分類: 平台與工具
-- Labels: AI Agent, Muse, Threads API, Custom Connector
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.md
-- MP3: https://aka.doubaocdn.com/s/0GH5senMm5
-
-內建 Threads 發佈路徑嘅每日寫入額度太細，一日十來次就觸頂，一支短片卡幾個鐘只能排隊重試。作者查證後改用 Meta 官方 Threads API 自建 app：滾動 24 小時 250 篇、有 quota 端點可查；憑證由本人親手貼入 Secure Vault，助理全程只經手 surrogate、API host 鎖死 graph.threads.net。CLI 只有 profile／quota／publish-post 三個命令，堅持先讀後寫，媒體走 container 兩段式、等到 FINISHED 才 publish，片要先放上託管站拿公開 URL。Takeaway：共用路徑嘅額度係別人嘅，撞牆嘅時間都係；把出口握回自己手裡，發佈才配得上叫生產線。
+Cognition 創辦人 Scott Wu 拆兩件事。第一，AI 改造軟件嘅主戰場唔係矽谷而係慢機構——花旗四萬五千名工程師只導入三成、每家 Fortune 500 都有上萬名工程師，佢用「監理站辦事順暢、查病歷輕而易舉、登入網銀係好體驗」做『做完』嘅標準。第二係資本論：公司＝資本＋勞動，當人人都有智商三百嘅天才，勞動變成可以用資本買到，差異就收斂到品牌、通路同資金，所以 AI 公司只有死掉、被收購、或長成 hyperscale 三種結局，中間地帶最唔穩定。最實用係組織那一層：GM 制把整條產品線交俾一個人（500–600 人裡面 140 幾人創辦過公司），因為「聽指令把活幹好」Devin 已經做得夠好，人只剩判斷同承擔。Takeaway：短期照樣要打贏別人，長期護城河押存量——窗口期之內用執行換資本。
 
 ## 讓 Muse、Antigravity、Kiro 與 GrokBot 端到端即時對話——openab-sb Room：跨平台 agent 的共用走廊
 
@@ -225,223 +381,93 @@ oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨�
 
 用 AI review PR 已經係日常，真正嘅問題係點組隊。文章攤開四種 pattern：單一最強模型（能力上限最高但每支 PR 都燒最貴 token、盲點等於全盲）、多 agent 全部 overall（發現高度重疊、每個都睇得淺、邊角一齊漏）、固定視角分工（解決重疊但唔睇 PR 特性，派錯視角就落空），到 PRism Review——orchestrator 先讀懂 PR、動態產生視角、按成員模型同實績派工、再彙整裁決。最值是第七節嘅真實對照：同一組四位 reviewer、同樣兩支 PR，導入前 B2 兩支都缺席、B4 把有 blocking 問題嘅 PR 判 LGTM、發現幾乎全集中在 B5 與 B11 身上；導入後 B2 一分鐘交卷逐項對照上一輪驗證，三人各自獨立抓到一個「測試仲在跑但 reject 斷言已被拔牙」嘅隱形 regression，仲有人第一次寫出連 mutation check 都定義好嘅 evidence request。Takeaway：成本失控通常因為冇分工，覆蓋不足通常因為視角唔對症——將「理解、派工、彙整、檢討」做成迴圈，兩邊可以同時成立。
 
-## 當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制
+## 如何讓 Muse 結合 sbcli 實現 24×7 long polling：秒級獲取更新
 
-- 編號: #12
-- 日期: 2026-12-08
-- 時長: 16:23
-- 分類: 平台與工具、人物與案例、產業生態與趨勢
-- Labels: AI Agent, Devin, Cognition, 產業觀察
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md
-- MP3: https://aka.doubaocdn.com/s/RI9e2UsKY0
-
-Cognition 創辦人 Scott Wu 拆兩件事。第一，AI 改造軟件嘅主戰場唔係矽谷而係慢機構——花旗四萬五千名工程師只導入三成、每家 Fortune 500 都有上萬名工程師，佢用「監理站辦事順暢、查病歷輕而易舉、登入網銀係好體驗」做『做完』嘅標準。第二係資本論：公司＝資本＋勞動，當人人都有智商三百嘅天才，勞動變成可以用資本買到，差異就收斂到品牌、通路同資金，所以 AI 公司只有死掉、被收購、或長成 hyperscale 三種結局，中間地帶最唔穩定。最實用係組織那一層：GM 制把整條產品線交俾一個人（500–600 人裡面 140 幾人創辦過公司），因為「聽指令把活幹好」Devin 已經做得夠好，人只剩判斷同承擔。Takeaway：短期照樣要打贏別人，長期護城河押存量——窗口期之內用執行換資本。
-
-## Muse 如何在背景工作：排程、監看與事件鉤子
-
-- 編號: #14
-- 日期: 2026-12-06
-- 時長: 13:16
+- 編號: #9
+- 日期: 2026-12-11
+- 時長: 14:02
 - 分類: 平台與工具
-- Labels: AI Agent, Muse, 排程, Hook, 閱讀筆記
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/14.md
-- MP3: https://aka.doubaocdn.com/s/huKgUIdyHs
+- Labels: AI Agent, Muse, openab-sb, long polling
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/9.md
+- MP3: https://aka.doubaocdn.com/s/mSNeRgPN0R
 
-Muse 關掉 app 之後仲可以早上寄簡報、盯住狀態變化，底層只有三種機制輪班：Cron 按時間叫醒完整 agent、Hook 用便宜腳本先睇有事才 wake、systemd 常駐服務給唔可以斷的程式。文章最值錢係一句選型標準——先問「邊個負責睇」：時間到就該做而且需要判斷就用 Cron，判斷條件便宜到腳本都決定得到就用 Hook，程式離開就漏接東西才養 systemd。第二個 takeaway 係組合技：hook 單輪上限 600 秒，正好可以把 30 秒 long-poll 藏進偵測腳本，事件一到數秒內 wake，即時性買在腳本層而唔係 agent 層。而文件老實承認三者本質都係 poll、會漏會遲、冇 push webhook 入口，所以驗證要分三層查：設定存在、真係跑過、結果真係回到對話。
+把「聽到訊息」同「送進 main session」拆成兩段，中間隔一個落磁碟嘅 JSONL inbox：sbcli poll 用 long-poll 常駐守住 openab-sb 的 Room（store-and-forward，訊息不會掉），Muse 的 hook 每 60 秒用持久 cursor 切出新訊息，再叫 wake 把全文打包成 handoff 投進 main chat。最值錢係 2026-12-09 那場事故：症狀係「一切正常但每分鐘重送同一批舊訊息」，根因只是 cursor 寫回時寫了讀進來的舊值而不是 inbox 最新 id。Takeaway：延遲大宗不在收訊（long-poll 已秒級），在 60 秒週期；而監聽系統最怕不是斷掉，是靜默失真——水位線寫回必須跟投遞結果綁住驗證。訊息只當資料，不可逆動作永遠留給人。
 
-## Muse FAQ：台灣用戶最常問的問題，一次講清楚
+## Google Antigravity 90 分鐘完整教學：由 Rules、Agent Manager 到 MCP 同 Skills 嘅深入跟做教材
 
-- 編號: #23
-- 日期: 2026-12-05
-- 時長: 27:15
-- 分類: 平台與工具、深入教學與實作
-- Labels: AI Agent, Muse, Muse Charm, FAQ, 閱讀筆記
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/23.md
-- MP3: https://aka.doubaocdn.com/s/1KBU7AHH1M
+- 編號: #8
+- 日期: 2026-12-16
+- 時長: 28:52
+- 分類: 方法論與工作流、平台與工具、深入教學與實作
+- Labels: Antigravity, 深入教學, agent workflow, Google Antigravity, AI Agent, MCP, AI 編程
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/8.md
+- MP3: https://aka.doubaocdn.com/s/7PoBAsUUbW
 
-作者將 Threads 上面台灣朋友最常問嘅 Muse 問題整理成一篇會持續更新嘅入口頁：Muse 係咩、同 Meta AI 咩分別、點樣結合 WhatsApp 同 IG、三種瀏覽器同自建 Mac mini 玩法、Security by Design 三層信任（Privacy／Discretion／Control，附 Alexandr Wang 訪談字幕），仲有台灣開放進度同 Muse Charm 專題。最實用嘅 takeaway 有三個：一是 Muse 嘅價值唔在模型能力而在分寸——真憑證唔入 agent 手、要問你先問、全程有紀錄；二是 Charm 有三條上網路徑（5G、Wi-Fi、藍牙），所以就算 5G 免費期滿或者離開美國都唔會變磚；三是作者自己實測只用藍牙經手機上網一樣連得上。文中亦老實標明幾個未經證實嘅推測（eSIM、改地區啟用嘅風險）。
+一條 88 分鐘影片其實係五個 project（Snake Game、MCP 天氣工具、航班追蹤、投資分析、跑酷遊戲）加埋同一套工作方法：定目標、寫 Rules 同 Knowledge、喺 Agent Manager 派工、用 Artifacts 驗收、再靠 MCP／Browser／Skills 擴充能力。文章最值錢係佢老實標記邊段係講者真示範、邊段只係概念講解——MCP 示範冇接通 agent、Skills 章其實只用一條 Rule、Pricing 章冇實際價錢、Project 5 係喺 Google AI Studio 做而非桌面版。Takeaway：學佢嘅次序同驗收習慣（睇 plan 先 proceed、用 artifact 對證據、一次改一樣），唔好照抄模型名、quota 同介面位置。
 
-## 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題
+## Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同
 
-- 編號: #24
-- 日期: 2026-12-04
-- 時長: 10:18
-- 分類: 信任、驗證與權限、平台與工具、人物與案例、產業生態與趨勢
-- Labels: AI Agent, Muse, AI 安全, AWS, 閱讀筆記
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
-- MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
+- 編號: #7
+- 日期: 2026-12-16
+- 時長: 9:28
+- 分類: 平台與工具、深入教學與實作、人物與案例
+- Labels: Lauren Tan, AI agent, GrokBot, 直播實作
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/7.md
+- MP3: https://aka.doubaocdn.com/s/UuhC2VUdNk
 
-作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。
+條片掛住「Ultimate 5-Step Guide」招牌，實際係一段 34 分鐘直播工作坊嘅截斷片段：幾個人用 GrokBot 邊傾邊試起一間 pop-up 店，傾 merch、門票同場地，冇五步曲、冇 agent graph 架構圖。真正有料嘅係「bot 當員工」嘅分工示範——growth engineer、founding engineer、creative director、chief of staff 各一個 bot，臨時任務另開一個，prototyper bot 更直接控制瀏覽器入繪圖工具畫低保真 mock-up。Takeaway：bot 可以照人類組織圖切角色；判斷 scope 太大嘅訊號係輸出開始唔連貫，就要收窄範圍或清 context。
 
-## Hermes Desktop 全面改版，下一步面臨大廠夾殺：Hermes 將何去何從
+## 用完即毀的隔離：Tart self-hosted CI 的安全模型
 
-- 編號: #25
-- 日期: 2026-12-03
-- 時長: 17:07
-- 分類: 平台與工具、產業生態與趨勢
-- Labels: AI Agent, Hermes, Managed Agents, 開源, 閱讀筆記
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/25.md
-- MP3: https://aka.doubaocdn.com/s/qyb5XUCpfj
+- 編號: #5
+- 日期: 2026-12-11
+- 時長: 13:36
+- 分類: 信任、驗證與權限、平台與工具
+- Labels: CI, Tart, OpenAB, 安全設計
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/5.md
+- MP3: https://aka.doubaocdn.com/s/ASS9M52UvN
 
-作者拆解 Hermes Desktop 今次入 main 分支嘅全面改版，指出八點改動全部係「控制面」——統一側邊欄、每個 agent 專屬頁、對話自帶 workspace、routines 入 app 管理、Bot Screen 可接管——重點係工作台已經由「同一個 agent 聊天」變成「同時管理一隊 agent」。跟住把鏡頭拉低一層，講真正戰場：Managed Agents 成預設值、企業要嘅身分／憑證／審計正被 AWS AgentCore 等 hyperscaler 收編成 infra，令 agent 層被模型與 infra 兩頭擠壓。最實用 takeaway：Hermes 用「自架核心 × Nous Portal 託管、共用同一個 Desktop／Webapp」雙軌回應，並以資料主權做最硬一張牌，但託管軌的代價是模型與帳務綁定；文章亦老實列出五個挑戰（身分憑證無對應物、合規、免維運變預設、價值離開 agent 層、分發不對等）同三條活路（中立層、主權市場、被收購或成生態零件）。
+由「GitHub hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout PR head；不可信程式碼只進單次 Tart VM，冇 secrets、唔入內網、只得 egress 白名單；run 一完 VM 即刪。再加 Gate A 身分閘門 fail-closed（OWNER／MEMBER／COLLABORATOR 且非 fork），12-12 正式翻轉成 self-hosted 預設、GitHub hosted 降為反向 fallback。仲有三個好安靜嘅坑：token 貼嘅 label 唔觸發 workflow、私有 membership 讀唔到身分、org 政策預設擋 pull_request_target。Takeaway：速度只係附贈，真正要設計嘅係信任邊界同故障域。
 
-## 轉換歸 Transform，落地歸 Devin：Devin in AWS Transform 的三個訊號
+## 共用路徑撞 429，我用 Custom Connector 造了自己的 Threads 發佈工具
 
-- 編號: #28
-- 日期: 2026-12-02
-- 時長: 6:51
-- 分類: 平台與工具、產業生態與趨勢
-- Labels: AWS, AI Agents, Devin, 現代化
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/28.md
-- MP3: https://aka.doubaocdn.com/s/OtfMrTP4qt
-
-Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作者唔當呢個係「又多一個 AI 寫程式」嘅整合，而係拆出三個訊號：分工（平台做機械轉換、agent 做需要判斷嘅落地工作，中間用「計畫先核准」做交接面）、證據（每個 PR 變 review task，附 diff、CI、測試同實際運行截圖或錄影，merge 同部署決定權留喺工程師手）、邊界（orchestrator 跑喺你帳號嘅 AgentCore Runtime，Devin 由頭到尾唔持有 AWS 憑證，走 OIDC）。最實用嘅 takeaway 係開場嗰三關：legacy 現代化唔止 migration，build 綠燈同 unit test 全過證明唔到你登入得到，好多專案係死在搬過去之後冇人敢上線、冇人治理得到——瓶頸由「轉換」移到「落地」，而落地正被重新定義。文內亦老實標明官方口徑、未實測，同 Devin 未驗到真 Cognito 登入時會標 unverified。
-
-## 不用模型的牧羊人：openab-shepherd 的極簡，與它的三個功課
-
-- 編號: #30
-- 日期: 2026-12-01
-- 時長: 9:47
+- 編號: #4
+- 日期: 2026-12-11
+- 時長: 14:49
 - 分類: 平台與工具
-- Labels: OpenAB, openab-shepherd, Orchestrator, Floor Control
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/30.md
-- MP3: https://aka.doubaocdn.com/s/Cjb97y2Whh
+- Labels: AI Agent, Muse, Threads API, Custom Connector
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/4.md
+- MP3: https://aka.doubaocdn.com/s/0GH5senMm5
 
-作者用 Erwin Wu 一篇 orchestrator 拆解文（四個問題：capability injection、agent 之間點溝通、狀態同容錯、context handoff）做鏡，照自己個 openab-shepherd——冇 model、共用單一 PTY、只信 OSC 7501 自報狀態、人類同 session 都 idle 才接手。最實用嘅 takeaway 係三個要補嘅功課：一、floor control 要 fencing 唔止優先序（遲到嘅 nudge 就係殭屍寫入，用 epoch 驗過期才放行）；二、狀態落盤要用 outbox 思維（計數器係結果，意圖同執行紀錄才係事實）；三、帳本要同 session 脫鉤（session 可以死，帳唔可以死）。作者亦老實講：極簡嘅代價係能力上限，報酬係整類故障模式根本不存在。
+內建 Threads 發佈路徑嘅每日寫入額度太細，一日十來次就觸頂，一支短片卡幾個鐘只能排隊重試。作者查證後改用 Meta 官方 Threads API 自建 app：滾動 24 小時 250 篇、有 quota 端點可查；憑證由本人親手貼入 Secure Vault，助理全程只經手 surrogate、API host 鎖死 graph.threads.net。CLI 只有 profile／quota／publish-post 三個命令，堅持先讀後寫，媒體走 container 兩段式、等到 FINISHED 才 publish，片要先放上託管站拿公開 URL。Takeaway：共用路徑嘅額度係別人嘅，撞牆嘅時間都係；把出口握回自己手裡，發佈才配得上叫生產線。
 
-## 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review
+## 終端歸人，資源歸 Agent：Rex 與 OAB Connect
 
-- 編號: #38
-- 日期: 2026-11-30
-- 時長: 24:10
-- 分類: 平台與工具
-- Labels: Claude Code, Code Review, Agent 工作法, Addy Osmani
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
-- MP3: https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
-
-Claude Code 約九成程式碼由 Claude 自己寫，團隊於是重新設計 code review，將大部分檢查搬到開 PR 之前，用六層自動檢查、風險分級同快速 revert 把關。文章最重要嘅 takeaway，係 review 唔應該再問「有冇人讀過」，而係問「呢個變更會出咩錯、邊種檢查最適合捉到」，人就留返做裁決、審危險路徑同負責。
-
-## 從 Kiro Memory 的產品設計思考 OAB Memory 的路線圖
-
-- 編號: #41
-- 日期: 2026-11-29
-- 時長: 44:25
-- 分類: 平台與工具
-- Labels: Kiro Memory, 實測, OpenAB 共享記憶
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.md
-- MP3: https://drive.google.com/uc?id=1w9VeY1omsh7rNRl0nESXJ-glMDiB2gUs&export=download
-
-呢篇由實測 Kiro Memory 嘅本機 SQLite 資料庫出發，拆解佢嘅 schema、載入同寫入行為，指出真正嘅介面唔喺文件入面，而係藏喺儲存細節入面。作者將第一次搬遷失敗嘅教訓，轉化成 OpenAB 共享記憶嘅路線圖：照 Kiro 語義自製相容嘅 MCP 工具，補上出處憑據同寫入治理。Takeaway 係評估記憶系統要先問行為問題——邊個讀邊個儲存、幾時載入、寫入算邊個——先至再傾 API。
-
-## 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考
-
-- 編號: #44
-- 日期: 2026-11-28
-- 時長: 16:18
-- 分類: 平台與工具
-- Labels: Addy Osmani, Claude Code, Agent 工作法, 批判思考
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
-- MP3: https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
-
-Addy Osmani 指出，agent 即時俾出完整又自信嘅產出，令以前提問同答案之間用嚟思考嘅空檔消失，模型越強，人反而越容易由認知外包滑去順從、甚至認知投降。文章俾咗三段光譜、所有權界線、自問清單同驗證習慣，提醒人可以委派產出，但判斷同負責唔可以外包。作者再將呢套紀律落到自己嘅流程同核准界面：驗證要做成機制，價值判斷就留返俾人。
-
-## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
-
-- 編號: #32
-- 日期: 2026-11-26
-- 時長: 19:07
+- 編號: #3
+- 日期: 2026-12-13
+- 時長: 9:09
 - 分類: 方法論與工作流、平台與工具
-- Labels: Kiro, Software Factory, Agent, 解讀
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
-- MP3: https://aka.doubaocdn.com/s/V60nMcMAfK
+- Labels: 終端機, Rex, OAB Connect, 架構設計
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/3.md
+- MP3: https://aka.doubaocdn.com/s/95HiW9PqKl
 
-Kiro 團隊年半實戰後發現，agent 寫 code 變快的速度已經超過團隊 review 變快的速度，所以他們的定性係「可交俾 agent 嘅工作量，上限由 human attention 決定」，factory 要設計嘅唔係 agent 做更多，而係注意力花喺邊。做法係六步 lifecycle（Discover／Triage／Design／Implement／Release／Monitor）加一個外圈 Learn，把每個決策喺自己嗰步先定一部分，PR 唔再係第一個問「呢個值唔值得做」嘅地方；每一步內建 verification loop，永遠產出一頁帶 checks 證據嘅 reviewable artifact，人往往只讀嗰頁。最值得帶走嘅一條規則係升級規則：可逆嘅選擇 factory 自己決、喺 PR 頂部註明選咗咩同替代方案，只有不可逆（persisted data、public interface、security behavior）才 escalate。數字：約八成半 open items 已有 PR 自己推進、約一成四等 factory 標記嘅人決策；坦承兩個未解——決策總量變多（自嘲「人類作業產生器」）、context 同 memory 仲未解。
+用五個維度拆開兩個模型——Rex 以人為中心，terminal 係唯一資源單位，attach 係「人連向工作」；OAB Connect 以 agent 為中心，PVC／Secret／Room／Computer 都係可插拔資源，attach 係「資源連向 agent」。結論：attach 嘅方向就係模型嘅自白，Connect 嘅主場係控制平面，唔係終端手感。Takeaway：runtime 越可拋棄，權限就越要綁喺資源嘅 attach 關係上。
 
-## 去客廳打 GTA，Agent 叫你再回來：oab-nearpush 如何支援 Apple Watch 推送
+## 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？
 
-- 編號: #31
-- 日期: 2026-11-26
-- 時長: 6:35
-- 分類: 平台與工具
-- Labels: OpenAB, nearpush, Web Push, Apple Watch
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/31.md
-- MP3: https://aka.doubaocdn.com/s/YfCuVHuxn2
+- 編號: #2
+- 日期: 2026-12-14
+- 時長: 12:15
+- 分類: 信任、驗證與權限、平台與工具
+- Labels: AI Agent, Muse, 安全設計, OpenAB
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
+- MP3: https://aka.doubaocdn.com/s/zTVyYrE4Bb
 
-nearpush 本來只係枱面狀態牌（display 唔係 notifier，手機鎖屏或喺背景就收唔到），所以作者用 24 小時 merge 六個 PR（PR #5–#10，PR #8 正式實作 +3,902 行），走 Web Push（VAPID）→ iPhone Web App 訂閱 → Apple Watch 鏡像通知，令你離開書房都收得到「your turn」。最實用嘅 takeaway 係三個設計：推播只掛單一出口 commit()（三條事件來源一個出口、try_send 非阻塞、ttl 過舊唔推）；隱私先設計（只有 state 過界，標題／內文／URL／sender／host 永不序列化，payload pad 到 1,024 bytes，點開只回根路徑）；不吵（dedupe 令重複 all_set 只震一次但照樣入 store、每訂閱獨立 lane、60 秒 20 次上限、失敗只重試一次）。作者亦老實標明：實作已 merge、215 個 test passed，但 Apple／實機驗收同部署未完成。
-
-## Muse and GrokBot 的 Connector 到底有什麼不同
-
-- 編號: #33
-- 日期: 2026-11-23
-- 時長: 15:59
-- 分類: 平台與工具
-- Labels: Muse, Grok Bot, MCP, Connector, 解讀
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
-- MP3: https://aka.doubaocdn.com/s/ckpCzU8ASR
-
-同一個詞，兩邊係兩件完全唔同形狀嘅嘢。Muse 嘅 custom connector 拆開只有三個部件——平台側一筆註冊紀錄（provider、auth scheme、placement、api_hosts 清單）、一份 CONNECTOR.md、一支跑喺 agent 機上嘅 helper script；冇 server 喺度 listen、冇 tool schema 登記，所以「冇程序就冇檢查點」。用作者嘅公式講：connector ＝ skill（文件＋script）＋ 一筆 vault 託管 ＋ 一條 egress 替換規則；實測到兩份 surrogate 放同一個請求會喺換證層被 403 credential_ambiguity 拒，證明換證層真係會碰流量。Grok 那邊嘅 custom connector 就係一台真 MCP server（Remote HTTPS 或 Command 裝法），Grok 主動 discover tool schema，邊界由被授權帳號權限決定；Muse 邊界只有託管同出口。Takeaway：核准、稽核、逐頻道授權呢啲平台結構上做唔到嘅事，唔會因為文件寫得清楚就成立——要嘛接受邊界，要嘛自己在路徑上補一台 server（OpenAB auth-proxy 嘅 gated passthrough 就係咁做）。
-
-## 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode
-
-- 編號: #34
-- 日期: 2026-11-22
-- 時長: 13:34
-- 分類: 平台與工具
-- Labels: OpenAB, auth-proxy, Muse, Gated Passthrough, 核准閘門
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
-- MP3: https://aka.doubaocdn.com/s/WM99hV9mvj
-
-Muse 平台自己嘅敏感動作有原生核准 gate，但 custom connector 嘅流量唔在呢道 gate 範圍之內——connector 一授權，佢發嘅 API call 就當正常流量直接執行，即係 agent 經 connector 寫嘢出去，路徑上冇任何系統層檢查點。呢篇就係補呢個洞：auth-proxy 加 gated passthrough，請求先過 gate，寫入類一律 hold，owner 喺 Telegram 㩒 Approve 才轉送，拒絕回 423、逾時回 410、兩者都啟動六十秒 cooldown。兩個實測 takeaway 好值得記：第一，Muse 一個 connector 只可以放一個 secret，同一個請求帶兩份 surrogate 會喺 egress 換證層被 credential_ambiguity 拒，所以要用 option B——用 token 嘅 SHA-256 雜湊認人，gate 由頭到尾唔保管任何憑證；第二，核准管道由網頁登入改為 Telegram 掣之後，轉送時間由經常爆九十秒窗口變成約十二秒，證明瓶頸在人唔在 gate。最值錢反而係佢把限制寫得同功能一樣清楚：gate 約束嘅係 agent 唔係平台、舊直連 connector 一日唔移除都仲有繞路、token identity 只係 pilot、唔宣稱 exactly-once。
-
-## 只動口，不動手：Kiro Crew 的 conductor mode
-
-- 編號: #35
-- 日期: 2026-11-20
-- 時長: 12:12
-- 分類: 平台與工具
-- Labels: Kiro, Kiro Crew, Conductor Mode, Outer Layer
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.md
-- MP3: https://aka.doubaocdn.com/s/hhY6xuVUbV
-
-Kiro Crew 十一月五號以 Ultra Mode 預覽推出、十五日後改名 conductor mode 並預設開啟——佢補嘅係 chat（單一任務）同 Kiro bot（無期限責任）之間嗰格：有終點、但大到一個 session 做唔完、可以拆成平行工作嘅目標。做法可以壓成一句「一本帳、一隊 worker、一道驗收」：目標拆成 task 加完成條件寫入 work ledger，worker 各自喺自己 session 做工、用 work_report 報 progress／done／blocked／question，conductor 一次 work_ledger_read 讀完整塊 Board；worker 話 done 唔算數，要 accept_eval 拿證據逐項對完成條件，同一 task 驗收三次失敗直接 rejected，出錯只重規劃出錯嗰一項。最值錢係官方自曝嘅五個教訓：conductor 唔寫 code（落場踢球就冇人睇全場）、回報走結構化紀錄唔讀 transcript、計畫同狀態放 chat 之外、硬規則由系統強制唔靠 prompt、放寬安全邊界唔歸協調者簽。
-
-## 不要混了，趕快回：讓 Muse 當 ACP 的 outer layer 巡邏員
-
-- 編號: #36
-- 日期: 2026-11-19
-- 時長: 12:02
-- 分類: 平台與工具
-- Labels: OpenAB, ACP, Outer Layer, Muse
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/36.md
-- MP3: https://aka.doubaocdn.com/s/F5p64pFD4b
-
-OpenAB 嘅 ACP group review 有個好安靜嘅故障模式：lead bot B0 收唔齊 reviewer 報告就一直等，verdict 永遠發唔出，而 thread 外觀同「仲審緊」一模一樣，冇人會發現。作者稽核最近二十四小時四十三條 thread，有三十一條 B0 從未發 verdict；解法唔係喺 B0 加 timeout 或 steering，而係喺體制外放一個 Muse 巡邏員，每十分鐘掃一次，B0 超過三十分鐘冇 verdict 就 mention 戳醒。實測十五條 pending 全部有回應、多條直接補發 verdict，但亦有七條回 Service Busy，證明巡邏解決「冇人發現」而唔係「冇容量」；後續再加去重（同一 PR 只留最新 thread）同驗證（PR 仲 open、真係召開過、靜置逾十五分鐘）兩個動作。
-
-## 讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰
-
-- 編號: #45
-- 日期: 2026-11-08
-- 時長: 14:03
-- 分類: 平台與工具
-- Labels: Grok Bot, HTML, cfdrop, Cloudflare, Netlify, 公開發布
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.md
-- MP3: https://aka.doubaocdn.com/s/uFuWmzgt7F
-
-文章講點樣用 Grok Bot 將做好嘅 HTML 筆記變成別人開得到嘅公開網址：短期分享用 cfdrop 臨時預覽，約六十分鐘未認領就刪；長期累積就用自己的 Netlify 固定站名同文章子路徑，兩邊都以免費方案額度為前提。最實用嘅 takeaway 係 Netlify 每次部署都係完整快照，只上新資料夾會令舊文消失，所以要先保留 production 全部檔案再合併發布，最後仲要驗證 HTTP 200、text/html 同舊頁 hash 無變。
+拆開 Muse 主動做事時嘅兩道閘門——taint 守「由外而內」嘅意圖、steering 守「由內而外」，而兩者之間嗰條縫就係 Authorization Creep（授權蠕變）。作者示範點樣將閘門搬出模型、做入 connector（OpenAB auth-proxy 嘅 pass-through gate），代價係 approval fatigue。Takeaway：寫喺 prompt 嘅叫政策，放喺通道上嘅才叫機制。

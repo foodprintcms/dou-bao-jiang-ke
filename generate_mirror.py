@@ -12,7 +12,8 @@ Source of truth inside this repo: tracks/<id>.md
 Outputs (all derived, safe to regenerate):
   index.html            interactive jukebox: search, category tabs,
                         label chips (multi-select), sorting, cards,
-                        one persistent bottom player with queue
+                        one persistent spacious bottom player with queue;
+                        default sort is newest collected first (trackId desc)
   index.md              agent index: categories first, then labels,
                         then every lecture (full URLs only)
   llms.txt              every public URL, full URLs only
@@ -69,12 +70,15 @@ TRUST_LABELS = {
     "安全設計", "agent 權限", "安全架構", "AI agent 安全", "權限架構",
     "least privilege", "信任機制", "evals", "AI agent 信任",
     "權限與信任", "AI 安全", "trust ladder", "verification", "驗證",
-    "bot 身份",
+    "bot 身份", "治理", "安全", "Agent 安全", "身分", "核准閘門",
+    "Credential Broker",
 }
 METHOD_LABELS = {
     "軟件工程", "Software Factory", "agent workflow", "AI agent workflow",
     "AI 工作流程", "Prompt 技巧", "PR Review", "PRism Review",
     "Agent 協作", "Outcome Engineering", "架構設計", "研發團隊", "pstack",
+    "Agent 工作法", "批判思考", "Code Review", "Orchestrator",
+    "Floor Control", "Conductor Mode", "Outer Layer",
 }
 PLATFORM_LABELS = {
     "Muse", "OpenAB", "openab-sb", "MCP", "Antigravity",
@@ -84,13 +88,17 @@ PLATFORM_LABELS = {
     "long polling", "Muse AI", "Meta Muse", "Muse Charm", "Robinhood",
     "Managed Agents", "AI 編程", "Claude Tag", "AI coworker", "終端機",
     "Kiro", "Kiro Crew", "Kiro Memory", "OpenAB 共享記憶",
+    "HTML", "cfdrop", "Cloudflare", "Netlify", "公開發布", "IAM",
+    "Credential Broker", "Connector", "ACP", "auth-proxy",
+    "Gated Passthrough", "openab-shepherd", "nearpush", "Web Push",
+    "Apple Watch", "實測",
 }
 DEEP_LABELS = {"深入教學", "直播實作", "FAQ"}
 INDUSTRY_LABELS = {
     "產業觀察", "AWS", "re:Invent", "Marketplace", "夥伴生態", "趨勢",
     "現代化", "資料", "開源", "GTA", "香港花生", "Cognition",
 }
-PEOPLE_LABELS = {"Lauren Tan"}
+PEOPLE_LABELS = {"Lauren Tan", "Addy Osmani"}
 PEOPLE_OVERRIDE_IDS = {6, 12, 17, 21, 22, 24}
 
 
@@ -133,7 +141,11 @@ LABEL_SLUGS = {
     "Prompt 技巧": "prompt-tips", "AI 安全": "ai-security",
     "開源": "open-source", "夥伴生態": "partner-ecosystem",
     "趨勢": "trends", "現代化": "modernization", "資料": "data",
-    "驗證": "verification-zh",
+    "驗證": "verification-zh", "治理": "governance", "解讀": "reading",
+    "公開發布": "public-publishing", "批判思考": "critical-thinking",
+    "身分": "identity", "安全": "security", "實測": "hands-on-testing",
+    "Agent 工作法": "agent-work-practice", "Agent 安全": "agent-security",
+    "核准閘門": "approval-gate",
 }
 
 
@@ -186,8 +198,10 @@ def load_tracks():
         if not t["cats"]:
             raise SystemExit(f"track {t['id']} ({t['title']}) has no category; "
                              "extend the label rules in generate_mirror.py")
-    # Newest lecture date first, then highest id first (space order).
-    tracks.sort(key=lambda t: (t["date"], t["id"]), reverse=True)
+    # Default everywhere: newest collected first (highest trackId first),
+    # NOT lecture date. index.md / categories / labels / llms.txt and the
+    # index page's default sort all follow this order.
+    tracks.sort(key=lambda t: t["id"], reverse=True)
     return tracks
 
 
@@ -229,12 +243,13 @@ CSS = """
 @media(prefers-color-scheme:dark){:root{--bg:#22101d;--surface:#33182b;--surface-alt:#452036;--text:#fbe9f1;--dim:#c99bb2;--border:#5a2c46;--accent:#f06292;--accent-deep:#f48fb1;--plum:#2e1428;--pink:#f48fb1}}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,'PingFang HK','PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
 h1,h2{font-family:'Songti TC','PMingLiU',serif;line-height:1.35}
-a{color:var(--accent-deep)}button{font:inherit;cursor:pointer;min-height:36px}
+a{color:var(--accent-deep)}button{font:inherit;cursor:pointer;min-height:40px}
 header{background:linear-gradient(135deg,var(--plum),#8a2a52);color:#fff5f9}header .wrap{padding:26px 16px 22px}
 .wrap{max-width:1000px;margin:0 auto;padding:0 16px}
 .kicker{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--pink);margin:0}
 header h1{font-size:28px;margin:8px 0 6px}header p.lead{color:#f6d9e6;margin:0;max-width:680px}
-main{padding:16px 0 150px}
+main{padding:16px 0 460px}
+@media(min-width:720px){main{padding-bottom:380px}}
 .toolbar{display:flex;gap:8px}
 .toolbar input{flex:1;min-width:0;border:0;border-radius:999px;padding:11px 16px;font-size:15px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border)}
 .toolbar select{border:0;border-radius:999px;padding:10px 12px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-size:14px;font-weight:600}
@@ -261,21 +276,39 @@ main{padding:16px 0 150px}
 .btn{border:0;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);text-decoration:none;display:inline-flex;align-items:center}
 .btn.primary{background:var(--accent);color:#fff;box-shadow:none}
 .empty{background:var(--surface);border-radius:var(--radius);padding:28px 20px;text-align:center;color:var(--dim);margin-top:12px;box-shadow:inset 0 0 0 1px var(--border)}
-#toast{position:fixed;left:50%;bottom:118px;transform:translateX(-50%) translateY(20px);background:var(--plum);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;max-width:90vw;text-align:center}
+#toast{position:fixed;left:50%;top:16px;transform:translateX(-50%) translateY(-12px);background:var(--plum);color:#fff;padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;max-width:92vw;text-align:center;box-shadow:0 6px 20px rgba(92,33,64,.35)}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 footer{color:var(--dim);font-size:13.5px;margin-top:28px}
-#playerbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--plum);color:#fff5f9;box-shadow:0 -4px 18px rgba(92,33,64,.35);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+/* Spacious player (深入學習 style): status line, full title, meta,
+   big seek + time/percent/remaining, next-track line, labelled
+   controls >=44px, speed chips. Never the old cramped one-line bar. */
+#playerbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--plum);color:#fff5f9;box-shadow:0 -6px 24px rgba(92,33,64,.4);padding:14px 16px calc(14px + env(safe-area-inset-bottom))}
 #playerbar[hidden]{display:none}
 #playerbar .inner{max-width:1000px;margin:0 auto}
-#nowtitle{font-weight:700;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#nowmeta{color:#f0c4d8;font-size:12.5px}
-.prow{display:flex;align-items:center;gap:8px;margin-top:6px}
-.pbtn{border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;padding:7px 13px;font-size:13.5px;min-height:36px}
-.pbtn.main{background:var(--accent);font-size:15px;padding:8px 18px}
-#seek{flex:1;min-width:60px;accent-color:var(--accent);height:28px}
-#ptime{font-size:12.5px;color:#f0c4d8;white-space:nowrap;font-variant-numeric:tabular-nums}
-#speed{border:0;border-radius:999px;padding:7px 8px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;font-size:13px}
-#speed option{color:#222}
+#nowstatus{color:var(--pink);font-size:13px;font-weight:700;letter-spacing:.02em}
+#nowtitle{font-weight:700;font-size:17px;line-height:1.45;margin-top:2px;overflow-wrap:anywhere}
+#nowmeta{color:#f0c4d8;font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+#nextline{color:#f0c4d8;font-size:13px;margin-top:6px;overflow-wrap:anywhere}
+#nowerror{color:#ffd7e6;background:rgba(214,51,108,.35);border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:600;margin-top:8px}
+#nowerror[hidden]{display:none}
+.seekrow{margin-top:8px}
+#seek{width:100%;accent-color:var(--accent);height:36px;margin:0}
+#ptime{font-size:13.5px;color:#f6d9e6;font-variant-numeric:tabular-nums;margin-top:2px}
+.prow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.pbtn{border:0;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;font-weight:700;padding:11px 16px;font-size:14.5px;min-height:44px}
+.pbtn.main{background:var(--accent);font-size:16px;padding:12px 24px;min-height:48px}
+.speedrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.speedrow .slabel{color:#f0c4d8;font-size:13px;font-weight:700;margin-right:2px}
+.speedchip{border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;padding:9px 14px;font-size:14px;min-height:40px}
+.speedchip[aria-pressed="true"]{background:var(--accent);color:#fff}
+.playerbox{background:var(--plum);color:#fff5f9;border-radius:var(--radius);padding:16px;margin:14px 0;box-shadow:0 6px 20px rgba(92,33,64,.25)}
+.playerbox #tstatus{color:var(--pink);font-size:13px;font-weight:700}
+.playerbox #ttitle{font-weight:700;font-size:17px;line-height:1.45;margin-top:2px;overflow-wrap:anywhere}
+.playerbox #tmeta{color:#f0c4d8;font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+.playerbox #terror{color:#ffd7e6;background:rgba(214,51,108,.35);border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:600;margin-top:8px}
+.playerbox #terror[hidden]{display:none}
+.playerbox #tseek{width:100%;accent-color:var(--accent);height:36px;margin:8px 0 0}
+.playerbox #tptime{font-size:13.5px;color:#f6d9e6;font-variant-numeric:tabular-nums;margin-top:2px}
 article.lecture{max-width:760px;margin:0 auto}
 article.lecture h1{font-size:26px;margin:10px 0 8px}
 article.lecture audio{width:100%;margin:12px 0}
@@ -301,8 +334,11 @@ function filterTracks(tracks, state) {
     return true;
   });
   var by = {
-    "new": function (a, b) { return b.date.localeCompare(a.date) || b.id - a.id; },
-    "old": function (a, b) { return a.date.localeCompare(b.date) || a.id - b.id; },
+    // Default: newest collected first (trackId desc), not lecture date.
+    "new": function (a, b) { return b.id - a.id; },
+    "old": function (a, b) { return a.id - b.id; },
+    "dateNew": function (a, b) { return b.date.localeCompare(a.date) || b.id - a.id; },
+    "dateOld": function (a, b) { return a.date.localeCompare(b.date) || a.id - b.id; },
     "title": function (a, b) { return a.title.localeCompare(b.title, "zh-Hant"); },
     "long": function (a, b) { return b.durationSec - a.durationSec || b.id - a.id; },
     "short": function (a, b) { return a.durationSec - b.durationSec || b.id - a.id; }
@@ -328,10 +364,34 @@ if (typeof document !== "undefined") {
   var audio = document.getElementById("audio");
   var els = {};
   ["q", "sort", "cats", "labels", "count", "grid", "empty", "clear2",
-   "toast", "playerbar", "nowtitle", "nowmeta", "playpause", "prev",
-   "next", "back15", "fwd15", "seek", "ptime", "speed"].forEach(function (id) {
+   "toast", "playerbar", "nowstatus", "nowtitle", "nowmeta", "nextline",
+   "nowerror", "playpause", "prev", "next", "restart",
+   "back15", "fwd15", "seek", "ptime"].forEach(function (id) {
     els[id] = document.getElementById(id);
   });
+  var speedChips = Array.prototype.slice.call(
+    document.querySelectorAll("[data-speed]"));
+  var speedRate = 1;
+  function setSpeed(rate, save) {
+    speedRate = rate || 1;
+    audio.playbackRate = speedRate;
+    speedChips.forEach(function (chip) {
+      chip.setAttribute("aria-pressed",
+        parseFloat(chip.getAttribute("data-speed")) === speedRate ? "true" : "false");
+    });
+    if (save) {
+      try { localStorage.setItem("dbjk-speed", String(speedRate)); } catch (e) {}
+    }
+  }
+  speedChips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      setSpeed(parseFloat(chip.getAttribute("data-speed")) || 1, true);
+    });
+  });
+  try {
+    var savedSpeed0 = parseFloat(localStorage.getItem("dbjk-speed") || "1");
+    if (savedSpeed0) setSpeed(savedSpeed0, false);
+  } catch (e) { setSpeed(1, false); }
   var byId = {};
   TRACKS.forEach(function (t) { byId[t.id] = t; });
   var labelCounts = {};
@@ -415,14 +475,31 @@ if (typeof document !== "undefined") {
     catch (e) { return 0; }
   }
   var lastSave = 0;
+  function updateTime() {
+    var t = currentId ? byId[currentId] : null;
+    var total = audio.duration && isFinite(audio.duration)
+      ? audio.duration : (t ? t.durationSec : 0);
+    var cur = audio.currentTime || 0;
+    if (total > 0) els.seek.value = String(Math.round(cur / total * 1000));
+    var pct = total > 0 ? Math.round(cur / total * 100) : 0;
+    els.ptime.textContent = "本課 " + fmtTime(cur) + " / 總時長 " + fmtTime(total) +
+      " · " + pct + "% · 剩餘 " + fmtTime(Math.max(0, total - cur));
+  }
   function updatePlayerUI() {
     var t = currentId ? byId[currentId] : null;
     els.playerbar.hidden = !t;
     if (!t) return;
     els.nowtitle.textContent = t.title;
     var qi = queue.indexOf(currentId);
-    els.nowmeta.textContent = t.date + " · " + t.duration +
-      (qi >= 0 ? " · 播放清單 " + (qi + 1) + "/" + queue.length : "");
+    els.nowstatus.textContent = (audio.paused
+      ? "已暫停，會記住位置" : "播放中") +
+      (qi >= 0 ? " · 清單第 " + (qi + 1) + "/" + queue.length + " 課" : "");
+    els.nowmeta.textContent = t.date + " · " +
+      t.cats.map(function (c) { return CAT_NAMES[c] || c; }).join("、") +
+      (t.labels.length ? " · " + t.labels.join("、") : "");
+    var nxt = qi >= 0 && qi < queue.length - 1 ? byId[queue[qi + 1]] : null;
+    els.nextline.textContent = nxt ? "下一課：" + nxt.title : "下一課：冇（清單最後一課）";
+    updateTime();
     els.playpause.textContent = audio.paused ? "▶ 播放" : "⏸ 暫停";
     els.playpause.setAttribute("aria-label", audio.paused ? "播放" : "暫停");
     document.querySelectorAll("[data-play]").forEach(function (btn) {
@@ -450,8 +527,9 @@ if (typeof document !== "undefined") {
     savePos();
     currentId = id;
     var t = byId[id];
+    els.nowerror.hidden = true;
     audio.src = audioSrc(t);
-    audio.playbackRate = parseFloat(els.speed.value) || 1;
+    audio.playbackRate = speedRate;
     var resume = loadPos(id);
     var onMeta = function () {
       audio.removeEventListener("loadedmetadata", onMeta);
@@ -466,7 +544,6 @@ if (typeof document !== "undefined") {
   }
   function step(dir) {
     if (!currentId || !queue.length) return;
-    if (dir < 0 && audio.currentTime > 5) { audio.currentTime = 0; return; }
     var i = queue.indexOf(currentId) + dir;
     if (i < 0 || i >= queue.length) { toast(dir < 0 ? "已經係清單第一課" : "已經係清單最後一課"); return; }
     playTrack(queue[i], queue);
@@ -474,27 +551,21 @@ if (typeof document !== "undefined") {
   els.playpause.addEventListener("click", function () { if (currentId) playTrack(currentId, queue); });
   els.prev.addEventListener("click", function () { step(-1); });
   els.next.addEventListener("click", function () { step(1); });
-  els.back15.addEventListener("click", function () { audio.currentTime = Math.max(0, audio.currentTime - 15); });
-  els.fwd15.addEventListener("click", function () { audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); });
-  els.speed.addEventListener("change", function () {
-    audio.playbackRate = parseFloat(els.speed.value) || 1;
-    try { localStorage.setItem("dbjk-speed", els.speed.value); } catch (e) {}
-  });
-  try {
-    var savedSpeed = localStorage.getItem("dbjk-speed");
-    if (savedSpeed) els.speed.value = savedSpeed;
-  } catch (e) {}
+  els.restart.addEventListener("click", function () { audio.currentTime = 0; updateTime(); });
+  els.back15.addEventListener("click", function () { audio.currentTime = Math.max(0, audio.currentTime - 15); updateTime(); });
+  els.fwd15.addEventListener("click", function () { audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); updateTime(); });
   els.seek.addEventListener("input", function () {
     if (audio.duration) audio.currentTime = audio.duration * Number(els.seek.value) / 1000;
+    updateTime();
   });
   audio.addEventListener("timeupdate", function () {
-    if (audio.duration) els.seek.value = String(Math.round(audio.currentTime / audio.duration * 1000));
-    els.ptime.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration || 0);
+    updateTime();
     var now = Date.now();
     if (now - lastSave > 4000) { lastSave = now; savePos(); }
   });
   audio.addEventListener("loadedmetadata", function () {
-    els.ptime.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration || 0);
+    audio.playbackRate = speedRate;
+    updateTime();
   });
   audio.addEventListener("play", updatePlayerUI);
   audio.addEventListener("pause", function () { savePos(); updatePlayerUI(); });
@@ -505,7 +576,11 @@ if (typeof document !== "undefined") {
     else { toast("播放清單播完喇 🌸"); updatePlayerUI(); }
   });
   audio.addEventListener("error", function () {
-    if (currentId) toast("呢課暫時播放唔到，試吓下載 MP3 或者開課程頁");
+    if (!currentId) return;
+    els.nowerror.hidden = false;
+    els.nowerror.textContent = "⚠ 呢課暫時播放唔到（音檔載入失敗），試吓下載 MP3 或者開課程頁再試。";
+    toast("呢課暫時播放唔到，試吓下載 MP3 或者開課程頁");
+    updatePlayerUI();
   });
   window.addEventListener("pagehide", savePos);
   document.addEventListener("visibilitychange", function () { if (document.hidden) savePos(); });
@@ -712,33 +787,103 @@ TRACK_JS = r"""
       localStorage.setItem("dbjk-last", JSON.stringify({ id: id, pos: audio.currentTime || 0 }));
     } catch (e) { /* private mode */ }
   }
+  // Spacious player controls (same as index): status, full title,
+  // big seek + time/percent/remaining, labelled buttons, speed chips.
+  var fallbackDur = Number(document.body.getAttribute("data-duration-sec")) || 0;
+  var playpause = document.getElementById("tplaypause");
+  var seek = document.getElementById("tseek");
+  var ptime = document.getElementById("tptime");
+  var statusEl = document.getElementById("tstatus");
+  var errorEl = document.getElementById("terror");
+  function fmt(sec) {
+    if (!isFinite(sec) || sec < 0) sec = 0;
+    var m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return m + ":" + (s < 10 ? "0" : "") + s;
+  }
+  function updateUI() {
+    var total = audio.duration && isFinite(audio.duration) ? audio.duration : fallbackDur;
+    var cur = audio.currentTime || 0;
+    if (total > 0) seek.value = String(Math.round(cur / total * 1000));
+    var pct = total > 0 ? Math.round(cur / total * 100) : 0;
+    ptime.textContent = "本課 " + fmt(cur) + " / 總時長 " + fmt(total) +
+      " · " + pct + "% · 剩餘 " + fmt(Math.max(0, total - cur));
+    statusEl.textContent = audio.paused ? "已暫停，會記住位置" : "播放中";
+    playpause.textContent = audio.paused ? "▶ 播放" : "⏸ 暫停";
+    playpause.setAttribute("aria-label", audio.paused ? "播放" : "暫停");
+  }
+  playpause.addEventListener("click", function () {
+    errorEl.hidden = true;
+    if (audio.paused) audio.play().catch(function () {
+      errorEl.hidden = false;
+      errorEl.textContent = "⚠ 呢課暫時播放唔到（音檔載入失敗），試吓下載 MP3 再試。";
+    }); else audio.pause();
+  });
+  document.getElementById("tback15").addEventListener("click", function () {
+    audio.currentTime = Math.max(0, audio.currentTime - 15); updateUI();
+  });
+  document.getElementById("tfwd15").addEventListener("click", function () {
+    audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); updateUI();
+  });
+  document.getElementById("trestart").addEventListener("click", function () {
+    audio.currentTime = 0; updateUI();
+  });
+  seek.addEventListener("input", function () {
+    if (audio.duration) audio.currentTime = audio.duration * Number(seek.value) / 1000;
+    updateUI();
+  });
+  var speedChips = Array.prototype.slice.call(document.querySelectorAll("[data-speed]"));
+  function setSpeed(rate, saveIt) {
+    audio.playbackRate = rate || 1;
+    speedChips.forEach(function (chip) {
+      chip.setAttribute("aria-pressed",
+        parseFloat(chip.getAttribute("data-speed")) === audio.playbackRate ? "true" : "false");
+    });
+    if (saveIt) {
+      try { localStorage.setItem("dbjk-speed", String(audio.playbackRate)); } catch (e) {}
+    }
+  }
+  speedChips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      setSpeed(parseFloat(chip.getAttribute("data-speed")) || 1, true);
+    });
+  });
   try {
     var resume = parseFloat(localStorage.getItem(key) || "0") || 0;
     if (resume > 1) {
       audio.addEventListener("loadedmetadata", function once() {
         audio.removeEventListener("loadedmetadata", once);
-        if (audio.duration && resume < audio.duration - 3) audio.currentTime = resume;
+        if (audio.duration && resume < audio.duration - 3) {
+          audio.currentTime = resume;
+          toast("由 " + fmt(resume) + " 續播 🌸");
+        }
+        updateUI();
       });
     }
-    var speed = localStorage.getItem("dbjk-speed");
-    if (speed) { document.getElementById("speed").value = speed; audio.playbackRate = parseFloat(speed) || 1; }
-  } catch (e) { /* ignore */ }
-  document.getElementById("speed").addEventListener("change", function (ev) {
-    audio.playbackRate = parseFloat(ev.target.value) || 1;
-    try { localStorage.setItem("dbjk-speed", ev.target.value); } catch (e) {}
+    var speed = parseFloat(localStorage.getItem("dbjk-speed") || "1");
+    setSpeed(speed || 1, false);
+  } catch (e) { setSpeed(1, false); }
+  audio.addEventListener("loadedmetadata", function () {
+    setSpeed(audio.playbackRate || 1, false); updateUI();
   });
   audio.addEventListener("timeupdate", function () {
+    updateUI();
     var now = Date.now();
     if (now - lastSave > 4000) { lastSave = now; save(); }
   });
-  audio.addEventListener("pause", save);
+  audio.addEventListener("play", updateUI);
+  audio.addEventListener("pause", function () { save(); updateUI(); });
   audio.addEventListener("ended", function () {
     try { localStorage.removeItem(key); } catch (e) {}
+    updateUI();
   });
   audio.addEventListener("error", function () {
+    errorEl.hidden = false;
+    errorEl.textContent = "⚠ 呢課暫時播放唔到（音檔載入失敗），試吓下載 MP3 再試。";
     toast("呢課暫時播放唔到，試吓下載 MP3");
+    updateUI();
   });
   window.addEventListener("pagehide", save);
+  updateUI();
 })();
 """
 
@@ -780,7 +925,8 @@ def index_html(tracks):
 <div class="toolbar">
 <input id="q" type="search" placeholder="搜尋標題、簡介、Label…" aria-label="搜尋講課">
 <select id="sort" aria-label="排序">
-<option value="new">最新優先</option><option value="old">最舊優先</option>
+<option value="new" selected>最新收錄行先</option><option value="old">最舊收錄行先</option>
+<option value="dateNew">課程日期：最新</option><option value="dateOld">課程日期：最舊</option>
 <option value="title">標題排序</option><option value="long">時長：長至短</option>
 <option value="short">時長：短至長</option>
 </select>
@@ -795,20 +941,30 @@ def index_html(tracks):
 <footer><p>俾 agent 讀嘅 Markdown 索引：<a href="{BASE}index.md">{BASE}index.md</a>（先揀分類或者 Label，再入每課；全部完整 URL）</p></footer>
 </main>
 <div id="playerbar" hidden><div class="inner">
-<div id="nowtitle"></div><div id="nowmeta"></div>
+<div id="nowstatus"></div>
+<div id="nowtitle"></div>
+<div id="nowmeta"></div>
+<div id="nowerror" hidden></div>
+<div class="seekrow">
+<input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放進度">
+<div id="ptime">本課 0:00 / 總時長 0:00 · 0% · 剩餘 0:00</div>
+</div>
+<div id="nextline"></div>
 <div class="prow">
-<button class="pbtn" id="prev" type="button" aria-label="上一課">⏮</button>
+<button class="pbtn" id="prev" type="button" aria-label="上一課">⏮ 上一課</button>
 <button class="pbtn" id="back15" type="button" aria-label="後退 15 秒">−15秒</button>
 <button class="pbtn main" id="playpause" type="button" aria-label="播放">▶ 播放</button>
 <button class="pbtn" id="fwd15" type="button" aria-label="快進 15 秒">+15秒</button>
-<button class="pbtn" id="next" type="button" aria-label="下一課">⏭</button>
-<input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放進度">
-<span id="ptime">0:00 / 0:00</span>
-<select id="speed" aria-label="播放速度">
-<option value="0.75">0.75×</option><option value="1" selected>1×</option>
-<option value="1.25">1.25×</option><option value="1.5">1.5×</option>
-<option value="2">2×</option>
-</select>
+<button class="pbtn" id="next" type="button" aria-label="下一課">下一課 ⏭</button>
+<button class="pbtn" id="restart" type="button" aria-label="由頭聽">↺ 由頭聽</button>
+</div>
+<div class="speedrow" role="group" aria-label="播放速度">
+<span class="slabel">速度</span>
+<button class="speedchip" type="button" data-speed="0.75" aria-pressed="false">0.75×</button>
+<button class="speedchip" type="button" data-speed="1" aria-pressed="true">1×</button>
+<button class="speedchip" type="button" data-speed="1.25" aria-pressed="false">1.25×</button>
+<button class="speedchip" type="button" data-speed="1.5" aria-pressed="false">1.5×</button>
+<button class="speedchip" type="button" data-speed="2" aria-pressed="false">2×</button>
 </div>
 </div></div>
 <audio id="audio" preload="none" referrerpolicy="no-referrer"></audio>
@@ -826,23 +982,43 @@ def track_html(t):
     label_tags = "".join(
         f'<a class="tag" href="../index.html?label={esc(_quote(l))}">{esc(l)}</a>'
         for l in t["labels"])
+    cb_sep = "&" if "?" in t["audioUrl"] else "?"
+    audio_src = esc(t["audioUrl"] + cb_sep + "cb=1")
+    cat_names = "、".join(CAT_NAME[c] for c in t["cats"])
     return f"""{page_head(t["title"] + " | 豆包講課", t["description"])}
-<body data-track-id="{t["id"]}" data-title="{esc(t["title"])}">
+<body data-track-id="{t["id"]}" data-title="{esc(t["title"])}" data-duration-sec="{t["durationSec"]}">
 <main class="wrap"><article class="lecture">
 <p><a href="../index.html">← 豆包講課</a> · <a href="{t["id"]}.md">Markdown 版本</a></p>
 <h1>{esc(t["title"])}</h1>
 <p class="meta">{t["date"]} · 時長 {t["duration"]} · #{t["id"]}</p>
 <div class="tags" style="margin-top:8px">{cat_tags}{label_tags}</div>
-<audio id="audio" controls preload="metadata" referrerpolicy="no-referrer" src="{esc(t["audioUrl"])}?cb=1"></audio>
+<div class="playerbox">
+<div id="tstatus">已暫停，會記住位置</div>
+<div id="ttitle">{esc(t["title"])}</div>
+<div id="tmeta">{t["date"]} · {esc(cat_names)} · {esc("、".join(t["labels"]))}</div>
+<div id="terror" hidden></div>
+<input id="tseek" type="range" min="0" max="1000" value="0" aria-label="播放進度">
+<div id="tptime">本課 0:00 / 總時長 {t["duration"]} · 0% · 剩餘 {t["duration"]}</div>
+<div class="prow">
+<button class="pbtn" id="tback15" type="button" aria-label="後退 15 秒">−15秒</button>
+<button class="pbtn main" id="tplaypause" type="button" aria-label="播放">▶ 播放</button>
+<button class="pbtn" id="tfwd15" type="button" aria-label="快進 15 秒">+15秒</button>
+<button class="pbtn" id="trestart" type="button" aria-label="由頭聽">↺ 由頭聽</button>
+</div>
+<div class="speedrow" role="group" aria-label="播放速度">
+<span class="slabel">速度</span>
+<button class="speedchip" type="button" data-speed="0.75" aria-pressed="false">0.75×</button>
+<button class="speedchip" type="button" data-speed="1" aria-pressed="true">1×</button>
+<button class="speedchip" type="button" data-speed="1.25" aria-pressed="false">1.25×</button>
+<button class="speedchip" type="button" data-speed="1.5" aria-pressed="false">1.5×</button>
+<button class="speedchip" type="button" data-speed="2" aria-pressed="false">2×</button>
+</div>
+</div>
+<audio id="audio" preload="metadata" referrerpolicy="no-referrer" src="{audio_src}"></audio>
 <div class="toolbar2">
 <button class="btn" id="copy" type="button">複製連結</button>
 <button class="btn" id="download" type="button">下載 MP3</button>
 <button class="btn" id="share" type="button">分享</button>
-<select id="speed" aria-label="播放速度" style="border:0;border-radius:999px;padding:7px 10px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-weight:700">
-<option value="0.75">0.75×</option><option value="1" selected>1×</option>
-<option value="1.25">1.25×</option><option value="1.5">1.5×</option>
-<option value="2">2×</option>
-</select>
 <a class="btn" href="../index.html">返清單</a>
 </div>
 <p>{esc(t["description"])}</p>
@@ -899,7 +1075,7 @@ def write_indexes(tracks, label_counter, label_slugs):
     lines.append("\n## Label 索引\n")
     for label, count in ordered_labels:
         lines.append(f"- {label}（{count} 課）: {BASE}labels/{label_slugs[label]}.md")
-    lines.append("\n## 全部講課（最新優先）\n")
+    lines.append("\n## 全部講課（最新收錄行先）\n")
     lines.append("\n".join(lecture_md_block(t) for t in tracks))
     (ROOT / "index.md").write_text("\n".join(lines), encoding="utf-8")
 
@@ -922,7 +1098,7 @@ def write_indexes(tracks, label_counter, label_slugs):
     out += ["", "## Label 索引", ""]
     for label, count in ordered_labels:
         out.append(f"- {label}（{count} 課）: {BASE}labels/{label_slugs[label]}.md")
-    out += ["", "## 全部講課（最新優先）", ""]
+    out += ["", "## 全部講課（最新收錄行先）", ""]
     for t in tracks:
         out.append(f"- {t['title']} ({t['date']}, {t['duration']})")
         out.append(f"  - {BASE}tracks/{t['id']}.html")

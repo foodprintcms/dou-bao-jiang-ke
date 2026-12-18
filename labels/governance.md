@@ -7,7 +7,7 @@
 - 編號: #43
 - 日期: 2026-12-01
 - 時長: 21:03
-- 分類: 產業生態與趨勢
+- 分類: 信任、驗證與權限、產業生態與趨勢
 - Labels: AWS, re:Invent, AI Agents, 治理
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.md
@@ -20,7 +20,7 @@ AWS Greenlight 將 agent 嘅規則先起草、再用 automated reasoning 數學�
 - 編號: #39
 - 日期: 2026-12-01
 - 時長: 20:53
-- 分類: 產業生態與趨勢
+- 分類: 信任、驗證與權限、產業生態與趨勢
 - Labels: AWS, re:Invent, AI Agents, 治理
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.md

@@ -7,7 +7,7 @@
 - 編號: #35
 - 日期: 2026-11-20
 - 時長: 12:12
-- 分類: 平台與工具
+- 分類: 方法論與工作流、平台與工具
 - Labels: Kiro, Kiro Crew, Conductor Mode, Outer Layer
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/35.md

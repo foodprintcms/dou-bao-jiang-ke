@@ -7,7 +7,7 @@
 - 編號: #42
 - 日期: 2026-12-01
 - 時長: 24:00
-- 分類: 產業生態與趨勢
+- 分類: 信任、驗證與權限、平台與工具、產業生態與趨勢
 - Labels: AWS, IAM, AI Agents, 身分
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.md

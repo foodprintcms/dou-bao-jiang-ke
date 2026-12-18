@@ -1,6 +1,6 @@
 # 豆包講課公開鏡像
 
-呢個係豆包講課嘅公開鏡像網站（GitHub Pages），互動版：主頁可以搜尋、按分類同 Label 篩選、排序，底部有單一持久播放器跟篩選清單連播（進度、速度、上一課／下一課、續播位置存喺訪客自己部機嘅 localStorage）；每課有自己嘅 `tracks/<id>.html` 同 `tracks/<id>.md`，音檔直接連原 mp3 連結。
+呢個係豆包講課嘅公開鏡像網站（GitHub Pages），互動版：主頁可以搜尋、按分類同 Label 篩選、排序，預設最新收錄行先（trackId 由大到細），底部有單一持久寬敞播放器跟篩選清單連播（狀態、完整課名、進度時間／百分比／剩餘、下一課、上一課／下一課／由頭聽、速度 chips、續播位置存喺訪客自己部機嘅 localStorage）；每課有自己嘅 `tracks/<id>.html` 同 `tracks/<id>.md`，音檔直接連原 mp3 連結。
 
 俾 agent 讀：先開 `index.md`，入面先列分類索引（`categories/<slug>.md`）同 Label 索引（`labels/<slug>.md`），揀啱類別先入每課；`llms.txt` 列晒全部完整 URL，零相對連結。
 

@@ -1,29 +1,16 @@
-# 豆包講課 Label：Agent 工作法
+# 豆包講課 Label：Agent
 
-呢個 Label 有 2 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個 Label 有 1 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
-## 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review
+## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
 
-- 編號: #38
-- 日期: 2026-11-30
-- 時長: 24:10
-- 分類: 平台與工具
-- Labels: Claude Code, Code Review, Agent 工作法, Addy Osmani
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
-- MP3: https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
+- 編號: #32
+- 日期: 2026-11-26
+- 時長: 19:07
+- 分類: 方法論與工作流、平台與工具
+- Labels: Kiro, Software Factory, Agent, 解讀
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
+- MP3: https://aka.doubaocdn.com/s/V60nMcMAfK
 
-Claude Code 約九成程式碼由 Claude 自己寫，團隊於是重新設計 code review，將大部分檢查搬到開 PR 之前，用六層自動檢查、風險分級同快速 revert 把關。文章最重要嘅 takeaway，係 review 唔應該再問「有冇人讀過」，而係問「呢個變更會出咩錯、邊種檢查最適合捉到」，人就留返做裁決、審危險路徑同負責。
-
-## 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考
-
-- 編號: #44
-- 日期: 2026-11-28
-- 時長: 16:18
-- 分類: 平台與工具
-- Labels: Addy Osmani, Claude Code, Agent 工作法, 批判思考
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
-- MP3: https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
-
-Addy Osmani 指出，agent 即時俾出完整又自信嘅產出，令以前提問同答案之間用嚟思考嘅空檔消失，模型越強，人反而越容易由認知外包滑去順從、甚至認知投降。文章俾咗三段光譜、所有權界線、自問清單同驗證習慣，提醒人可以委派產出，但判斷同負責唔可以外包。作者再將呢套紀律落到自己嘅流程同核准界面：驗證要做成機制，價值判斷就留返俾人。
+Kiro 團隊年半實戰後發現，agent 寫 code 變快的速度已經超過團隊 review 變快的速度，所以他們的定性係「可交俾 agent 嘅工作量，上限由 human attention 決定」，factory 要設計嘅唔係 agent 做更多，而係注意力花喺邊。做法係六步 lifecycle（Discover／Triage／Design／Implement／Release／Monitor）加一個外圈 Learn，把每個決策喺自己嗰步先定一部分，PR 唔再係第一個問「呢個值唔值得做」嘅地方；每一步內建 verification loop，永遠產出一頁帶 checks 證據嘅 reviewable artifact，人往往只讀嗰頁。最值得帶走嘅一條規則係升級規則：可逆嘅選擇 factory 自己決、喺 PR 頂部註明選咗咩同替代方案，只有不可逆（persisted data、public interface、security behavior）才 escalate。數字：約八成半 open items 已有 PR 自己推進、約一成四等 factory 標記嘅人決策；坦承兩個未解——決策總量變多（自嘲「人類作業產生器」）、context 同 memory 仲未解。

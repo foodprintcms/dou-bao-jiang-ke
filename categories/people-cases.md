@@ -2,7 +2,46 @@
 
 Lauren Tan、Felix Rieseberg、Alexandr Wang 等人物訪談同真實案例。
 
-呢個分類有 10 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個分類有 12 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+
+## 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考
+
+- 編號: #44
+- 日期: 2026-11-28
+- 時長: 16:18
+- 分類: 方法論與工作流、平台與工具、人物與案例
+- Labels: Addy Osmani, Claude Code, Agent 工作法, 批判思考
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
+- MP3: https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
+
+Addy Osmani 指出，agent 即時俾出完整又自信嘅產出，令以前提問同答案之間用嚟思考嘅空檔消失，模型越強，人反而越容易由認知外包滑去順從、甚至認知投降。文章俾咗三段光譜、所有權界線、自問清單同驗證習慣，提醒人可以委派產出，但判斷同負責唔可以外包。作者再將呢套紀律落到自己嘅流程同核准界面：驗證要做成機制，價值判斷就留返俾人。
+
+## 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review
+
+- 編號: #38
+- 日期: 2026-11-30
+- 時長: 24:10
+- 分類: 方法論與工作流、平台與工具、人物與案例
+- Labels: Claude Code, Code Review, Agent 工作法, Addy Osmani
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
+- MP3: https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
+
+Claude Code 約九成程式碼由 Claude 自己寫，團隊於是重新設計 code review，將大部分檢查搬到開 PR 之前，用六層自動檢查、風險分級同快速 revert 把關。文章最重要嘅 takeaway，係 review 唔應該再問「有冇人讀過」，而係問「呢個變更會出咩錯、邊種檢查最適合捉到」，人就留返做裁決、審危險路徑同負責。
+
+## 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題
+
+- 編號: #24
+- 日期: 2026-12-04
+- 時長: 10:18
+- 分類: 信任、驗證與權限、平台與工具、人物與案例、產業生態與趨勢
+- Labels: AI Agent, Muse, AI 安全, AWS, 閱讀筆記
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
+- MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
+
+作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -82,6 +121,19 @@ AI Engineer 對談，Anthropic 嘅 Cat Wu 同 Thariq Shihipar 講嘅唔係新模
 
 Matt Pocock 訪問 pstack 作者 Lauren Tan 約六十五分鐘，核心唔係開多啲 agent，而係先起好一個俾 agent 自己睇到結果、自己修正嘅環境，先有資格逐步放手。文章把佢嘅歷程歸納成六級 trust ladder：先做 verification 俾 agent 手同眼、再用 lint 同 type 令壞做法好難發生、再把機械步驟抽成 CLI、然後接 outer loop 同 coordinator，最後才敢 full autopilot；每一級都講明升級條件。最實用嘅 takeaway 係兩句：loop 嘅本質係 verification 唔係自動重試，同埋 review 由逐個把關變每日抽樣、見到重複壞 pattern 就修廚房而唔係鬧 agent——而不可逆嘅 one-way door 永遠要留人手批准。
 
+## 當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制
+
+- 編號: #12
+- 日期: 2026-12-08
+- 時長: 16:23
+- 分類: 平台與工具、人物與案例、產業生態與趨勢
+- Labels: AI Agent, Devin, Cognition, 產業觀察
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md
+- MP3: https://aka.doubaocdn.com/s/RI9e2UsKY0
+
+Cognition 創辦人 Scott Wu 拆兩件事。第一，AI 改造軟件嘅主戰場唔係矽谷而係慢機構——花旗四萬五千名工程師只導入三成、每家 Fortune 500 都有上萬名工程師，佢用「監理站辦事順暢、查病歷輕而易舉、登入網銀係好體驗」做『做完』嘅標準。第二係資本論：公司＝資本＋勞動，當人人都有智商三百嘅天才，勞動變成可以用資本買到，差異就收斂到品牌、通路同資金，所以 AI 公司只有死掉、被收購、或長成 hyperscale 三種結局，中間地帶最唔穩定。最實用係組織那一層：GM 制把整條產品線交俾一個人（500–600 人裡面 140 幾人創辦過公司），因為「聽指令把活幹好」Devin 已經做得夠好，人只剩判斷同承擔。Takeaway：短期照樣要打贏別人，長期護城河押存量——窗口期之內用執行換資本。
+
 ## Lauren Tan 用 GrokBot 起 pop-up 店：34 分鐘直播實作，同標題講嘅「24/7 Agent Graph」唔同
 
 - 編號: #7
@@ -107,29 +159,3 @@ Matt Pocock 訪問 pstack 作者 Lauren Tan 約六十五分鐘，核心唔係開
 - MP3: https://aka.doubaocdn.com/s/J9U4xVVCVY
 
 React Compiler 核心團隊 Lauren Tan 同 Matt Palmer 嘅直播濃縮成五點：工程師嘅槓桿要上移到 framework／library／語言，將團隊品味預先寫入工具；「software factory」其實只係觸發器加迴圈，未修好高信任迴圈就自動化，只會換嚟一千個差 pull request。最實用係 poteto 金字塔——code、靜態分析、測試、文字規則、人手 review，逐層往上推，文字規則同 skills 會靜靜燒 context。Takeaway：品味係犯錯一千次累積返嚟；先有產品、有人用，先好講起工廠。
-
-## 當聰明不再稀缺：Scott Wu 談 Devin、資本護城河與總經理制
-
-- 編號: #12
-- 日期: 2026-12-08
-- 時長: 16:23
-- 分類: 平台與工具、人物與案例、產業生態與趨勢
-- Labels: AI Agent, Devin, Cognition, 產業觀察
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/12.md
-- MP3: https://aka.doubaocdn.com/s/RI9e2UsKY0
-
-Cognition 創辦人 Scott Wu 拆兩件事。第一，AI 改造軟件嘅主戰場唔係矽谷而係慢機構——花旗四萬五千名工程師只導入三成、每家 Fortune 500 都有上萬名工程師，佢用「監理站辦事順暢、查病歷輕而易舉、登入網銀係好體驗」做『做完』嘅標準。第二係資本論：公司＝資本＋勞動，當人人都有智商三百嘅天才，勞動變成可以用資本買到，差異就收斂到品牌、通路同資金，所以 AI 公司只有死掉、被收購、或長成 hyperscale 三種結局，中間地帶最唔穩定。最實用係組織那一層：GM 制把整條產品線交俾一個人（500–600 人裡面 140 幾人創辦過公司），因為「聽指令把活幹好」Devin 已經做得夠好，人只剩判斷同承擔。Takeaway：短期照樣要打贏別人，長期護城河押存量——窗口期之內用執行換資本。
-
-## 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題
-
-- 編號: #24
-- 日期: 2026-12-04
-- 時長: 10:18
-- 分類: 信任、驗證與權限、平台與工具、人物與案例、產業生態與趨勢
-- Labels: AI Agent, Muse, AI 安全, AWS, 閱讀筆記
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
-- MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
-
-作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。

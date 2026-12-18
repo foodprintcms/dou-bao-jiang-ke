@@ -7,7 +7,7 @@
 - 編號: #38
 - 日期: 2026-11-30
 - 時長: 24:10
-- 分類: 平台與工具
+- 分類: 方法論與工作流、平台與工具、人物與案例
 - Labels: Claude Code, Code Review, Agent 工作法, Addy Osmani
 - HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
 - Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md

@@ -2,7 +2,98 @@
 
 點樣逐步放手俾 agent：權限邊界、verification、evals 同安全架構。
 
-呢個分類有 11 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個分類有 16 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+
+## 規則在 agent 外面：AWS Greenlight 如何用數學證明 agent 不越界
+
+- 編號: #43
+- 日期: 2026-12-01
+- 時長: 21:03
+- 分類: 信任、驗證與權限、產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 治理
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.md
+- MP3: https://drive.google.com/uc?id=1UkAs5mO0NKuIWchc3NQ4qRp45ypmOT2U&export=download
+
+AWS Greenlight 將 agent 嘅規則先起草、再用 automated reasoning 數學驗證有冇缺口同衝突，最後部署喺 agent 體外嘅 enforcement engine 逐個動作事前檢查，令 agent 改唔到亦繞唔過。文章同時對照作者自己嘅 octobroker 同 auth-proxy，指出數學驗證正係自建 gate 缺咗嗰一格，而證明只保證唔違反寫明嘅規則，規則係咪寫啱仍然要人負責。
+
+## 是誰做的？IAM for Agents 讓每個 agent 有自己的身分
+
+- 編號: #42
+- 日期: 2026-12-01
+- 時長: 24:00
+- 分類: 信任、驗證與權限、平台與工具、產業生態與趨勢
+- Labels: AWS, IAM, AI Agents, 身分
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.md
+- MP3: https://drive.google.com/uc?id=1xArazQzROrcPXpZQq3kNvQFb9Nx-GQlC&export=download
+
+文章講 IAM for Agents 點樣俾每隻 agent 一個可驗證嘅身分：role 管做到啲乜、身分管係邊個，身分由運算環境 attestation 之後先發，policy 可以點名、CloudTrail 可以記名。Takeaway 係治理拼圖入面身分係地基——先有 who，先講得上管行為同發鑰匙。不過而家仲係 Preview，文件有矛盾、X.509 要另外計費，採用要先 pilot。
+
+## credentials 再也不存本地了：credsd 的密封、縮權限與稽核
+
+- 編號: #40
+- 日期: 2026-12-01
+- 時長: 12:37
+- 分類: 信任、驗證與權限、產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 安全
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.md
+- MP3: https://drive.google.com/uc?id=1GAzAlsb5OrljC2uhP5rMEMBvDU67eHmI&export=download
+
+文章講 AWS credsd 點樣將憑證由明文檔案搬入硬件 keystore 密封，caller 只借到短效、縮咗權限嘅憑證，而且筆筆有 audit log。Takeaway 係憑證問題由「放喺邊」變成「邊個攞、攞幾多、用幾耐」嘅發放治理。不過鎖屏停運作同無人值守長跑之間嘅張力，Preview 階段仲未解決。
+
+## 控制平面之戰：re:Invent 2026 CEO Keynote 全記錄
+
+- 編號: #39
+- 日期: 2026-12-01
+- 時長: 20:53
+- 分類: 信任、驗證與權限、產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 治理
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.md
+- MP3: https://drive.google.com/uc?id=1cEmwsHGqqIOp_9cNgziE4ArDQNS22rkw&export=download
+
+文章跟住 Matt Garman 嘅 CEO Keynote 發表次序，拆解 AWS 點樣由晶片成本、模型同 Bedrock 路由，一路疊到資料、身分、安全同 agent 改唔到嘅規則，砌出六層控制平面。Takeaway 係信任唔係靠模型自律，而係靠 agent 體外嘅工程控制，咁先敢俾 agent 做更大嘅任務。
+
+## 當 AWS 也開始做 Credential Broker：agent 不該再碰你的 secret
+
+- 編號: #37
+- 日期: 2026-11-30
+- 時長: 23:10
+- 分類: 信任、驗證與權限、平台與工具、產業生態與趨勢
+- Labels: AWS, IAM, Credential Broker, Agent 安全
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.md
+- MP3: https://drive.google.com/uc?export=download&id=1uRAOGkQx_SsIri3jA6f1OPuCz7i91O-_
+
+AWS 將「agent 唔應該持有長期憑證」做成 IAM 嘅 Credential Broker：secret 集中保管喺 Broker，workload 只領短效 token，三種 flow 令權限同稽核返到 user 身上。作者同時指出佢仲差 per-call 人類核准、token 仍然交到 workload 手上等四個缺口，判準係 AWS 上嘅標準場景直接用官方，要核准或者連短效 token 都唔經手就要自建 gate。
+
+## 先按核准，才准送出：OpenAB 為 Muse 新增 gated passthrough mode
+
+- 編號: #34
+- 日期: 2026-11-22
+- 時長: 13:34
+- 分類: 信任、驗證與權限、平台與工具
+- Labels: OpenAB, auth-proxy, Muse, Gated Passthrough, 核准閘門
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/34.md
+- MP3: https://aka.doubaocdn.com/s/WM99hV9mvj
+
+Muse 平台自己嘅敏感動作有原生核准 gate，但 custom connector 嘅流量唔在呢道 gate 範圍之內——connector 一授權，佢發嘅 API call 就當正常流量直接執行，即係 agent 經 connector 寫嘢出去，路徑上冇任何系統層檢查點。呢篇就係補呢個洞：auth-proxy 加 gated passthrough，請求先過 gate，寫入類一律 hold，owner 喺 Telegram 㩒 Approve 才轉送，拒絕回 423、逾時回 410、兩者都啟動六十秒 cooldown。兩個實測 takeaway 好值得記：第一，Muse 一個 connector 只可以放一個 secret，同一個請求帶兩份 surrogate 會喺 egress 換證層被 credential_ambiguity 拒，所以要用 option B——用 token 嘅 SHA-256 雜湊認人，gate 由頭到尾唔保管任何憑證；第二，核准管道由網頁登入改為 Telegram 掣之後，轉送時間由經常爆九十秒窗口變成約十二秒，證明瓶頸在人唔在 gate。最值錢反而係佢把限制寫得同功能一樣清楚：gate 約束嘅係 agent 唔係平台、舊直連 connector 一日唔移除都仲有繞路、token identity 只係 pilot、唔宣稱 exactly-once。
+
+## 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題
+
+- 編號: #24
+- 日期: 2026-12-04
+- 時長: 10:18
+- 分類: 信任、驗證與權限、平台與工具、人物與案例、產業生態與趨勢
+- Labels: AI Agent, Muse, AI 安全, AWS, 閱讀筆記
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
+- MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
+
+作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -95,19 +186,6 @@ Matt Pocock 訪問 pstack 作者 Lauren Tan 約六十五分鐘，核心唔係開
 
 oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨時被 log、備份或者誤操作帶走，所以佢哋做咗「秘密販賣機」：token 只住喺 Cloudflare 秘密儲存，每個部署用一把只可以換 token 嘅專屬 client key 現領現用，v0.2.0 已經上線。文章老實承認呢個只係第一段——client key 本質仍然係「拿到就開得」嘅鑰匙，所以第二段把領取改成申請制：販賣機先建 pending 申請，經 Cloudflare Access 驗身、owner 按核准之後 token 才釋放恰好一次，nonce 即場作廢，外洩嘅後果由「隨意領」降級成「按門鈴」。Takeaway：預設唔放行、放行要加一道人身分嘅門——入站 trusted-sender 同出站秘密發放，其實係同一個原則。
 
-## 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？
-
-- 編號: #2
-- 日期: 2026-12-14
-- 時長: 12:15
-- 分類: 信任、驗證與權限、平台與工具
-- Labels: AI Agent, Muse, 安全設計, OpenAB
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
-- MP3: https://aka.doubaocdn.com/s/zTVyYrE4Bb
-
-拆開 Muse 主動做事時嘅兩道閘門——taint 守「由外而內」嘅意圖、steering 守「由內而外」，而兩者之間嗰條縫就係 Authorization Creep（授權蠕變）。作者示範點樣將閘門搬出模型、做入 connector（OpenAB auth-proxy 嘅 pass-through gate），代價係 approval fatigue。Takeaway：寫喺 prompt 嘅叫政策，放喺通道上嘅才叫機制。
-
 ## 用完即毀的隔離：Tart self-hosted CI 的安全模型
 
 - 編號: #5
@@ -121,28 +199,15 @@ oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨�
 
 由「GitHub hosted 排隊十幾分鐘、跑到一半被 cancel、偶爾 flake」講起，作者的結論係先設計隔離、再談速度。核心三層好清楚：特權 dispatcher 只跑 base branch 程式碼、永不 checkout PR head；不可信程式碼只進單次 Tart VM，冇 secrets、唔入內網、只得 egress 白名單；run 一完 VM 即刪。再加 Gate A 身分閘門 fail-closed（OWNER／MEMBER／COLLABORATOR 且非 fork），12-12 正式翻轉成 self-hosted 預設、GitHub hosted 降為反向 fallback。仲有三個好安靜嘅坑：token 貼嘅 label 唔觸發 workflow、私有 membership 讀唔到身分、org 政策預設擋 pull_request_target。Takeaway：速度只係附贈，真正要設計嘅係信任邊界同故障域。
 
-## 信任比能力更重要：Alexandr Wang 談 Muse 的三層信任問題
+## 當 Muse 幫你主動做事時，攔截器（Gate）是如何運作的？
 
-- 編號: #24
-- 日期: 2026-12-04
-- 時長: 10:18
-- 分類: 信任、驗證與權限、平台與工具、人物與案例、產業生態與趨勢
-- Labels: AI Agent, Muse, AI 安全, AWS, 閱讀筆記
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/24.md
-- MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
+- 編號: #2
+- 日期: 2026-12-14
+- 時長: 12:15
+- 分類: 信任、驗證與權限、平台與工具
+- Labels: AI Agent, Muse, 安全設計, OpenAB
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/2.md
+- MP3: https://aka.doubaocdn.com/s/zTVyYrE4Bb
 
-作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。
-
-## credentials 再也不存本地了：credsd 的密封、縮權限與稽核
-
-- 編號: #40
-- 日期: 2026-12-01
-- 時長: 12:37
-- 分類: 信任、驗證與權限、產業生態與趨勢
-- Labels: AWS, re:Invent, AI Agents, 安全
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.md
-- MP3: https://drive.google.com/uc?id=1GAzAlsb5OrljC2uhP5rMEMBvDU67eHmI&export=download
-
-文章講 AWS credsd 點樣將憑證由明文檔案搬入硬件 keystore 密封，caller 只借到短效、縮咗權限嘅憑證，而且筆筆有 audit log。Takeaway 係憑證問題由「放喺邊」變成「邊個攞、攞幾多、用幾耐」嘅發放治理。不過鎖屏停運作同無人值守長跑之間嘅張力，Preview 階段仲未解決。
+拆開 Muse 主動做事時嘅兩道閘門——taint 守「由外而內」嘅意圖、steering 守「由內而外」，而兩者之間嗰條縫就係 Authorization Creep（授權蠕變）。作者示範點樣將閘門搬出模型、做入 connector（OpenAB auth-proxy 嘅 pass-through gate），代價係 approval fatigue。Takeaway：寫喺 prompt 嘅叫政策，放喺通道上嘅才叫機制。

@@ -83,7 +83,7 @@ PLATFORM_LABELS = {
     "CI", "Tart", "Rex", "OAB Connect", "oab-client", "排程", "Hook",
     "long polling", "Muse AI", "Meta Muse", "Muse Charm", "Robinhood",
     "Managed Agents", "AI 編程", "Claude Tag", "AI coworker", "終端機",
-    "Kiro", "Kiro Crew",
+    "Kiro", "Kiro Crew", "Kiro Memory", "OpenAB 共享記憶",
 }
 DEEP_LABELS = {"深入教學", "直播實作", "FAQ"}
 INDUSTRY_LABELS = {

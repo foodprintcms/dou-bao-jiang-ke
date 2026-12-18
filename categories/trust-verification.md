@@ -2,7 +2,7 @@
 
 點樣逐步放手俾 agent：權限邊界、verification、evals 同安全架構。
 
-呢個分類有 10 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個分類有 11 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -133,3 +133,16 @@ oab-client 要上線就要一把 Discord bot token，但 token 一落盤就隨�
 - MP3: https://aka.doubaocdn.com/s/h5Pqhhy20q
 
 作者逐段整理 Cleo Abram 訪問 Meta AI 主管 Alexandr Wang 嘅 68 分鐘原片，把「一個會讀你資料、連外部服務、仲會花錢嘅 agent，憑咩信得過」拆成三層：Privacy（Secure VM、Sentinel、surrogate，憑證唔入模型手）、Discretion（冇寫喺指令入面嘅分寸，靠核准而唔係只靠訓練）、Control（scalable oversight，用 AI 盯 AI）。最大 takeaway 係一句：三層入面冇一層係「模型本身」，全部係模型外面嘅架構——訓練負責教分寸，架構負責喺分寸被突破之前攔落嚟。文章仲逐層對照 AWS 喺 re:Invent 2026 出嘅 Credential Broker、Greenlight、Continuum，指出兩邊答案形狀驚人一致，並老實標明 Confidential VM 未落地前，Privacy 有一半仍係「相信政策」而唔係「架構保證」。
+
+## credentials 再也不存本地了：credsd 的密封、縮權限與稽核
+
+- 編號: #40
+- 日期: 2026-12-01
+- 時長: 12:37
+- 分類: 信任、驗證與權限、產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 安全
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.md
+- MP3: https://drive.google.com/uc?id=1GAzAlsb5OrljC2uhP5rMEMBvDU67eHmI&export=download
+
+文章講 AWS credsd 點樣將憑證由明文檔案搬入硬件 keystore 密封，caller 只借到短效、縮咗權限嘅憑證，而且筆筆有 audit log。Takeaway 係憑證問題由「放喺邊」變成「邊個攞、攞幾多、用幾耐」嘅發放治理。不過鎖屏停運作同無人值守長跑之間嘅張力，Preview 階段仲未解決。

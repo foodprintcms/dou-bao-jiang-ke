@@ -2,7 +2,7 @@
 
 Claude、Muse、Antigravity、GrokBot、OpenAB 等平台同工具嘅落地用法。
 
-呢個分類有 30 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
+呢個分類有 34 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
 ## 我讓 Muse 管理我的 Robinhood 股票帳戶了：真下單，靠爆炸半徑封頂
 
@@ -316,6 +316,45 @@ Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作�
 
 作者用 Erwin Wu 一篇 orchestrator 拆解文（四個問題：capability injection、agent 之間點溝通、狀態同容錯、context handoff）做鏡，照自己個 openab-shepherd——冇 model、共用單一 PTY、只信 OSC 7501 自報狀態、人類同 session 都 idle 才接手。最實用嘅 takeaway 係三個要補嘅功課：一、floor control 要 fencing 唔止優先序（遲到嘅 nudge 就係殭屍寫入，用 epoch 驗過期才放行）；二、狀態落盤要用 outbox 思維（計數器係結果，意圖同執行紀錄才係事實）；三、帳本要同 session 脫鉤（session 可以死，帳唔可以死）。作者亦老實講：極簡嘅代價係能力上限，報酬係整類故障模式根本不存在。
 
+## 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review
+
+- 編號: #38
+- 日期: 2026-11-30
+- 時長: 24:10
+- 分類: 平台與工具
+- Labels: Claude Code, Code Review, Agent 工作法, Addy Osmani
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
+- MP3: https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
+
+Claude Code 約九成程式碼由 Claude 自己寫，團隊於是重新設計 code review，將大部分檢查搬到開 PR 之前，用六層自動檢查、風險分級同快速 revert 把關。文章最重要嘅 takeaway，係 review 唔應該再問「有冇人讀過」，而係問「呢個變更會出咩錯、邊種檢查最適合捉到」，人就留返做裁決、審危險路徑同負責。
+
+## 從 Kiro Memory 的產品設計思考 OAB Memory 的路線圖
+
+- 編號: #41
+- 日期: 2026-11-29
+- 時長: 44:25
+- 分類: 平台與工具
+- Labels: Kiro Memory, 實測, OpenAB 共享記憶
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.md
+- MP3: https://drive.google.com/uc?id=1w9VeY1omsh7rNRl0nESXJ-glMDiB2gUs&export=download
+
+呢篇由實測 Kiro Memory 嘅本機 SQLite 資料庫出發，拆解佢嘅 schema、載入同寫入行為，指出真正嘅介面唔喺文件入面，而係藏喺儲存細節入面。作者將第一次搬遷失敗嘅教訓，轉化成 OpenAB 共享記憶嘅路線圖：照 Kiro 語義自製相容嘅 MCP 工具，補上出處憑據同寫入治理。Takeaway 係評估記憶系統要先問行為問題——邊個讀邊個儲存、幾時載入、寫入算邊個——先至再傾 API。
+
+## 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考
+
+- 編號: #44
+- 日期: 2026-11-28
+- 時長: 16:18
+- 分類: 平台與工具
+- Labels: Addy Osmani, Claude Code, Agent 工作法, 批判思考
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
+- MP3: https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
+
+Addy Osmani 指出，agent 即時俾出完整又自信嘅產出，令以前提問同答案之間用嚟思考嘅空檔消失，模型越強，人反而越容易由認知外包滑去順從、甚至認知投降。文章俾咗三段光譜、所有權界線、自問清單同驗證習慣，提醒人可以委派產出，但判斷同負責唔可以外包。作者再將呢套紀律落到自己嘅流程同核准界面：驗證要做成機制，價值判斷就留返俾人。
+
 ## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
 
 - 編號: #32
@@ -393,3 +432,16 @@ Kiro Crew 十一月五號以 Ultra Mode 預覽推出、十五日後改名 conduc
 - MP3: https://aka.doubaocdn.com/s/F5p64pFD4b
 
 OpenAB 嘅 ACP group review 有個好安靜嘅故障模式：lead bot B0 收唔齊 reviewer 報告就一直等，verdict 永遠發唔出，而 thread 外觀同「仲審緊」一模一樣，冇人會發現。作者稽核最近二十四小時四十三條 thread，有三十一條 B0 從未發 verdict；解法唔係喺 B0 加 timeout 或 steering，而係喺體制外放一個 Muse 巡邏員，每十分鐘掃一次，B0 超過三十分鐘冇 verdict 就 mention 戳醒。實測十五條 pending 全部有回應、多條直接補發 verdict，但亦有七條回 Service Busy，證明巡邏解決「冇人發現」而唔係「冇容量」；後續再加去重（同一 PR 只留最新 thread）同驗證（PR 仲 open、真係召開過、靜置逾十五分鐘）兩個動作。
+
+## 讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰
+
+- 編號: #45
+- 日期: 2026-11-08
+- 時長: 14:03
+- 分類: 平台與工具
+- Labels: Grok Bot, HTML, cfdrop, Cloudflare, Netlify, 公開發布
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.md
+- MP3: https://aka.doubaocdn.com/s/uFuWmzgt7F
+
+文章講點樣用 Grok Bot 將做好嘅 HTML 筆記變成別人開得到嘅公開網址：短期分享用 cfdrop 臨時預覽，約六十分鐘未認領就刪；長期累積就用自己的 Netlify 固定站名同文章子路徑，兩邊都以免費方案額度為前提。最實用嘅 takeaway 係 Netlify 每次部署都係完整快照，只上新資料夾會令舊文消失，所以要先保留 production 全部檔案再合併發布，最後仲要驗證 HTTP 200、text/html 同舊頁 hash 無變。

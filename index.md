@@ -1,48 +1,54 @@
 # 豆包講課
 
-mp3 講課收藏，共 35 課。俾 agent 用：先揀分類或者 Label，再入每課。所有連結都係完整 URL。
+mp3 講課收藏，共 44 課。俾 agent 用：先揀分類或者 Label，再入每課。所有連結都係完整 URL。
 
 網站主頁（可搜尋、篩選、連播）：https://foodprintcms.github.io/dou-bao-jiang-ke/
 
 ## 分類索引（先揀分類）
 
-- 信任、驗證與權限（10 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/trust-verification.md
+- 信任、驗證與權限（11 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/trust-verification.md
 - 方法論與工作流（10 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/methodology-workflow.md
-- 平台與工具（30 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/platforms-tools.md
+- 平台與工具（34 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/platforms-tools.md
 - 深入教學與實作（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/deep-teaching.md
 - 人物與案例（10 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/people-cases.md
-- 產業生態與趨勢（8 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/industry-trends.md
+- 產業生態與趨勢（13 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/categories/industry-trends.md
 
 ## Label 索引
 
 - AI Agent（13 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent.md
 - Muse（11 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/muse.md
+- AWS（9 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/aws.md
 - OpenAB（8 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/openab.md
+- AI Agents（7 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agents.md
 - 閱讀筆記（6 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/reading-notes.md
-- AWS（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/aws.md
+- re:Invent（5 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/re-invent.md
+- Grok Bot（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/grok-bot.md
 - Lauren Tan（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/lauren-tan.md
 - MCP（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/mcp.md
 - 安全設計（4 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/security-design.md
 - AI agent（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-2.md
-- AI Agents（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agents.md
-- Grok Bot（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/grok-bot.md
+- Claude Code（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/claude-code.md
 - GrokBot（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/grokbot.md
 - 軟件工程（3 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/software-engineering.md
+- Addy Osmani（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/addy-osmani.md
+- Agent 工作法（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent.md
 - bot 身份（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/bot-identity.md
 - Cognition（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/cognition.md
 - Devin（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/devin.md
+- IAM（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/iam.md
 - Kiro（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/kiro.md
 - openab-sb（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/openab-sb.md
 - Outer Layer（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/outer-layer.md
 - pstack（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/pstack.md
-- re:Invent（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/re-invent.md
 - Software Factory（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/software-factory.md
+- 治理（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label.md
 - 深入教學（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/deep-teaching-label.md
-- 解讀（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label.md
+- 解讀（2 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-2.md
 - ACP（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/acp.md
-- Agent（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent.md
+- Agent（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-2.md
 - agent workflow（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-workflow.md
 - Agent 協作（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-collaboration.md
+- Agent 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-3.md
 - agent 權限（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/agent-permissions.md
 - AI agent workflow（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-workflow.md
 - AI agent 信任（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ai-agent-trust.md
@@ -56,12 +62,15 @@ mp3 講課收藏，共 35 課。俾 agent 用：先揀分類或者 Label，再�
 - Antigravity（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/antigravity.md
 - Apple Watch（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/apple-watch.md
 - auth-proxy（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/auth-proxy.md
+- cfdrop（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/cfdrop.md
 - CI（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/ci.md
 - Claude（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/claude.md
-- Claude Code（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/claude-code.md
 - Claude Tag（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/claude-tag.md
+- Cloudflare（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/cloudflare.md
+- Code Review（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/code-review.md
 - Conductor Mode（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/conductor-mode.md
 - Connector（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/connector.md
+- Credential Broker（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/credential-broker.md
 - Custom Connector（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/custom-connector.md
 - evals（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/evals.md
 - FAQ（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/faq.md
@@ -71,7 +80,9 @@ mp3 講課收藏，共 35 課。俾 agent 用：先揀分類或者 Label，再�
 - GTA（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/gta.md
 - Hermes（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hermes.md
 - Hook（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hook.md
+- HTML（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/html.md
 - Kiro Crew（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/kiro-crew.md
+- Kiro Memory（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/kiro-memory.md
 - least privilege（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/least-privilege.md
 - long polling（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/long-polling.md
 - Managed Agents（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/managed-agents.md
@@ -80,8 +91,10 @@ mp3 講課收藏，共 35 課。俾 agent 用：先揀分類或者 Label，再�
 - Muse AI（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/muse-ai.md
 - Muse Charm（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/muse-charm.md
 - nearpush（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/nearpush.md
+- Netlify（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/netlify.md
 - OAB Connect（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/oab-connect.md
 - oab-client（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/oab-client.md
+- OpenAB 共享記憶（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/openab-2.md
 - openab-shepherd（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/openab-shepherd.md
 - Orchestrator（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/orchestrator.md
 - Outcome Engineering（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/outcome-engineering.md
@@ -96,11 +109,15 @@ mp3 講課收藏，共 35 課。俾 agent 用：先揀分類或者 Label，再�
 - verification（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/verification.md
 - Web Push（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/web-push.md
 - 信任機制（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/trust-mechanism.md
+- 公開發布（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-3.md
 - 夥伴生態（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/partner-ecosystem.md
+- 安全（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-4.md
 - 安全架構（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/security-architecture.md
+- 實測（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-5.md
+- 批判思考（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-6.md
 - 排程（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/scheduling.md
 - 架構設計（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/architecture-design.md
-- 核准閘門（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-2.md
+- 核准閘門（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-7.md
 - 權限架構（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/permissions-architecture.md
 - 權限與信任（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/permissions-trust.md
 - 現代化（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/modernization.md
@@ -110,6 +127,7 @@ mp3 講課收藏，共 35 課。俾 agent 用：先揀分類或者 Label，再�
 - 終端機（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/terminal.md
 - 資料（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/data.md
 - 趨勢（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/trends.md
+- 身分（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/label-8.md
 - 開源（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/open-source.md
 - 香港花生（1 課）: https://foodprintcms.github.io/dou-bao-jiang-ke/labels/hong-kong-buzz.md
 
@@ -479,6 +497,58 @@ Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作�
 
 作者逐段拆 AWS re:Invent 2026 Partner Keynote（Ruba Borno 主講，Garman、Yanchyshyn、Marriott 嘅 Drew Pinto、Presidio 嘅 Bob Cagnazzi 同台），指全場冇新產品，講嘅係生意規則重寫：Marketplace agent mode 令採購者開始係 agent、FDE 由 AWS 內部打法變成生態系認證、Agentic MAP 令補助改綁即時營收。最實用嘅 takeaway 係「customer zero」——Marriott 先做 process design 再寫 code、Presidio 先改造自己再賣改造、Garman 明講要 partners 先改造自己，三個人從三個位置講同一件事：呢套規則第一個適用對象係 partner 自己。文章仲老實分級證據，把台上口徑（二十家以上已取得 FDE Competency）同部落格口徑（五十五家 partners／三百六十二家客戶交付足跡）分開，唔混寫。
 
+## 規則在 agent 外面：AWS Greenlight 如何用數學證明 agent 不越界
+
+- 編號: #43
+- 日期: 2026-12-01
+- 時長: 21:03
+- 分類: 產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 治理
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.md
+- MP3: https://drive.google.com/uc?id=1UkAs5mO0NKuIWchc3NQ4qRp45ypmOT2U&export=download
+
+AWS Greenlight 將 agent 嘅規則先起草、再用 automated reasoning 數學驗證有冇缺口同衝突，最後部署喺 agent 體外嘅 enforcement engine 逐個動作事前檢查，令 agent 改唔到亦繞唔過。文章同時對照作者自己嘅 octobroker 同 auth-proxy，指出數學驗證正係自建 gate 缺咗嗰一格，而證明只保證唔違反寫明嘅規則，規則係咪寫啱仍然要人負責。
+
+## 是誰做的？IAM for Agents 讓每個 agent 有自己的身分
+
+- 編號: #42
+- 日期: 2026-12-01
+- 時長: 24:00
+- 分類: 產業生態與趨勢
+- Labels: AWS, IAM, AI Agents, 身分
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/42.md
+- MP3: https://drive.google.com/uc?id=1xArazQzROrcPXpZQq3kNvQFb9Nx-GQlC&export=download
+
+文章講 IAM for Agents 點樣俾每隻 agent 一個可驗證嘅身分：role 管做到啲乜、身分管係邊個，身分由運算環境 attestation 之後先發，policy 可以點名、CloudTrail 可以記名。Takeaway 係治理拼圖入面身分係地基——先有 who，先講得上管行為同發鑰匙。不過而家仲係 Preview，文件有矛盾、X.509 要另外計費，採用要先 pilot。
+
+## credentials 再也不存本地了：credsd 的密封、縮權限與稽核
+
+- 編號: #40
+- 日期: 2026-12-01
+- 時長: 12:37
+- 分類: 信任、驗證與權限、產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 安全
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/40.md
+- MP3: https://drive.google.com/uc?id=1GAzAlsb5OrljC2uhP5rMEMBvDU67eHmI&export=download
+
+文章講 AWS credsd 點樣將憑證由明文檔案搬入硬件 keystore 密封，caller 只借到短效、縮咗權限嘅憑證，而且筆筆有 audit log。Takeaway 係憑證問題由「放喺邊」變成「邊個攞、攞幾多、用幾耐」嘅發放治理。不過鎖屏停運作同無人值守長跑之間嘅張力，Preview 階段仲未解決。
+
+## 控制平面之戰：re:Invent 2026 CEO Keynote 全記錄
+
+- 編號: #39
+- 日期: 2026-12-01
+- 時長: 20:53
+- 分類: 產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 治理
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.md
+- MP3: https://drive.google.com/uc?id=1cEmwsHGqqIOp_9cNgziE4ArDQNS22rkw&export=download
+
+文章跟住 Matt Garman 嘅 CEO Keynote 發表次序，拆解 AWS 點樣由晶片成本、模型同 Bedrock 路由，一路疊到資料、身分、安全同 agent 改唔到嘅規則，砌出六層控制平面。Takeaway 係信任唔係靠模型自律，而係靠 agent 體外嘅工程控制，咁先敢俾 agent 做更大嘅任務。
+
 ## 不用模型的牧羊人：openab-shepherd 的極簡，與它的三個功課
 
 - 編號: #30
@@ -491,6 +561,58 @@ Cognition 喺 re:Invent 期間把 Devin 嵌進 AWS Transform 嘅 job chat，作�
 - MP3: https://aka.doubaocdn.com/s/Cjb97y2Whh
 
 作者用 Erwin Wu 一篇 orchestrator 拆解文（四個問題：capability injection、agent 之間點溝通、狀態同容錯、context handoff）做鏡，照自己個 openab-shepherd——冇 model、共用單一 PTY、只信 OSC 7501 自報狀態、人類同 session 都 idle 才接手。最實用嘅 takeaway 係三個要補嘅功課：一、floor control 要 fencing 唔止優先序（遲到嘅 nudge 就係殭屍寫入，用 epoch 驗過期才放行）；二、狀態落盤要用 outbox 思維（計數器係結果，意圖同執行紀錄才係事實）；三、帳本要同 session 脫鉤（session 可以死，帳唔可以死）。作者亦老實講：極簡嘅代價係能力上限，報酬係整類故障模式根本不存在。
+
+## 當 Claude 寫了 90% 的 Code，誰來讀？Claude Code 團隊如何重新設計 Code Review
+
+- 編號: #38
+- 日期: 2026-11-30
+- 時長: 24:10
+- 分類: 平台與工具
+- Labels: Claude Code, Code Review, Agent 工作法, Addy Osmani
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/38.md
+- MP3: https://drive.google.com/uc?id=1k-ptwzAvmZ1wg3YcDSrDrdkHPl88jYIT&export=download
+
+Claude Code 約九成程式碼由 Claude 自己寫，團隊於是重新設計 code review，將大部分檢查搬到開 PR 之前，用六層自動檢查、風險分級同快速 revert 把關。文章最重要嘅 takeaway，係 review 唔應該再問「有冇人讀過」，而係問「呢個變更會出咩錯、邊種檢查最適合捉到」，人就留返做裁決、審危險路徑同負責。
+
+## 當 AWS 也開始做 Credential Broker：agent 不該再碰你的 secret
+
+- 編號: #37
+- 日期: 2026-11-30
+- 時長: 23:10
+- 分類: 產業生態與趨勢
+- Labels: AWS, IAM, Credential Broker, Agent 安全
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/37.md
+- MP3: https://drive.google.com/uc?export=download&id=1uRAOGkQx_SsIri3jA6f1OPuCz7i91O-_
+
+AWS 將「agent 唔應該持有長期憑證」做成 IAM 嘅 Credential Broker：secret 集中保管喺 Broker，workload 只領短效 token，三種 flow 令權限同稽核返到 user 身上。作者同時指出佢仲差 per-call 人類核准、token 仍然交到 workload 手上等四個缺口，判準係 AWS 上嘅標準場景直接用官方，要核准或者連短效 token 都唔經手就要自建 gate。
+
+## 從 Kiro Memory 的產品設計思考 OAB Memory 的路線圖
+
+- 編號: #41
+- 日期: 2026-11-29
+- 時長: 44:25
+- 分類: 平台與工具
+- Labels: Kiro Memory, 實測, OpenAB 共享記憶
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/41.md
+- MP3: https://drive.google.com/uc?id=1w9VeY1omsh7rNRl0nESXJ-glMDiB2gUs&export=download
+
+呢篇由實測 Kiro Memory 嘅本機 SQLite 資料庫出發，拆解佢嘅 schema、載入同寫入行為，指出真正嘅介面唔喺文件入面，而係藏喺儲存細節入面。作者將第一次搬遷失敗嘅教訓，轉化成 OpenAB 共享記憶嘅路線圖：照 Kiro 語義自製相容嘅 MCP 工具，補上出處憑據同寫入治理。Takeaway 係評估記憶系統要先問行為問題——邊個讀邊個儲存、幾時載入、寫入算邊個——先至再傾 API。
+
+## 問題與答案之間，只剩幾秒：Addy Osmani 談 agents 時代的批判思考
+
+- 編號: #44
+- 日期: 2026-11-28
+- 時長: 16:18
+- 分類: 平台與工具
+- Labels: Addy Osmani, Claude Code, Agent 工作法, 批判思考
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/44.md
+- MP3: https://drive.google.com/uc?id=1p5Vj9-tUdfsQaNwVlmx_MkX4IYFyywVA&export=download
+
+Addy Osmani 指出，agent 即時俾出完整又自信嘅產出，令以前提問同答案之間用嚟思考嘅空檔消失，模型越強，人反而越容易由認知外包滑去順從、甚至認知投降。文章俾咗三段光譜、所有權界線、自問清單同驗證習慣，提醒人可以委派產出，但判斷同負責唔可以外包。作者再將呢套紀律落到自己嘅流程同核准界面：驗證要做成機制，價值判斷就留返俾人。
 
 ## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
 
@@ -569,3 +691,16 @@ Kiro Crew 十一月五號以 Ultra Mode 預覽推出、十五日後改名 conduc
 - MP3: https://aka.doubaocdn.com/s/F5p64pFD4b
 
 OpenAB 嘅 ACP group review 有個好安靜嘅故障模式：lead bot B0 收唔齊 reviewer 報告就一直等，verdict 永遠發唔出，而 thread 外觀同「仲審緊」一模一樣，冇人會發現。作者稽核最近二十四小時四十三條 thread，有三十一條 B0 從未發 verdict；解法唔係喺 B0 加 timeout 或 steering，而係喺體制外放一個 Muse 巡邏員，每十分鐘掃一次，B0 超過三十分鐘冇 verdict 就 mention 戳醒。實測十五條 pending 全部有回應、多條直接補發 verdict，但亦有七條回 Service Busy，證明巡邏解決「冇人發現」而唔係「冇容量」；後續再加去重（同一 PR 只留最新 thread）同驗證（PR 仲 open、真係召開過、靜置逾十五分鐘）兩個動作。
+
+## 讓 Grok Bot 自動發布 HTML 筆記：cfdrop 與 Netlify 實戰
+
+- 編號: #45
+- 日期: 2026-11-08
+- 時長: 14:03
+- 分類: 平台與工具
+- Labels: Grok Bot, HTML, cfdrop, Cloudflare, Netlify, 公開發布
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/45.md
+- MP3: https://aka.doubaocdn.com/s/uFuWmzgt7F
+
+文章講點樣用 Grok Bot 將做好嘅 HTML 筆記變成別人開得到嘅公開網址：短期分享用 cfdrop 臨時預覽，約六十分鐘未認領就刪；長期累積就用自己的 Netlify 固定站名同文章子路徑，兩邊都以免費方案額度為前提。最實用嘅 takeaway 係 Netlify 每次部署都係完整快照，只上新資料夾會令舊文消失，所以要先保留 production 全部檔案再合併發布，最後仲要驗證 HTTP 200、text/html 同舊頁 hash 無變。

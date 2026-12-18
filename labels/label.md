@@ -1,29 +1,29 @@
-# 豆包講課 Label：解讀
+# 豆包講課 Label：治理
 
 呢個 Label 有 2 課。主索引：https://foodprintcms.github.io/dou-bao-jiang-ke/index.md
 
-## 當 agent 寫得比人看得快：Kiro 把 software factory 建在人類注意力上
+## 規則在 agent 外面：AWS Greenlight 如何用數學證明 agent 不越界
 
-- 編號: #32
-- 日期: 2026-11-26
-- 時長: 19:07
-- 分類: 方法論與工作流、平台與工具
-- Labels: Kiro, Software Factory, Agent, 解讀
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/32.md
-- MP3: https://aka.doubaocdn.com/s/V60nMcMAfK
+- 編號: #43
+- 日期: 2026-12-01
+- 時長: 21:03
+- 分類: 產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 治理
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/43.md
+- MP3: https://drive.google.com/uc?id=1UkAs5mO0NKuIWchc3NQ4qRp45ypmOT2U&export=download
 
-Kiro 團隊年半實戰後發現，agent 寫 code 變快的速度已經超過團隊 review 變快的速度，所以他們的定性係「可交俾 agent 嘅工作量，上限由 human attention 決定」，factory 要設計嘅唔係 agent 做更多，而係注意力花喺邊。做法係六步 lifecycle（Discover／Triage／Design／Implement／Release／Monitor）加一個外圈 Learn，把每個決策喺自己嗰步先定一部分，PR 唔再係第一個問「呢個值唔值得做」嘅地方；每一步內建 verification loop，永遠產出一頁帶 checks 證據嘅 reviewable artifact，人往往只讀嗰頁。最值得帶走嘅一條規則係升級規則：可逆嘅選擇 factory 自己決、喺 PR 頂部註明選咗咩同替代方案，只有不可逆（persisted data、public interface、security behavior）才 escalate。數字：約八成半 open items 已有 PR 自己推進、約一成四等 factory 標記嘅人決策；坦承兩個未解——決策總量變多（自嘲「人類作業產生器」）、context 同 memory 仲未解。
+AWS Greenlight 將 agent 嘅規則先起草、再用 automated reasoning 數學驗證有冇缺口同衝突，最後部署喺 agent 體外嘅 enforcement engine 逐個動作事前檢查，令 agent 改唔到亦繞唔過。文章同時對照作者自己嘅 octobroker 同 auth-proxy，指出數學驗證正係自建 gate 缺咗嗰一格，而證明只保證唔違反寫明嘅規則，規則係咪寫啱仍然要人負責。
 
-## Muse and GrokBot 的 Connector 到底有什麼不同
+## 控制平面之戰：re:Invent 2026 CEO Keynote 全記錄
 
-- 編號: #33
-- 日期: 2026-11-23
-- 時長: 15:59
-- 分類: 平台與工具
-- Labels: Muse, Grok Bot, MCP, Connector, 解讀
-- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.html
-- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/33.md
-- MP3: https://aka.doubaocdn.com/s/ckpCzU8ASR
+- 編號: #39
+- 日期: 2026-12-01
+- 時長: 20:53
+- 分類: 產業生態與趨勢
+- Labels: AWS, re:Invent, AI Agents, 治理
+- HTML: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.html
+- Markdown: https://foodprintcms.github.io/dou-bao-jiang-ke/tracks/39.md
+- MP3: https://drive.google.com/uc?id=1cEmwsHGqqIOp_9cNgziE4ArDQNS22rkw&export=download
 
-同一個詞，兩邊係兩件完全唔同形狀嘅嘢。Muse 嘅 custom connector 拆開只有三個部件——平台側一筆註冊紀錄（provider、auth scheme、placement、api_hosts 清單）、一份 CONNECTOR.md、一支跑喺 agent 機上嘅 helper script；冇 server 喺度 listen、冇 tool schema 登記，所以「冇程序就冇檢查點」。用作者嘅公式講：connector ＝ skill（文件＋script）＋ 一筆 vault 託管 ＋ 一條 egress 替換規則；實測到兩份 surrogate 放同一個請求會喺換證層被 403 credential_ambiguity 拒，證明換證層真係會碰流量。Grok 那邊嘅 custom connector 就係一台真 MCP server（Remote HTTPS 或 Command 裝法），Grok 主動 discover tool schema，邊界由被授權帳號權限決定；Muse 邊界只有託管同出口。Takeaway：核准、稽核、逐頻道授權呢啲平台結構上做唔到嘅事，唔會因為文件寫得清楚就成立——要嘛接受邊界，要嘛自己在路徑上補一台 server（OpenAB auth-proxy 嘅 gated passthrough 就係咁做）。
+文章跟住 Matt Garman 嘅 CEO Keynote 發表次序，拆解 AWS 點樣由晶片成本、模型同 Bedrock 路由，一路疊到資料、身分、安全同 agent 改唔到嘅規則，砌出六層控制平面。Takeaway 係信任唔係靠模型自律，而係靠 agent 體外嘅工程控制，咁先敢俾 agent 做更大嘅任務。
